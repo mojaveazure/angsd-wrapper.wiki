@@ -13,7 +13,31 @@ where `2D_SFS_Fst_Config` is the full path to the configuraiton file for the 2D 
 
 ## Input files
 
-All inputs should be specified in `2D_SFS_Fst_Config`. This method does make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki)
+All inputs should be specified in `2D_SFS_Fst_Config`.
+
+### Common Variables
+This method does make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config), those that are used are listed below:
+
+| Variable | Function |
+| -------- | -------- |
+| ANC_SEQ | Path to ancestral sequence |
+| REF_SEQ | Path to reference sequence |
+| Project | Name given to all outputs in ANGSD-wrapper |
+| Scratch | Place to store files, the full path is `SCRATCH/Project/2DSFS` |
+| Regions | Limit the scope of ANGSD-wrapper to certain regions |
+
+### Method-Specific Variables
+These variables are specific to this method:
+
+| Variable | Function |
+| -------- | -------- |
+| GROUP_1 | The name of the first population |
+| G1_SAMPLE_LIST | A list with the full file path to all BAM files in `GROUP_1`|
+| G1_INBREEDING | A list of inbreeding coefficients for `GROUP_1` |
+| GROUP_2 | The name of the second population |
+| G2_SAMPLE_LIST | A list with the full file path to all BAM files in `GROUP_2`|
+| G2_INBREEDING | A list of inbreeding coefficients for `GROUP_2` |
+
 
 #### Necessary input files
 - `data/TAXON1_samples.txt` bam list
