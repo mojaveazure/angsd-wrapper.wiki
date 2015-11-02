@@ -1,29 +1,39 @@
-ANSGD BAM to Fasta conversion. See [ANGSD](http://popgen.dk/angsd/index.php/Fasta) for full details on this method.
+Convert a BAM file to a fasta file using [ANGSD](http://www.popgen.dk/angsd/index.php/Main_Page). Please see ANGSD's [tutorial page](http://popgen.dk/angsd/index.php/Fasta) for full details on this method.
 
-To use this method, you would run:
+# Basic Usage
 
+To run this method, use the following command
+
+```shell
+angsd-wrapper Ancestral Ancestral_Sequence_Config
 ```
-bash ./scripts/FASTA.sh ./scripts/
-```
 
-with the proper taxon name filled in.
+where `Ancestral_Sequence_Config` is the full path to the configuraiton file for the 2D site frequency spectrum and Fst estimations.
 
 ## Input files
 
-#### Scripts
-- Script filename: `FASTA.sh`
-- example configuration file: `.conf`
+All inputs should be specified in `Ancestral_Sequence_Config`.
 
-#### Necessary input files
-- `data/TAXON1_samples.txt` bam list
+### Common Variables
+This method does **not** make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config).
+
+### Method-Specific Variable
+This variable is specific to this method:
+
+| Variable | Function |
+| -------- | -------- |
+| `ANC_BAM` | The full path to the BAM file to be converted |
+
+
+## Method Parameters
+The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:
+
+| Parameter | Function |
+| --------- | -------- |
+| `DO_FASTA` | Convert BAM format to fasta format |
+| `DO_COUNTS` | Calculate various counts statistics |
 
 ## Output files
+> *To be fixed*
+
 - `results/TAXON1_Intergenic.arg` details of arguments
-
-## Mandatory `2DSFS_TAXON1.TAXON2.conf` variables
-
-- `TAXON1` first taxon name
-
-## Optional `2DSFS_TAXON1.TAXON2.conf` variables
-
-- `DO_SAF` creates SFS (default=2)
