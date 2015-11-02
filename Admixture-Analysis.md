@@ -39,5 +39,6 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | `MIN_MAF` | Minimum minor allele frequency filter |
 
 ## Output files
+> *To be fixed*
 
 - `results/TAXON_DerivedSFS`
