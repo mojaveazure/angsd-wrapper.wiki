@@ -1,45 +1,54 @@
-ANSGD genotype likelihoods calculation. See [ANGSD](http://popgen.dk/angsd/index.php/Genotype_likelihoods) for full details on this method.
+Estimate genotype likelihood using [ANGSD](http://www.popgen.dk/angsd/index.php/Main_Page). Please see ANGSD's [tutorial page](http://popgen.dk/angsd/index.php/Genotype_likelihoods) for full details on this method.
 
-To use this method, you would run:
+## Basic Usage
 
+To run this method, use the following command
+
+```shell
+angsd-wrapper 2DSFS 2D_SFS_Fst_Config
 ```
-bash ./scripts/GL.sh ./scripts/GL_TAXON.conf
-```
 
-with the proper taxon name filled in.
-
-- Script filename: `scripts/GL.sh`
-- Configuration file file: `scripts/GL_TAXON.conf`
+where `2D_SFS_Fst_Config` is the full path to the configuraiton file for the 2D site frequency spectrum and Fst estimations.
 
 ## Input files
 
-#### Scripts
-- `scripts/GL.sh`
-- `scripts/GL_TAXON.conf`
+All inputs should be specified in `2D_SFS_Fst_Config`.
 
-#### Necessary input files
-- `data/TAXON_samples.txt` bam list
-- `data/TAXON_F.txt` inbreeding coefficients
+### Common Variables
+This method does make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config), those that are used are listed below:
+
+| Variable | Function |
+| -------- | -------- |
+| `SAMPLE_LIST` | A list of samples to be used in calculations |
+| `SAMPLE_INBREEDING` | A list of inbreeding coefficients, where each line here corresponds to a line in `SAMPLE_LIST` |
+| `ANC_SEQ` | Path to ancestral sequence |
+| `REF_SEQ` | Path to reference sequence |
+| `PROJECT` | Name given to all outputs in ANGSD-wrapper |
+| `SCRATCH` | Place to store files, the full path is `SCRATCH/Project/GenotypeLikelihoods` |
+| `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
+
+### Method-Specific Variables
+This method has *no* method-specifc variables
+
+## Method Parameters
+The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:
+
+| Parameter | Function |
+| --------- | -------- |
+| `DO_MAJORMINOR` | Estimate major/minor alleles |
+| `UNIQUE_ONLY` | Use uniquely mapped reads only |
+| `MIN_MAPQ` | Minimum base mapping quality |
+| `MIN_BASEQUAL` | Minimum base quality score |
+| `GT_LIKELIHOOD` | Estimate genotype likelihoods |
+| `DO_GENO` | Call genotypes and setup the output |
+| `DO_POST` | Estimate the posterior genotype probability |
+| `POST_CUTOFF` | Floor limit for the posterior probability |
+| `DO_MAF` | Calculate per-site frequencies |
+| `SNP_PVAL` | P-value cutoff for calling SNPs |
+| `MIN_IND` | Minimum number of individuals needed to use this site |
+| `N_CORES` | Number of cores to use, please do not set above the limits of your system |
 
 ## Output files
+> *To be fixed*
 
 - `results/TAXON_DerivedSFS`
-
-## Mandatory `SFS_TAXON.conf` Variables
-
-- `TAXON`
-
-## Optional `SFS_TAXON.conf` Variables
-
-- `DO_GENO` call genotypes and set up output (default=7)
-- `UNIQUE_ONLY` uniquely mapped reads (default=0)
-- `MIN_BASEQUAL` minimum base quality (default=20)
-- `MIN_IND` minimum number of individuals needed to use site (default=1)
-- `GT_LIKELIHOOD` estimate genotype likelihoods (default=2)
-- `MIN_MAPQ` minimum base mapping quality to use (default=30)
-- `N_CORES` number of cores to use (default=32)
-- `DO_MAJORMINOR` estimate major/minor alleles (default=1)
-- `DO_POST` estimate posterior genotype probability (default=1)
-- `POST_CUTOFF` posterior floor limit (default=0.95)
-- `DO_MAF` calculate per site frequencies (default=2)
-- `SNP_PVAL` p-value cutoff for calling SNPs (default=1e-6)
