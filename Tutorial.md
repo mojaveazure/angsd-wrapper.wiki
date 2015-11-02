@@ -159,20 +159,23 @@ Most of the other variables and parameters are set up to run smoothly. For now, 
 OVERRIDE=true
 ```
 
-### Note: How ANGSD-wrapper Knows What to do
+---
+>### Note: How ANGSD-wrapper Knows What to do
 
-ANGSD-wrapper has several functions, or wrappers, built into it. These are predefined and very specific. The syntax for running ANGSD-wrapper is as follows:
+>ANGSD-wrapper has several functions, or wrappers, built into it. These are predefined and very specific. The syntax for running ANGSD-wrapper is as follows:
 
-```shell
-angsd-wrapper <wrapper> <configuration file>
-```
+>```shell
+>angsd-wrapper <wrapper> <configuration file>
+>```
 
-Where `<wrapper>` is one of the wrappers that ANGSD-wrapper can perform and `<configuration file>` is the full path to the configuration file we set up for it. To see a full list of wrapper that ANGSD-wrapper has and how to call them, run the following command:
+>Where `<wrapper>` is one of the wrappers that ANGSD-wrapper can perform and `<configuration file>` is the full path to the configuration file we set up for it. To see a full list of wrapper that ANGSD-wrapper has and how to call them, run the following command:
 
-```shell
-angsd-wrapper
-```
-This will display a usage message with the wrappers ANGSD-wrapper has and how to call them. Capitalization and spelling are very important with ANGSD-wrapper; you **must** type out what you see in the usage message to get ANGSD-wrapper to run. Also, you don't have to use our presupplied configuration files with ANGSD-wrapper, but you *do* need to have all of the variable definitions that we have supplied.
+>```shell
+>angsd-wrapper
+>```
+>This will display a usage message with the wrappers ANGSD-wrapper has and how to call them. Capitalization and spelling are very important with ANGSD-wrapper; you **must** type out what you see in the usage message to get ANGSD-wrapper to run. Also, you don't have to use our presupplied configuration files with ANGSD-wrapper, but you *do* need to have all of the variable definitions that we have supplied.
+
+---
 
 Now, lets calculate a site frequency spectrum using ANGSD-wrapper:
 
