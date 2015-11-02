@@ -5,7 +5,8 @@ This is a list of all possible parameters for various methods in ANGSD-wrapper
 Calculate allele frequencies
 
 ### Values
-
+| Possible value | Meaning |
+| -------------- | ------- |
 | 0 | Calculate per-site frequencies |
 | 1 | Frequency with fixed major and minor alleles |
 | 2 | Frequency, with fixed major alleles and unkown minor alleles |
@@ -22,6 +23,8 @@ Calculate allele frequencies
 Calculate the posterior probability
 
 ### Values
+| Possible value | Meaning |
+| -------------- | ------- |
 | 0 | Calculate posterior probability from genotype probabilities |
 | 1 | Use the per-site frequency as a prior |
 | 2 | Use a uniform prior |
