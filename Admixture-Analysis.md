@@ -1,0 +1,43 @@
+This method performs an admixture analysis using [ngsAdmix](http://www.popgen.dk/software/index.php/NgsAdmix), please see their tutorial page for full details on this method.
+
+## Basic Usage
+
+To run this method, use the following command
+
+```shell
+angsd-wrapper Admixture Admixture_Config
+```
+
+where `Admixture_Config` is the full path to the configuraiton file for the 2D site frequency spectrum and Fst estimations.
+
+## Input files
+
+All inputs should be specified in `Admixture_Config`.
+
+### Common Variables
+This method does make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config), those that are used are listed below:
+
+| Variable | Function |
+| -------- | -------- |
+| `PROJECT` | Name given to all outputs in ANGSD-wrapper |
+| `SCRATCH` | Place to store files, the full path is `SCRATCH/Project/Admixture` |
+
+### Method-Specific Variable
+This variable is specific to this method:
+
+| Variable | Function |
+| -------- | -------- |
+| `LIKELIHOOD` | The likelihood file calculated from the site frequency spectrum, this should be the `beagle.gz` file |
+
+## Method Parameters
+The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:
+
+| Parameter | Function |
+| --------- | -------- |
+| `K` | Maximum number of ancestral populations to be inferred |
+| `N_CORES` | Number of cores to use, please do not set above the limits of your system |
+| `MIN_MAF` | Minimum minor allele frequency filter |
+
+## Output files
+
+- `results/TAXON_DerivedSFS`
