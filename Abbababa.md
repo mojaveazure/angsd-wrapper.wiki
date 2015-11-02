@@ -1,18 +1,31 @@
-ANSGD ABBA BABA calculation. See [ANGSD](http://popgen.dk/angsd/index.php/Abbababa) for full details on this method.
+This method calculates Abbababa statistics using [ANGSD](http://www.popgen.dk/angsd/index.php/Main_Page). Please see ANGSD's [tutorial page](http://popgen.dk/angsd/index.php/Abbababa) for full details on this method.
 
-To use this method, you would run:
+# This method is **NOT** yet implemented
 
+## Basic Usage
+
+To run this method, use the following command
+
+```shell
+angsd-wrapper Abbababa Abbababa_Config
 ```
-bash ./scripts/ABBA_BABA.sh ./scripts/ABBA_BABA_TAXON.conf
-```
 
-with the proper taxon name filled in.
+where `Abbababa_Config` is the full path to the configuraiton file for the 2D site frequency spectrum and Fst estimations.
 
 ## Input files
 
-#### Scripts
-- `scripts/ABBA_BABA.sh`
-- `scripts/ABBA_BABA_TAXON.conf`
+All inputs should be specified in `Abbababa_Config`.
+
+### Common Variables
+This method does make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config), those that are used are listed below:
+
+| Variable | Function |
+| -------- | -------- |
+| `ANC_SEQ` | Path to ancestral sequence |
+| `REF_SEQ` | Path to reference sequence |
+| `PROJECT` | Name given to all outputs in ANGSD-wrapper |
+| `SCRATCH` | Place to store files, the full path is `SCRATCH/Project/2DSFS` |
+| `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
 
 #### Necessary input files
 - `data/TAXON_samples.txt` bam list
