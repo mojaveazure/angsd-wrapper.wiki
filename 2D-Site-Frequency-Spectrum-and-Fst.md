@@ -55,6 +55,7 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | `DO_MAJORMINOR` | Estimate major/minor alleles |
 | `DO_MAF` | Calculate per-site frequencies |
 | `DO_POST` | Calculate the posterior probability using per-site frequencies |
+| `BLOCKSIZE` | Number of site in each chunk |
 | `OVERRIDE` | If `true`, will recalculate files that already exist |
 
 ## Output files
