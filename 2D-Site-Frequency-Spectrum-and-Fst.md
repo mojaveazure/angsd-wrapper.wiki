@@ -38,14 +38,28 @@ These variables are specific to this method:
 | G2_SAMPLE_LIST | A list with the full file path to all BAM files in `GROUP_2`|
 | G2_INBREEDING | A list of inbreeding coefficients for `GROUP_2` |
 
+## Method Parameters
+The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:
 
-#### Necessary input files
-- `data/TAXON1_samples.txt` bam list
-- `data/TAXON1_F.txt` inbreeding coefficients
-- `data/TAXON2_samples.txt` bam list
-- `data/TAXON2_F.txt` inbreeding coefficients
+| Parameter | Function |
+| --------- | -------- |
+| `DO_SAF` | Creates a site frequency spectrum |
+| `UNIQUE_ONLY` | Use uniquely mapped reads only |
+| `MIN_BASEQUAL` | Minimum base quality score |
+| `BAQ` | Adjust Q scores around indels |
+| `MIN_IND1` | Minimum number of individuals in `GROUP_1` needed to use this site |
+| `MIN_IND2` | Minimum number of individuals in `GROUP_2` needed to use this site |
+| `GT_LIKELIHOOD` | Estimates genotype likelihoods |
+| `MIN_MAPQ` | Minimum base mapping quality |
+| `N_CORES` | Number of cores to use, please do not set above the limits of your system |
+| `DO_MAJORMINOR` | Estimate major/minor alleles |
+| `DO_MAF` | Calculate per-site frequencies |
+| `DO_POST` | Calculate the posterior probability using per-site frequencies |
+| `OVERRIDE` | If `true`, will recalculate files that already exist |
 
 ## Output files
+> *To be fixed*
+
 - `results/TAXON1_Intergenic.arg` details of arguments
 - `results/TAXON1_Intergenic.saf` site frequency data
 - `results/TAXON1_Intergenic.mafs.gz` minor allele frequencies
@@ -68,28 +82,3 @@ These variables are specific to this method:
 - `results/2DSFS_Intergenic.TAXON1.TAXON2.sfs` 2DSFS results
 
 The `2DSFS_Intergenic.*.sfs` file will contain the 2DSFS results in matrix form. Files labeled as `Conditioned` are the results of the second SFS calculation conditioned on sites in the intersect file. The intersect file is needed for Fst analysis.
-
-## Mandatory `2DSFS_TAXON1.TAXON2.conf` variables
-
-- `TAXON1` first taxon name
-- `TAXON2` second taxon name
-- `TAXON_LIST1` filename of first taxon bam list
-- `TAXON_LIST2` filename of second taxon bam list
-- `TAXON_INBREEDING1` filename of first taxon inbreeding coefficients
-- `TAXON_INBREEDING2` filename of second taxon inbreeding coefficients
-- `REGIONS` either in the format of `chromosome:` for a single chromosome or a filename of a list of regions in this format
-
-## Optional `2DSFS_TAXON1.TAXON2.conf` variables
-
-- `DO_SAF` creates SFS (default=2)
-- `UNIQUE_ONLY` uniquely mapped reads (default=0)
-- `MIN_BASEQUAL`minimum base quality (default=20)
-- `BAQ` adjust Q scores around indels (default=1)
-- `MIN_IND1` minimum number of individuals in TAXON1 needed to use this site (default=1)
-- `MIN_IND2` minimum number of individuals in TAXON2 needed to use this site (default=1)
-- `GT_LIKELIHOOD` estimate genotype likelihoods (default=2)
-- `MIN_MAPQ` minimum base mapping quality (default=30)
-- `N_CORES` number of cores to use (default=16) make sure to adjust this according to what your computer or cluster allows. This may need to be adjusted depending on the memory requirements of your data
-- `DO_MAJORMINOR` estimate major/minor alleles (default=1)
-- `DO_MAF` calculate per site frequencies (default=1)
-- `OVERRIDE` if true, will recalculate files that already exist (default=false)
