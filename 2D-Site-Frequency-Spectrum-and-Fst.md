@@ -1,21 +1,19 @@
 This method calculates a 2D site frequency spectrum as well as estimates Fst using [ANGSD](https://github.com/mfumagalli/ngsPopGen) and [ngsPopGen](https://github.com/mfumagalli/ngsPopGen)
 ANSGD 2DSFS calculation. See [ANGSD](http://popgen.dk/angsd/index.php/2d_SFS_Estimation) for full details on this method.
 
-This method is a necessary first step in order to calculate [Fst](https://github.com/arundurvasula/angsd-wrapper/wiki/ngsTools-FST).
+## Basic Usage
 
-To use this method, you would run:
+To run this method, use the following command
 
+```shell
+angsd-wrapper 2DSFS 2D_SFS_Fst_Config
 ```
-bash ./scripts/2DSFS.sh ./scripts/2DSFS_TAXON1.TAXON2.conf
-```
 
-with the proper taxa names filled in.
+where `2D_SFS_Fst_Config` is the full path to the configuraiton file for the 2D site frequency spectrum and Fst estimations.
 
 ## Input files
 
-#### Scripts
-- Script filename: `2DSFS.sh`
-- example configuration file: `2DSFS_TAXON1.TAXON2.conf`
+All inputs should be specified in `2D_SFS_Fst_Config`. This method does make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki)
 
 #### Necessary input files
 - `data/TAXON1_samples.txt` bam list

@@ -1,0 +1,1 @@
+The `Common_Config` file holds values that are used by multiple methods in ANGSD-wrapper
