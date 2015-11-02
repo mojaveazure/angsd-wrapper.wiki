@@ -1,6 +1,6 @@
 [Home](https://github.com/mojaveazure/angsd-wrapper/wiki)
 
-[Installation and Tutorial](https://github.com/mojaveazure/angsd-wrapper/blob/master/Tutorial.md)
+[Installation and Tutorial](https://github.com/mojaveazure/angsd-wrapper/wiki/Tutorial)
 
 [Methods](https://github.com/mojaveazure/angsd-wrapper/wiki/Methods)
 
