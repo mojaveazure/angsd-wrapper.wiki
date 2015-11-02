@@ -1,24 +1,54 @@
-Method for calculating inbreeding coefficients using [ngsF](https://github.com/fgvieira/ngsF). See the [paper](http://genome.cshlp.org/content/23/11/1852.full) for full details on the method.
+This method calculates inbreeding coefficients using [ngsF](https://github.com/fgvieira/ngsF). Please see the [paper](http://genome.cshlp.org/content/23/11/1852.full) for full details on the method.
 
-To run this method you should run:
+## Basic Usage
 
+To run this method, use the following command
+
+```shell
+angsd-wrapper 2DSFS Inbreeding_Coefficients_Config
 ```
-bash ./scripts/F.sh ./scripts/F_TAXON.conf
-```
 
-with the proper taxon name filled in.
+where `Inbreeding_Coefficients_Config` is the full path to the configuraiton file for the 2D site frequency spectrum and Fst estimations.
 
 ## Input files
 
-#### Scripts
+All inputs should be specified in `Inbreeding_Coefficients_Config`.
 
-Script filename: `F.sh`
-example configuration file: `F_TAXON.conf`
+### Common Variables
+This method does make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config), those that are used are listed below:
 
-#### Necessary input files
-- `data/TAXON_samples.txt` bam list
+| Variable | Function |
+| -------- | -------- |
+| `SAMPLE_LIST` | A list of samples to be used in calculations |
+| `SAMPLE_INBREEDING` | A list of inbreeding coefficients, where each line here corresponds to a line in `SAMPLE_LIST` |
+| `ANC_SEQ` | Path to ancestral sequence |
+| `REF_SEQ` | Path to reference sequence |
+| `PROJECT` | Name given to all outputs in ANGSD-wrapper |
+| `SCRATCH` | Place to store files, the full path is `SCRATCH/Project/GenotypeLikelihoods` |
+| `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
+
+### Method-Specific Variables
+This method has *no* method-specifc variables
+
+## Method Parameters
+The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:
+
+| Parameter | Function |
+| --------- | -------- |
+| `MIN_BASEQUAL` | Minimum base quality score |
+| `GT_LIKELIHOOD` | Estimates genotype likelihoods |
+| `DO_GLF` | Specify the output filetype |
+| `MIN_MAPQ` | Minimum base mapping quality |
+| `N_CORES` | Number of cores to use, please do not set above the limits of your system |
+| `DO_MAJORMINOR` | Estimate major/minor alleles |
+| `DO_MAF` | Calculate per-site frequencies |
+| `SNP_PVAL` | P-value cutoff for calling SNPs |
+| `OVERRIDE` | If `true`, will recalculate files that already exist |
+| `MIN_EPSILON` | Epsilon value for EM converging |
+| `SEED` | Set the seed value, used the random number generator by default |
 
 ## Output files
+> *To be fixed*
 
 - `results/TAXON.approx_indF` results from approximate EM calculation--used as a prior for full EM
 - `results/TAXON.approx_indF.pars` binary file
@@ -26,22 +56,3 @@ example configuration file: `F_TAXON.conf`
 - `results/TAXON.indF.pars` binary file
 
 Final results are in the `*.indF` file. Files labeled `*.approx.indF` are rough estimate files to speed up analysis in the full EM step of the calculation.
-
-## Mandatory `F_TAXON.conf` variables
-- `TAXON` name of taxon used
-- `TAXON_LIST` filename of bam list
-- `ANC_SEQ` filename of ancestral sequence used **this should already be in your common variables file**
-- `REF_SEQ` filename of reference sequence used **this should already be in your common variables file**
-
-## Optional `F_TAXON.conf` variables
-- `MIN_BASEQUAL` minimum base quality (default=20) 
-- `GT_LIKELIHOOD` estimate genotype likelihoods (default=1)
-- `DO_GLF` type of GL output filetype (default=3)
-- `MIN_MAPQ` minimum base mapping quality (default=30)
-- `N_CORES` number of cores to use (default=32) make sure to adjust this according to what your computer or cluster allows. This may need to be adjusted depending on the memory requirements of your data
-- `DO_MAJORMINOR` estimate major/minor alleles (default=1)
-- `DO_MAF` calculate per site frequencies (default=1)
-- `SNP_PVAL=1e-6` p-value limit for calling SNPs (default=1e-6) *removing invariant sites with a light SNP call greatly decreases computational time and numerical instability*
-- `OVERRIDE` if true, will recalculate files that already exist (default=false)
-- `SEED=12345` set for approx. EM--do not change
-- `MIN_EPSILON=1e-9` epsilon value for EM converging. A smaller number will greatly increase computational time. 1e-7 or smaller recommended for proper converging, but adjust if computational time too intensive (default=1e-9)

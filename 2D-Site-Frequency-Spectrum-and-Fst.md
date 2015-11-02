@@ -1,5 +1,4 @@
-This method calculates a 2D site frequency spectrum as well as estimates Fst using [ANGSD](http://www.popgen.dk/angsd/index.php/Main_Page) and [ngsPopGen](https://github.com/mfumagalli/ngsPopGen)
-ANSGD 2DSFS calculation. See [ANGSD](http://popgen.dk/angsd/index.php/2d_SFS_Estimation) for full details on this method.
+This method calculates a 2D site frequency spectrum as well as estimates Fst using [ANGSD](http://www.popgen.dk/angsd/index.php/Main_Page) and [ngsPopGen](https://github.com/mfumagalli/ngsPopGen). Please see ANGSD's [tutorial page](http://popgen.dk/angsd/index.php/2d_SFS_Estimation) and the [tutorial page](https://github.com/mfumagalli/ngsTools/blob/master/TUTORIAL.md) at ngsTools for full details.
 
 ## Basic Usage
 
