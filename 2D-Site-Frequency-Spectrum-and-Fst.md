@@ -20,23 +20,23 @@ This method does make use of [`Common_Config`](https://github.com/mojaveazure/an
 
 | Variable | Function |
 | -------- | -------- |
-| ANC_SEQ | Path to ancestral sequence |
-| REF_SEQ | Path to reference sequence |
-| Project | Name given to all outputs in ANGSD-wrapper |
-| Scratch | Place to store files, the full path is `SCRATCH/Project/2DSFS` |
-| Regions | Limit the scope of ANGSD-wrapper to certain regions |
+| `ANC_SEQ` | Path to ancestral sequence |
+| `REF_SEQ` | Path to reference sequence |
+| `PROJECT` | Name given to all outputs in ANGSD-wrapper |
+| `SCRATCH` | Place to store files, the full path is `SCRATCH/Project/2DSFS` |
+| `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
 
 ### Method-Specific Variables
 These variables are specific to this method:
 
 | Variable | Function |
 | -------- | -------- |
-| GROUP_1 | The name of the first population |
-| G1_SAMPLE_LIST | A list with the full file path to all BAM files in `GROUP_1`|
-| G1_INBREEDING | A list of inbreeding coefficients for `GROUP_1` |
-| GROUP_2 | The name of the second population |
-| G2_SAMPLE_LIST | A list with the full file path to all BAM files in `GROUP_2`|
-| G2_INBREEDING | A list of inbreeding coefficients for `GROUP_2` |
+| `GROUP_1` | The name of the first population |
+| `G1_SAMPLE_LIST` | A list with the full file path to all BAM files in `GROUP_1`|
+| `G1_INBREEDING` | A list of inbreeding coefficients for `GROUP_1` |
+| `GROUP_2` | The name of the second population |
+| `G2_SAMPLE_LIST` | A list with the full file path to all BAM files in `GROUP_2`|
+| `G2_INBREEDING` | A list of inbreeding coefficients for `GROUP_2` |
 
 ## Method Parameters
 The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:
