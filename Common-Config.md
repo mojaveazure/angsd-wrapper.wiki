@@ -1,1 +1,11 @@
-The `Common_Config` file holds values that are used by multiple methods in ANGSD-wrapper
+The `Common_Config` file holds variables that are used by multiple methods in ANGSD-wrapper:
+
+| Variable | Function |
+| -------- | -------- |
+| `SAMPLE_LIST` | A list of samples to be used in calculations |
+| `SAMPLE_INBREEDING` | A list of inbreeding coefficients, where each line here corresponds to a line in `SAMPLE_LIST` |
+| `ANC_SEQ` | Path to ancestral sequence |
+| `REF_SEQ` | Path to reference sequence |
+| `PROJECT` | Name given to all outputs in ANGSD-wrapper |
+| `SCRATCH` | Place to store files, the full path is `SCRATCH/Project/<name of method>` |
+| `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
