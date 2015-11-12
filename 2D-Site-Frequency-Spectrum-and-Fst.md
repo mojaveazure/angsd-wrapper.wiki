@@ -20,7 +20,6 @@ This method does make use of [`Common_Config`](https://github.com/mojaveazure/an
 | Variable | Function |
 | -------- | -------- |
 | `ANC_SEQ` | Path to ancestral sequence |
-| `REF_SEQ` | Path to reference sequence |
 | `PROJECT` | Name given to all outputs in ANGSD-wrapper |
 | `SCRATCH` | Place to store files, the full path is `SCRATCH/Project/2DSFS` |
 | `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
@@ -55,30 +54,29 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | `DO_MAF` | Calculate per-site frequencies |
 | `DO_POST` | Calculate the posterior probability using per-site frequencies |
 | `BLOCKSIZE` | Number of site in each chunk |
+| `RELATIVE` | Use of relative frequencies or absolute counts |
+| `MAX_LIKE` | Compute joint allele frequency |
 | `OVERRIDE` | If `true`, will recalculate files that already exist |
 
 ## Output files
-> *To be fixed*
 
-- `results/TAXON1_Intergenic.arg` details of arguments
-- `results/TAXON1_Intergenic.saf` site frequency data
-- `results/TAXON1_Intergenic.mafs.gz` minor allele frequencies
-- `results/TAXON1_Intergenic.saf.pos.gz` position data of the saf file
-- `results/TAXON2_Intergenic.arg` details of arguments
-- `results/TAXON2_Intergenic.saf` site frequency data
-- `results/TAXON2_Intergenic.mafs.gz` minor allele frequencies
-- `results/TAXON2_Intergenic.saf.pos.gz` position data of the saf file
-- `results/intersect.TAXON1.TAXON2_intergenic.txt` overlapping sites of both taxa
-- `results/intersect.TAXON1.TAXON2_intergenic.txt.bin` binary intersect file
-- `results/intersect.TAXON1.TAXON2_intergenic.txt.idx` intersect file index
-- `results/TAXON1_Intergenic_Conditioned.arg` details of arguments
-- `results/TAXON1_Intergenic_Conditioned.saf` site frequency data
-- `results/TAXON1_Intergenic_Conditioned.mafs.gz` minor allele frequencies
-- `results/TAXON1_Intergenic_Conditioned.saf.pos.gz` position data of the saf file
-- `results/TAXON2_Intergenic_Conditioned.arg` details of arguments
-- `results/TAXON2_Intergenic_Conditioned.saf` site frequency data
-- `results/TAXON2_Intergenic_Conditioned.mafs.gz` minor allele frequencies
-- `results/TAXON2_Intergenic_Conditioned.saf.pos.gz` position data of the saf file
-- `results/2DSFS_Intergenic.TAXON1.TAXON2.sfs` 2DSFS results
+| Naming Scheme | Contents |
+| ------------- | -------- |
+| `GROUP_1_Intergenic.arg` | Details of arguments for `GROUP_1` |
+| `GROUP_1_Intergenic.saf[.gz]` | Site frequency data for `GROUP_1` in old (`.saf`) and new (`saf.gz`) formats |
+| `GROUP_1_Intergenic.saf.idx` | Index of site frequency data for `GROUP_1` |
+| `GROUP_1_Intergenic.mafs.gz` | Minor allele frequencies for `GROUP_1` |
+| `GROUP_1_Intergenic.saf.pos.gz` | Position data of the saf file `GROUP_1` |
+| `GROUP_2_Intergenic.arg` | Details of arguments for `GROUP_2` |
+| `GROUP_2_Intergenic.saf[.gz]` | Site frequency data for `GROUP_2` in old (`.saf`) and new (`saf.gz`) formats |
+| `GROUP_2_Intergenic.saf.idx` | Index of site frequency data for `GROUP_2` |
+| `GROUP_2_Intergenic.mafs.gz` | Minor allele frequencies for `GROUP_2` |
+| `GROUP_2_Intergenic.saf.pos.gz` | Position data of the saf file for `GROUP_2` |
+| `shared.pos` | Overlapping sites of both groups |
+| `2DSFS_Intergenic.GROUP_1.GROUP_2.sfs` | 2DSFS results |
+| `GROUP_1.GROUP_2.spectrum.txt` | The prior spectrum data for Fst estimations |
+| `GROUP_1.GROUP_2.fst` | Fst results in a tab-delimited table|
 
-The `2DSFS_Intergenic.*.sfs` file will contain the 2DSFS results in matrix form. Files labeled as `Conditioned` are the results of the second SFS calculation conditioned on sites in the intersect file. The intersect file is needed for Fst analysis.
+The `2DSFS_Intergenic.GROUP_1.GROUP_2.sfs` file will contain the 2DSFS results in matrix form. Modern versions of ANGSD automatically calculate 2DSFS on intersecting regions.
+
+The .fst outfile will contain results in a tab-delimited file with columns "A, AB, f, FST, Pvar; where A is the expectation of genetic variance between populations, AB is the expectation of the total genetic variance, f is the correcting factor for the ratio of expectations, Fst is the per-site Fst value, Pvar is the probability for the site of being variable" ([mfumagalli](https://github.com/mfumagalli/ngsPopGen)). There are no headers in the `.fst` outfile.
