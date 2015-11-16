@@ -12,7 +12,7 @@ These are the methods included with angsd-wrapper. Entries marked with * can be 
 
 [Inbreeding Coefficients](https://github.com/mojaveazure/angsd-wrapper/wiki/Inbreeding-Coefficients)
 
-[Principle Component Analysis*](https://github.com/mojaveazure/angsd-wrapper/wiki/Principle-Components-Analysis)
+[Principle Component Analysis*](https://github.com/mojaveazure/angsd-wrapper/wiki/Principle-Component-Analysis)
 
 [Site Frequency Spectrum*](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
 
