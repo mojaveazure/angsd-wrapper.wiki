@@ -1,5 +1,12 @@
 This method performs an admixture analysis using [ngsAdmix](http://www.popgen.dk/software/index.php/NgsAdmix), please see their tutorial page for full details on this method.
 
+___
+> ## Note:
+> This method requires output from the [site frequency spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum) to run.
+> Please calculate a site frequency spectrum before estimating Thetas
+
+___
+
 ## Basic Usage
 
 To run this method, use the following command
@@ -27,7 +34,7 @@ This variable is specific to this method:
 
 | Variable | Function |
 | -------- | -------- |
-| `LIKELIHOOD` | The likelihood file calculated from the site frequency spectrum, this should be the `beagle.gz` file |
+| `LIKELIHOOD` | The likelihood file calculated from the [site frequency spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum), this should be the `beagle.gz` file |
 
 ## Method Parameters
 The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:

@@ -1,3 +1,5 @@
+# Merged with [2D SFS](https://github.com/mojaveazure/angsd-wrapper/wiki/2D-Site-Frequency-Spectrum-and-Fst)
+
 A method for calculating Fst has been added from the ngsTools PopGen [repository](https://github.com/mfumagalli/ngsPopGen). Please see the tutorial page [here](https://github.com/mfumagalli/ngsTools/blob/master/TUTORIAL.md) for details on the method, or the [paper](http://www.ncbi.nlm.nih.gov/pubmed/23979584).
 
 ## Before running this script

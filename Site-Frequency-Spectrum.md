@@ -1,26 +1,58 @@
-ANSGD SFS calculation. See [ANGSD](http://popgen.dk/angsd/index.php/SFS_Estimation) for full details on this method.
+This method calculates a site frequency spectrum using [ANGSD](http://www.popgen.dk/angsd/index.php/Main_Page). Please see ANGSD's [tutorial page](http://popgen.dk/angsd/index.php/2d_SFS_Estimation).
 
-This method is a necessary first step in order to calculate [Thetas](https://github.com/arundurvasula/angsd-wrapper/wiki/Thetas).
+## Basic Usage
 
-To use this method, you would run:
+To run this method, use the following command
 
+```shell
+angsd-wrapper SFS Site_Frequency_Spectrum_Config
 ```
-bash ./scripts/SFS.sh ./scripts/SFS_TAXON.conf
-```
 
-with the proper taxon name filled in.
+where `Site_Frequency_Spectrum_Config` is the full path to the configuraiton file for the site frequency spectrum.
 
 ## Input files
 
-#### Scripts
-- `scripts/SFS.sh`
-- `scripts/SFS_TAXON.conf`
+All inputs should be specified in `Site_Frequency_Spectrum_Config`.
 
-#### Necessary input files
-- `data/TAXON_samples.txt` bam list
-- `data/TAXON_F.txt` inbreeding coefficients
+### Common Variables
+This method does make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config), those that are used are listed below:
+
+| Variable | Function |
+| -------- | -------- |
+| `SAMPLE_LIST` | A list of samples to be used in calculations |
+| `SAMPLE_INBREEDING` | A list of inbreeding coefficients, where each line here corresponds to a line in `SAMPLE_LIST` |
+| `ANC_SEQ` | Path to ancestral sequence |
+| `PROJECT` | Name given to all outputs in ANGSD-wrapper |
+| `SCRATCH` | Place to store files, the full path is `SCRATCH/Project/SFS` |
+| `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
+
+### Method-Specific Variables
+This method has *no* method-specifc variables
+
+## Method Parameters
+The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:
+
+| Parameter | Function |
+| --------- | -------- |
+| `DO_SAF` | Creates a site frequency spectrum |
+| `UNIQUE_ONLY` | Use uniquely mapped reads only |
+| `MIN_BASEQUAL` | Minimum base quality score |
+| `BAQ` | Adjust Q scores around indels |
+| `MIN_IND1` | Minimum number of individuals needed to use this site |
+| `GT_LIKELIHOOD` | Estimates genotype likelihoods |
+| `DO_GLF` | Format of genotype likelihoods file |
+| `MIN_MAPQ` | Minimum base mapping quality |
+| `N_CORES` | Number of cores to use, please do not set above the limits of your system |
+| `DO_MAJORMINOR` | Estimate major/minor alleles |
+| `DO_GENO` | Peform genotype calling |
+| `DO_MAF` | Calculate per-site frequencies |
+| `DO_POST` | Calculate the posterior probability using per-site frequencies |
+| `OVERRIDE` | If `true`, will recalculate files that already exist |
+
 
 ## Output files
+
+> *to be fixed*
 
 - `results/TAXON_DerivedSFS`
 - `results/TAXON_SFSOut.beagle.gz`
@@ -28,23 +60,3 @@ with the proper taxon name filled in.
 - `results/TAXON_SFSOut.saf`
 - `results/TAXON_SFSOut.arg`
 - `results/TAXON_SFSOut.saf.pos.gz`
-
-## Mandatory `SFS_TAXON.conf` Variables
-
-- `TAXON`
-
-## Optional `SFS_TAXON.conf` Variables
-
-with defaults:
-- `DO_SAF` create SFS (default=2)
-- `UNIQUE_ONLY` uniquely mapped reads (default=0)
-- `MIN_BASEQUAL` minimum base quality (default=20)
-- `BAQ` adjust qscores around indels (as SAMtools) (default=1)
-- `MIN_IND` minimum number of individuals needed to use site (default=1)
-- `GT_LIKELIHOOD` estimate genotype likelihoods (default=2)
-- `MIN_MAPQ` minimum base mapping quality to use (default=30)
-- `N_CORES` number of cores to use (default=32)
-- `DO_MAJORMINOR` estimate major/minor alleles (default=1)
-- `DO_MAF` calculate per site frequencies (default=1)
-- `REGIONS` chromosome and region to use (default="1:")
-- `OVERRIDE` this variable will redo analyses. Set to false if you want to skip

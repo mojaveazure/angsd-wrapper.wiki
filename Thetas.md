@@ -1,56 +1,67 @@
-ANSGD Thetas (diversity stats) calculation. See [ANGSD](http://popgen.dk/angsd/index.php/Thetas) for full details on this method.
+This method esitmates Thetas values and other neutrality statistics. Please see [ANGSD](http://popgen.dk/angsd/index.php/Thetas) for full details on this method.
 
-## Before running this script
+___
+> ## Note:
+> This method requires output from the [site frequency spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum) to run.
+> Please calculate a site frequency spectrum before estimating Thetas
 
-**Note: This is a piggybacked method**
+___
 
-Make sure you have run SFS, the output of which will be used as input for this one i.e. you should run:
+## Basic Usage
 
+To run this method, use the following command
+
+```shell
+angsd-wrapper Thetas Thetas_Config
 ```
-bash ./scripts/SFS.sh ./scripts/SFS_TAXON.conf
-bash ./scripts/THETAS.sh ./scripts/THETAS_TAXON.conf
-```
 
-with the proper taxon name filled in. See the [method page](https://github.com/arundurvasula/angsd-wrapper/wiki/Site-Frequency-Spectrum) for details on running SFS.
+where `Thetas_Config` is the full path to the configuraiton file for the site frequency spectrum.
 
 ## Input files
 
-#### Scripts
-- Script filename: `THETAS.sh`
-- example config file: `THETAS_TAXON.conf`
+All inputs should be specified in `Thetas_Config`.
 
-#### Necessary input files
-- `results/TAXON_DerivedSFS` output from SFS
-- `results/TAXON_SFSOut.mafs.gz` output from SFS
-- `results/TAXON_SFSOut.saf` output from SFS
-- `results/TAXON_SFSOut.saf.pos.gz` output from SFS
-- `data/TAXON_samples.txt` bam list
-- `data/TAXON_F.txt` inbreeding coefficients
+### Common Variables
+This method does make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config), those that are used are listed below:
+
+| Variable | Function |
+| -------- | -------- |
+| `SAMPLE_LIST` | A list of samples to be used in calculations |
+| `SAMPLE_INBREEDING` | A list of inbreeding coefficients, where each line here corresponds to a line in `SAMPLE_LIST` |
+| `ANC_SEQ` | Path to ancestral sequence |
+| `PROJECT` | Name given to all outputs in ANGSD-wrapper |
+| `SCRATCH` | Place to store files, the full path is `SCRATCH/Project/Thetas` |
+| `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
+
+### Method-Specific Variables
+This variable is specific to this method:
+
+| Variable | Function |
+| -------- | -------- |
+| `PEST` | The [site frequency spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum) file, this should be the `DerivedSFS` file |
+
+## Method Parameters
+The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:
+
+| Parameter | Function |
+| --------- | -------- |
+| `DO_SAF` | Creates a site frequency spectrum |
+| `UNIQUE_ONLY` | Use uniquely mapped reads only |
+| `MIN_BASEQUAL` | Minimum base quality score |
+| `BAQ` | Adjust Q scores around indels |
+| `MIN_IND1` | Minimum number of individuals needed to use this site |
+| `GT_LIKELIHOOD` | Estimates genotype likelihoods |
+| `MIN_MAPQ` | Minimum base mapping quality |
+| `N_CORES` | Number of cores to use, please do not set above the limits of your system |
+| `DO_MAJORMINOR` | Estimate major/minor alleles |
+| `DO_MAF` | Calculate per-site frequencies |
+| `DO_THETAS` | Peform Thetas estimation |
+| `OVERRIDE` | If `true`, will recalculate files that already exist |
+| `SLIDING_WINDOW` | Enable sliding window analysis |
+| `WIN` | Window size for sliding window analysis |
+| `STEP` | Step size for sliding window analysis |
 
 ## Output files
+> *to be fixed*
+
 - `results/TAXON_Diversity.thetas.gz` diversity stats
-
-## Mandatory `THETAS_TAXON.conf` Variables
-- `DO_SAF` create SFS (default=2)
-- `UNIQUE_ONLY` uniquely mapped reads (default=1)
-- `MIN_BASEQUAL` minimum base quality (default=20)
-- `BAQ` adjust qscores around indels (as SAMtools) (default=1)
-- `MIN_IND` minimum number of individuals needed to use site (default=1)
-- `GT_LIKELIHOOD` estimate genotype likelihoods (default=2)
-- `MIN_MAPQ` minimum base mapping quality to use (default=30)
-- `N_CORES` number of cores to use (default=32)
-- `DO_MAJORMINOR` estimate major/minor alleles (default=1)
-- `DO_MAF` calculate per site frequencies (default=1)
-- `DO_THETAS` calculate diversity stats (default=1)
-- `OVERRIDE` this variable will redo analyses. Set to false if you want to skip (default=false)
-- `SLIDING_WINDOW` this variable, when set to true will enable sliding window analysis (default=false)
-- `WIN` window size for sliding window analysis (default=50000)
-- `STEP` step size for sliding window analysis (default=10000)
-
-## Optional `THETAS_TAXON.conf` Variables:
-- `UNIX_USER` this variable fills in absolute paths for the rest of the config file and script. It should match the name of the user's home directory.
-- `PROJECT_DIR` absolute path to the location of the analysis folder
-- `ANGSD_DIR`=`${PROJECT_DIR}/angsd`
-- `ANC_SEQ` the path to the ancestral sequence file
-- `REF_SEQ` the path to the reference sequence file
-- `TAXON` the name of the data being analyzed. The script will look for files in the data directory with this name. These files include: `${TAXON}_samples.txt` and `${TAXON}_F.txt`. If these files are not present, the script will not work correctly. `${TAXON}_samples.txt` contains a list of paths to BAM files. Check the data folder for an example. `${TAXON}_F.txt` contains inbreeding coefficients for each of these samples. Check the data folder for an example.
