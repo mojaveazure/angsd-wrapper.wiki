@@ -1,40 +1,49 @@
-NGS PopGen PCA calculation. See [NGSPopGen](https://github.com/mfumagalli/ngsPopGen) for full details on this method.
+This method performs a principle component analysis (PCA) using [ANGSD](http://www.popgen.dk/angsd/index.php/Main_Page) and [ngsPopGen](https://github.com/mfumagalli/ngsPopGen) for PCA calculation. Please see [NGSPopGen](https://github.com/mfumagalli/ngsPopGen) for full details on this method.
 
-To use this method, you would run:
+## Basic Usage
 
+To run this method, use the following command
+
+```shell
+angsd-wrapper PCA Principal_Component_Analysis_Config
 ```
-bash ./scripts/PCA.sh ./scripts/PCA.conf
-```
 
-with the proper taxon name filled in the configuration file.
+where `Principal_Component_Analysis_Config` is the full path to the configuraiton file for the PCA.
 
 ## Input files
 
-#### Scripts
-- `scripts/PCA.sh`
-- `scripts/PCA_TAXON.conf`
+All inputs should be specified in `Principal_Component_Analysis_Config`.
 
-#### Necessary input files
-- `data/TAXON_samples.txt` bam list
+### Common Variables
+This method does make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config), those that are used are listed below:
+
+| Variable | Function |
+| -------- | -------- |
+| `SAMPLE_LIST` | A list of samples to be used in calculations |
+| `PROJECT` | Name given to all outputs in ANGSD-wrapper |
+| `SCRATCH` | Place to store files, the full path is `SCRATCH/Project/2DSFS` |
+| `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
+
+### Method-Specific Variables
+This method has *no* method-specifc variables
+
+## Method Parameters
+The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:
+
+| Parameter | Function |
+| --------- | -------- |
+| `DO_MAF` | Calculate per-site frequencies |
+| `DO_MAJORMINOR` | Estimate major/minor alleles |
+| `DO_GENO` | Call genotypes and setup the output |
+| `DO_POST` | Calculate the posterior probability using per-site frequencies |
+| `N_CORES` | Number of cores to use, please do not set above the limits of your system |
+| `CALL` | *something* |
+| `GT_LIKELIHOOD` | Estimates genotype likelihoods |
+| `N_SITES` | *another something* |
 
 ## Output files
 
+> *To be fixed*
+
 - `results/TAXON_test_PCA.covar` (file to graph)
 - `results/TAXON_test_PCA.geno`
-
-## Mandatory `PCA.conf` Variables
-
-- `TAXON`
-
-## Optional `PCA.conf` Variables
-
-- `UNIQUE_ONLY` uniquely mapped reads (default=0)
-- `MIN_BASEQUAL` minimum base quality (default=20)
-- `BAQ` adjust qscores around indels (as SAMtools) (default=1)
-- `MIN_IND` minimum number of individuals needed to use site (default=1)
-- `MIN_MAPQ` minimum base mapping quality to use (default=30)
-- `N_CORES` number of cores to use (default=32)
-- `DO_COUNTS` count bases at each site after filtering (default=1)
-- `DO_ABBABABA` sample a random base at each position (default=1)
-- `CHECK_BAM_HEADERS` check bam headers (default=0)
-- `BLOCKSIZE` size of each block. **choose a number higher than LD in the populations** (default=1000)

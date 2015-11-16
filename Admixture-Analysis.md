@@ -42,3 +42,10 @@ The parameters for this method can be tweaked as necessary, they have been set f
 > *To be fixed*
 
 - `results/TAXON_DerivedSFS`
+
+| Naming Scheme | Contents |
+| ------------- | -------- |
+| `k.filer` | *stuff* |
+| `fopt.gz` | *stuff* |
+| `k.log` | *stuff* |
+| `k.qopt` | *stuff* |
