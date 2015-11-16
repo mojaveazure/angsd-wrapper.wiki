@@ -2,8 +2,9 @@ This method performs an admixture analysis using [ngsAdmix](http://www.popgen.dk
 
 ___
 > ## Note:
-> This method requires output from the [site frequency spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum) to run.
-> Please calculate a site frequency spectrum before estimating Thetas
+> This method requires output from the [site frequency spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum) to run
+
+> Please calculate a site frequency spectrum before performing admixture analysis
 
 ___
 

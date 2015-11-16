@@ -52,12 +52,13 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 ## Output files
 
-> *to be fixed*
-
 | Naming Scheme | Contents |
+| ------------- | -------- |
 | `PROJECT_DerivedSFS` | Final site frequency spectrum |
-| `PROJECT_SFSOut.beagle.gz` | Genotype likelikhoods |
-| `PROJECT_SFSOut.mafs.gz` | Minor allele frequencies |
-| `PROJECT_SFSOut.saf` | Intermediate site frequency spectrum |
 | `PROJECT_SFSOut.arg` |  Details of arguments |
+| `PROJECT_SFSOut.beagle.gz` | Genotype likelikhoods |
+| `PROJECT_SFSOut.geno.gz` | Genotype calls |
+| `PROJECT_SFSOut.mafs.gz` | Minor allele frequencies |
+| `PROJECT_SFSOut.saf.gz` | Intermediate site frequency spectrum |
+| `PROJECT_SFSOUT.saf.idx` | Index of intermediate site frequency spectrum |
 | `PROJECT_SFSOut.saf.pos.gz` | Position data of the saf file |

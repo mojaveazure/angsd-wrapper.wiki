@@ -2,7 +2,8 @@ This method esitmates Thetas values and other neutrality statistics. Please see 
 
 ___
 > ## Note:
-> This method requires output from the [site frequency spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum) to run.
+> This method requires output from the [site frequency spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum) to run
+
 > Please calculate a site frequency spectrum before estimating Thetas
 
 ___
@@ -62,6 +63,12 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | `STEP` | Step size for sliding window analysis |
 
 ## Output files
-> *to be fixed*
 
-- `results/TAXON_Diversity.thetas.gz` diversity stats
+| Naming Scheme | Contents |
+| ------------- | -------- |
+| `PROJECT_Diversity.arg` | Details of arguments |
+| `PROJECT_Diversity.mafs.gz` | Minor allele frequencies |
+| `PROJECT_Diversity.thetas.gz` | Diversity statistics |
+| `PROJECT_Diversity.thetas.gz.bin` | Binary index of diversity statistics |
+| `PROJECT_Diversity.thetas.gz.idx` | Index of diversity statistics |
+| `PROJECT_Diversity.thetas.gz.pestPG` | Final Thetas estimations |
