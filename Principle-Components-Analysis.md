@@ -43,7 +43,9 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 ## Output files
 
-> *To be fixed*
-
-- `results/TAXON_test_PCA.covar` (file to graph)
-- `results/TAXON_test_PCA.geno`
+| Naming Scheme | Contents |
+| ------------- | -------- |
+| `PROJECT_PCA.arg` | Details of arguments |
+| `PROJECT_PCA.covar` | Results of the principle component analysis |
+| `PROJECT_PCA.geno` | Genotype calls |
+| `PROJECT_PCA.mafs.gz` | Per-site frequencies |
