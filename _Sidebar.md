@@ -1,9 +1,16 @@
-[Home](https://github.com/mojaveazure/angsd-wrapper/wiki)
+## Main information
+ - [Home](https://github.com/mojaveazure/angsd-wrapper/wiki)
+ - [Installation and Tutorial](https://github.com/mojaveazure/angsd-wrapper/wiki/Tutorial)
+ - [FAQ](https://github.com/mojaveazure/angsd-wrapper/wiki/FAQ)
+ - [References](https://github.com/mojaveazure/angsd-wrapper/wiki/References)
 
-[Installation and Tutorial](https://github.com/mojaveazure/angsd-wrapper/wiki/Tutorial)
-
-[Methods](https://github.com/mojaveazure/angsd-wrapper/wiki/Methods)
-
-[FAQ](https://github.com/mojaveazure/angsd-wrapper/wiki/FAQ)
-
-[References](https://github.com/mojaveazure/angsd-wrapper/wiki/References)
+## [Methods](https://github.com/mojaveazure/angsd-wrapper/wiki/Methods)
+ - [2D Site Frequency Spectrum and Fst Estimations](https://github.com/mojaveazure/angsd-wrapper/wiki/2D-Site-Frequency-Spectrum-and-Fst)
+ - [Abbababa](https://github.com/mojaveazure/angsd-wrapper/wiki/Abbababa)
+ - [Admixture](https://github.com/mojaveazure/angsd-wrapper/wiki/NGS-Admix)
+ - [Ancestral Sequence](https://github.com/mojaveazure/angsd-wrapper/wiki/Ancestral-Sequence)
+ - [Genotype Likelihoods](https://github.com/mojaveazure/angsd-wrapper/wiki/Genotype-Likelihoods)
+ - [Inbreeding Coefficients](https://github.com/mojaveazure/angsd-wrapper/wiki/Inbreeding-Coefficients)
+ - [Principle Component Analysis*](https://github.com/mojaveazure/angsd-wrapper/wiki/Principle-Component-Analysis)
+ - [Site Frequency Spectrum*](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
+ - [Thetas Calculator*](https://github.com/arundurvasula/angsd-wrapper/wiki/Thetas)

@@ -1,8 +1,8 @@
-These are the methods included with angsd-wrapper. Entries marked with * can be graphed with the shiny graphing application. 
+These are the methods included with angsd-wrapper. Entries marked with * can be graphed with the shiny graphing application.
 
 [2D Site Frequency Spectrum and Fst*](https://github.com/mojaveazure/angsd-wrapper/wiki/2D-Site-Frequency-Spectrum-and-Fst)
 
-[ABBA BABA/D-Stat*](https://github.com/mojaveazure/angsd-wrapper/wiki/ABBA-BABA)
+[ABBA BABA/D-Stat*](https://github.com/mojaveazure/angsd-wrapper/wiki/Abbababa)
 
 [Admixture*](https://github.com/mojaveazure/angsd-wrapper/wiki/NGS-Admix)
 
