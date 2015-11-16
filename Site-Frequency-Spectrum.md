@@ -54,9 +54,10 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 > *to be fixed*
 
-- `results/TAXON_DerivedSFS`
-- `results/TAXON_SFSOut.beagle.gz`
-- `results/TAXON_SFSOut.mafs.gz`
-- `results/TAXON_SFSOut.saf`
-- `results/TAXON_SFSOut.arg`
-- `results/TAXON_SFSOut.saf.pos.gz`
+| Naming Scheme | Contents |
+| `PROJECT_DerivedSFS` | Final site frequency spectrum |
+| `PROJECT_SFSOut.beagle.gz` | Genotype likelikhoods |
+| `PROJECT_SFSOut.mafs.gz` | Minor allele frequencies |
+| `PROJECT_SFSOut.saf` | Intermediate site frequency spectrum |
+| `PROJECT_SFSOut.arg` |  Details of arguments |
+| `PROJECT_SFSOut.saf.pos.gz` | Position data of the saf file |
