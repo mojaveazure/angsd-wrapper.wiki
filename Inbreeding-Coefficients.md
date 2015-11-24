@@ -5,7 +5,7 @@ This method calculates inbreeding coefficients using [ngsF](https://github.com/f
 To run this method, use the following command
 
 ```shell
-angsd-wrapper 2DSFS Inbreeding_Coefficients_Config
+angsd-wrapper Inbreeding Inbreeding_Coefficients_Config
 ```
 
 where `Inbreeding_Coefficients_Config` is the full path to the configuraiton file for the 2D site frequency spectrum and Fst estimations.
