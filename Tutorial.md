@@ -187,7 +187,7 @@ cd ${HOME}/scratch/Rice/SFS/
 ls
 ```
 
-The following are the output files we should see in the SFS directory:
+The following are the output files we should see in the `SFS` directory:
 
 - `Rice_DerivedSFS`
 - `Rice_SFSOut.arg`
@@ -198,7 +198,7 @@ The following are the output files we should see in the SFS directory:
 - `Rice_SFSOut.saf.idx`
 - `Rice_SFSOut.saf.pos.gz`
 
-We'll need the `_DerivedSFS` file for our Thetas estimation and graphing later on.
+We'll need the `Rice_DerivedSFS` file for our Thetas estimation and graphing later on.
 
 ## Thetas Estimation
 
@@ -214,7 +214,7 @@ Open up `Thetas_Config` in your favorite text editor. We have three variables we
 COMMON=${HOME}/software/angsd-wrapper/iplant/Configuration_Files/Common_Config
 ```
 
-Next, we need to specify our pest file. This file comes from our site frequency spectrum; in this case, our file is `_DerivedSFS`. We need to specify this on line 41 of `Thetas_Config`:
+Next, we need to specify our pest file. This file comes from our site frequency spectrum; in this case, our file is `Rice_DerivedSFS`. We need to specify this on line 41 of `Thetas_Config`:
 
 ```shell
 PEST=${HOME}/scratch/Rice/SFS/_DerivedSFS
@@ -239,15 +239,14 @@ cd ${HOME}/scratch/Rice/Thetas/
 ls
 ```
 
-Here we see more files, that are super cool, and that one is my favorite. No, not that one, the one next to it.
+Here we have output files we should see in the `Thetas` directory:
+
 - `Rice_Diversity.arg`
 - `Rice_Diversity.mafs.gz`
 - `Rice_Diversity.thetas.gz`
 - `Rice_Diversity.thetas.gz.bin`
 - `Rice_Diversity.thetas.gz.idx`
 - `Rice_Diversity.thetas.gz.pestPG`
-
-There you go. Isn't it awesome?
 
 ## Admixture Analysis
 
@@ -283,6 +282,7 @@ ls
 ```
 
 Here, we see some more output files in the `Admixture` directory:
+
 - `Rice.2.filter`
 - `Rice.2.fopt.gz`
 - `Rice.2.log`
@@ -329,7 +329,7 @@ cd ${HOME}/scratch/Rice/PCA/
 ls
 ```
 
-More files :D
+Here are the output files we should see in the `PCA` directory:
 - `Rice_PCA.arg`
 - `Rice_PCA.covar`
 - `Rice_PCA.geno`
