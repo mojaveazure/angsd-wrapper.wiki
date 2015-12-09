@@ -141,7 +141,7 @@ Each wrapper function has its own configuration file associated with it. To run 
 ---
 >### Note: A Word About Configuration Files
 
->Each wrapper-specific configuration file is split into three parts: the `COMMON` definition, the 'not-using-common' section, and the wrapper-specifc variables section. If a wrapper utilizes the `Common` definition, it will always be on line 10. The 'not-using-common' section is blocked off by 94 hash marks (`#`). If you are not using the `Common_Config` file, please fill out the variable definitions in this section. Since we're using `Common_Config`, we can skip these lines. finally, the wrapper-specific section includes any other variable definitons as well as parameters for the specific wrapper.
+>Each wrapper-specific configuration file is split into three parts: the `COMMON` definition, the 'not-using-common' section, and the wrapper-specific variables section. If a wrapper utilizes the `Common` definition, it will always be on line 10. The 'not-using-common' section is blocked off by 94 hash marks (`#`). If you are not using the `Common_Config` file, please fill out the variable definitions in this section. Since we're using `Common_Config`, we can skip these lines. finally, the wrapper-specific section includes any other variable definitions as well as parameters for the specific wrapper.
 
 ---
 
@@ -187,17 +187,16 @@ cd ${HOME}/scratch/Rice/SFS/
 ls
 ```
 
-Here we see files. I don't know what they're called, but hopefully we figure this shit out...
+The following are the output files we should see in the SFS directory:
 
-Ta da! Figured it all out, here are the files we should see in the SFS directory:
-- `_DerivedSFS`
-- `_SFSOut.arg`
-- `_SFSOut.beagle.gz`
-- `_SFSOut.geno.gz`
-- `_SFSOut.mafs.gz`
-- `_SFSOut.saf.gz`
-- `_SFSOut.saf.idx`
-- `_SFSOut.saf.pos.gz`
+- `Rice_DerivedSFS`
+- `Rice_SFSOut.arg`
+- `Rice_SFSOut.beagle.gz`
+- `Rice_SFSOut.geno.gz`
+- `Rice_SFSOut.mafs.gz`
+- `Rice_SFSOut.saf.gz`
+- `Rice_SFSOut.saf.idx`
+- `Rice_SFSOut.saf.pos.gz`
 
 We'll need the `_DerivedSFS` file for our Thetas estimation and graphing later on.
 
@@ -241,12 +240,12 @@ ls
 ```
 
 Here we see more files, that are super cool, and that one is my favorite. No, not that one, the one next to it.
-- `_Diversity.arg`
-- `_Diversity.mafs.gz`
-- `_Diversity.thetas.gz`
-- `_Diversity.thetas.gz.bin`
-- `_Diversity.thetas.gz.idx`
-- `_Diversity.thetas.gz.pestPG`
+- `Rice_Diversity.arg`
+- `Rice_Diversity.mafs.gz`
+- `Rice_Diversity.thetas.gz`
+- `Rice_Diversity.thetas.gz.bin`
+- `Rice_Diversity.thetas.gz.idx`
+- `Rice_Diversity.thetas.gz.pestPG`
 
 There you go. Isn't it awesome?
 
@@ -284,22 +283,22 @@ ls
 ```
 
 Here, we see some more output files in the `Admixture` directory:
-- `_.2.filter`
-- `_.2.fopt.gz`
-- `_.2.log`
-- `_.2.qopt`
-- `_.3.filter`
-- `_.3.fopt.gz`
-- `_.3.log`
-- `_.3.qopt`
-- `_.4.filter`
-- `_.4.fopt.gz`
-- `_.4.log`
-- `_.4.qopt`
-- `_.5.filter`
-- `_.5.fopt.gz`
-- `_.5.log`
-- `_.5.qopt`
+- `Rice.2.filter`
+- `Rice.2.fopt.gz`
+- `Rice.2.log`
+- `Rice.2.qopt`
+- `Rice.3.filter`
+- `Rice.3.fopt.gz`
+- `Rice.3.log`
+- `Rice.3.qopt`
+- `Rice.4.filter`
+- `Rice.4.fopt.gz`
+- `Rice.4.log`
+- `Rice.4.qopt`
+- `Rice.5.filter`
+- `Rice.5.fopt.gz`
+- `Rice.5.log`
+- `Rice.5.qopt`
 
 Where each number in the filename correlates with the number of K ancestral populations graphed.
 
@@ -331,20 +330,20 @@ ls
 ```
 
 More files :D
-- `_PCA.arg`
-- `_PCA.covar`
-- `_PCA.geno`
-- `_PCA.mafs.gz`
+- `Rice_PCA.arg`
+- `Rice_PCA.covar`
+- `Rice_PCA.geno`
+- `Rice_PCA.mafs.gz`
 
 ## Graphing
 
-ANGSD-wrapper comes with a visualization package, based off of Rstudio's Shiny platform. To use this, we need to be on a machine that has a graphical user interface (GUI) and a web browser. If you used ANGSD-wrapper on a high performance computing system, please transfer your files to another machine with a GUI so we can run utilize the visualization package. You may need to setup ANGSD-wrapper again.
+ANGSD-wrapper comes with a visualization package, based off of Rstudio's Shiny platform. To use this, we need to be on a machine that has a graphical user interface (GUI) and a web browser. If you used ANGSD-wrapper on a high performance computing system, please transfer your files to another machine with a GUI so we can utilize the visualization package. You may need to setup ANGSD-wrapper again.
 
 The files we need for graphing are:
- - `_Derived_SFS`
- - `.pestPG`
- - All `.qopt` files
- - `_PCA.covar`
+ - `Rice_Derived_SFS`
+ - `Rice.pestPG`
+ - All `Rice.qopt` files
+ - `Rice_PCA.covar`
 
 ### Shiny Graphing
 
