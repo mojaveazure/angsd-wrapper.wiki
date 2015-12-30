@@ -14,4 +14,4 @@
  - [Inbreeding Coefficients](https://github.com/mojaveazure/angsd-wrapper/wiki/Inbreeding-Coefficients)
  - [Principle Component Analysis](https://github.com/mojaveazure/angsd-wrapper/wiki/Principle-Component-Analysis)
  - [Site Frequency Spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
- - [Thetas Estimation](https://github.com/arundurvasula/angsd-wrapper/wiki/Thetas)
+ - [Thetas Estimation](https://github.com/mojaveazure/angsd-wrapper/wiki/Thetas)
