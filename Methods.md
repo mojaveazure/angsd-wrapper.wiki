@@ -4,7 +4,7 @@ These are the methods included with angsd-wrapper. Entries marked with * can be 
 
 [Abbababa*](https://github.com/mojaveazure/angsd-wrapper/wiki/Abbababa)
 
-[Admixture*](https://github.com/mojaveazure/angsd-wrapper/wiki/Admixture-Analysis)
+[Admixture Analysis*](https://github.com/mojaveazure/angsd-wrapper/wiki/Admixture-Analysis)
 
 [Ancestral Sequence](https://github.com/mojaveazure/angsd-wrapper/wiki/Ancestral-Sequence)
 
