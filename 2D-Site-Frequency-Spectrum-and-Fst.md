@@ -37,6 +37,7 @@ These variables are specific to this method:
 | `G2_INBREEDING` | A list of inbreeding coefficients for `GROUP_2` |
 
 ## Method Parameters
+
 The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:
 
 | Parameter | Function |
@@ -80,3 +81,7 @@ The parameters for this method can be tweaked as necessary, they have been set f
 The `2DSFS_Intergenic.GROUP_1.GROUP_2.sfs` file will contain the 2DSFS results in matrix form. Modern versions of ANGSD automatically calculate 2DSFS on intersecting regions.
 
 The .fst outfile will contain results in a tab-delimited file with columns "A, AB, f, FST, Pvar; where A is the expectation of genetic variance between populations, AB is the expectation of the total genetic variance, f is the correcting factor for the ratio of expectations, Fst is the per-site Fst value, Pvar is the probability for the site of being variable" ([mfumagalli](https://github.com/mfumagalli/ngsPopGen)). There are no headers in the `.fst` outfile.
+
+### Visualization
+
+`GROUP_1.GROUP_2.fst` can be visualized with the Shiny graphing interface. A web browser with a graphical user interface is required.

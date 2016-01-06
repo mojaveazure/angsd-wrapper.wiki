@@ -72,3 +72,7 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | `PROJECT_Diversity.thetas.gz.bin` | Binary index of diversity statistics |
 | `PROJECT_Diversity.thetas.gz.idx` | Index of diversity statistics |
 | `PROJECT_Diversity.thetas.gz.pestPG` | Final Thetas estimations |
+
+### Visualization
+
+`PROJECT_Diversity.thetas.gz.pestPG` can be visualized with the Shiny graphing interface. A web browser with a graphical user interface is required.

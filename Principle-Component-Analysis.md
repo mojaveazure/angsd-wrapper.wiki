@@ -49,3 +49,7 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | `PROJECT_PCA.covar` | Results of the principle component analysis |
 | `PROJECT_PCA.geno` | Genotype calls |
 | `PROJECT_PCA.mafs.gz` | Per-site frequencies |
+
+### Visualization
+
+`PROJECT_PCA.covar` can be visualized with the Shiny graphing interface. A web browser with a graphical user interface is required.

@@ -50,10 +50,14 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 
 
-## Output Variables
+## Output Files
 
 | Naming Scheme | Contents |
 | ------------- | -------- |
 | `PROJECT.abbababa.txt` | |
 | `PROJECT.D.abbababa` | |
 | `PROJECT.D.arg` | Details of arguments|
+
+### Visualization
+
+`PROJECT.abbababa.txt` can be visualized with the Shiny graphing interface. A web browser with a graphical user interface is required.

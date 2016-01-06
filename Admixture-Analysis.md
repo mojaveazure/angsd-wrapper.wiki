@@ -51,7 +51,13 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 | Naming Scheme | Contents |
 | ------------- | -------- |
-| `k.filter` | *stuff* |
-| `fopt.gz` | Compressed estimate of frequency at each site for population of size `k` |
-| `k.log` | Information about running of analysis for `k` populations |
-| `k.qopt` | Admixture proportions for all individuals from `k` populations |
+| `PROJECT.k.filter` | *stuff* |
+| `PROJECT.fopt.gz` | Compressed estimate of frequency at each site for population of size `k` |
+| `PROJECT.k.log` | Information about running of analysis for `k` populations |
+| `PROJECT.k.qopt` | Admixture proportions for all individuals from `k` populations |
+
+Where `k` is the number of populations being tested.
+
+### Visualization
+
+`PROJECT.k.qopt` files can be visualized with the Shiny graphing interface. A web browser with a graphical user interface is required.
