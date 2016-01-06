@@ -37,7 +37,7 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | `DO_GENO` | Call genotypes and setup the output |
 | `DO_POST` | Calculate the posterior probability using per-site frequencies |
 | `N_CORES` | Number of cores to use, please do not set above the limits of your system |
-| `CALL` | *something* |
+| `CALL` | Call genotype from maximum probability |
 | `GT_LIKELIHOOD` | Estimates genotype likelihoods |
 | `N_SITES` | *another something* |
 

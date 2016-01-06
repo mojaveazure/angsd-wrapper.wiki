@@ -48,11 +48,13 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | `SEED` | Set the seed value, used the random number generator by default |
 
 ## Output files
-> *To be fixed*
 
-- `results/TAXON.approx_indF` results from approximate EM calculation--used as a prior for full EM
-- `results/TAXON.approx_indF.pars` binary file
-- `results/TAXON.indF` inbreeding coefficient results
-- `results/TAXON.indF.pars` binary file
+| Naming Scheme | Contents |
+| ------------- | -------- |
+| `PROJECT.approx_indF` | Results from approximate EM calculation, used as a prior for full EM |
+| `PROJECT.approx_indF.pars` | Results from approximate EM calculation in binary format |
+| `PROJECT.mafs.gz` | Minor allele frequencies |
+| `PROJECT.indF` | Inbreeding coefficients |
+| `PROJECT.indF.pars` | Inbreeding coefficients in binary format |
 
 Final results are in the `*.indF` file. Files labeled `*.approx.indF` are rough estimate files to speed up analysis in the full EM step of the calculation.
