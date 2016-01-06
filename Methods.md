@@ -1,4 +1,4 @@
-These are the methods included with angsd-wrapper. Entries marked with * can be graphed with the shiny graphing application.
+These are the methods included with angsd-wrapper. Entries marked with `*` can be visualized with the Shiny graphing application.
 
 [2D Site Frequency Spectrum and Fst Estimations*](https://github.com/mojaveazure/angsd-wrapper/wiki/2D-Site-Frequency-Spectrum-and-Fst)
 
