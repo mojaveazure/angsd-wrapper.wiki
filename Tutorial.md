@@ -42,10 +42,10 @@ In the ~~`iplant`~~ directory, there are four directories: three for the three *
 
 | Directory | Contents | File names |
 | --------- | -------- | ---------- |
-| `Maize` | BAM files for *Zea mays* subsp. *mays* <br /> Indecies for BAM files <br /> Inbreeding coefficients for *Zea mays* subsp. *mays* <br /> Sample list | All `.bam` files <br /> All `.bai` files <br /> `Maize.indF` <br /> `Maize_Samples.txt` |
-| `Mexicana` | BAM files for *Zea mexicana* <br /> Indecies for BAM files <br /> Inbreeding coefficients for *Zea mexicana* <br /> Sample list | All `.bam` files <br /> All `.bai` files <br /> `Mexicana.indF` <br /> `Mexicana_Samples.txt` |
-| `Sequences` | Ancestral *Tripsacum dactylodies* sequence <br /> Reference *Zea mays* sequence | `Tripsacum_TDD39103.fa` <br /> `Zea_mays.AGPv3.22.dna.chromosome.fa` |
-| `Teosinte` | BAM files for *Zea mays* subsp. *parviglumis* <br /> Indecies for BAM files <br /> Inbreeding coefficients for *Zea mays* subsp. *parviglumis* <br /> Sample list | All `.bam` files <br /> All `.bai` files <br />  `Teosinte.indF` <br /> `Teosinte_Samples.txt` |
+| `Maize` | <ul><li>BAM files for *Zea mays* subsp. *mays*</li><li>Indecies for BAM files</li><li>Inbreeding coefficients for *Zea mays* subsp. *mays*</li><li>Sample list</li></ul> | <ul><li>All `.bam` files</li><li>All `.bai` files</li><li>`Maize.indF`</li><li>`Maize_Samples.txt`</li></ul> |
+| `Mexicana` | <ul><li>BAM files for *Zea mexicana*</li><li>Indecies for BAM files</li><li>Inbreeding coefficients for *Zea mexicana*</li><li>Sample list</li></ul> | <ul><li>All `.bam` files</li><li>All `.bai` files</li><li>`Mexicana.indF`</li><li>`Mexicana_Samples.txt` </li></ul>|
+| `Sequences` | <ul><li>Ancestral *Tripsacum dactylodies* sequence</li><li>Reference *Zea mays* sequence</li></ul> | <ul><li>`Tripsacum_TDD39103.fa`</li><li>`Zea_mays.AGPv3.22.dna.chromosome.fa`</li></ul> |
+| `Teosinte` | <ul><li>BAM files for *Zea mays* subsp. *parviglumis*</li><li>Indecies for BAM files</li><li>Inbreeding coefficients for *Zea mays* subsp. *parviglumis*</li><li>Sample list</li></ul> | <ul><li>All `.bam` files</li><li>All `.bai` files</li><li> `Teosinte.indF`</li><li>`Teosinte_Samples.txt`</li></ul> |
 
 ANGSD-wrapper has many different routines, or wrappers, that it can perform on a given dataset; we will be working with the Site Frequency Spectrum (SFS), Thetas Estimator, Admixture Analysis, and Principal Component Analysis (PCA) routines for this tutorial. To see all available wrappers, run `angsd-wrapper` without any arguments.
 
