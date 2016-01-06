@@ -1,7 +1,7 @@
 # ANGSD-wrapper Tutorial
 ## Installation
 
-Welcome! This is a short guide to population genetics analysis using ANGSD-wrapper. For additional information on how each wrapper is run, please refer to the `Methods` sidebar. We will be using a test data set containing sequence from *Oryza sativa* and *Oryza glumaepetula*. First, we need to clone the ANGSD-wrapper repository. You need to have git installed to do this. Alternatively, you can download a zip file from the [releases page](https://github.com/arundurvasula/angsd-wrapper/releases) or use the download zip button on the home page of the repository.
+Welcome! This is a short guide to population genetics analysis using ANGSD-wrapper. For additional information on how each wrapper is run, please refer to the `Methods` sidebar. We will be using a test data set containing sequences from *Zea mays* subsp. *parviglumis*, *Zea mays* subsp. *mays*, *Zea mexicana*, and *Tripsacum dactylodies*. First, we need to clone the ANGSD-wrapper repository. You need to have `git` installed to do this. Alternatively, you can download a zip file from the [releases page](https://github.com/arundurvasula/angsd-wrapper/releases) or use the download zip button on the home page of the repository.
 
 ### Dependencies
 
@@ -29,16 +29,23 @@ git clone https://github.com/mojaveazure/angsd-wrapper.git
 cd angsd-wrapper
 ```
 
-ANGSD-wrapper comes with its own version of ANGSD to prevent compatibility breaking changes in ANGSD from affecting ANGSD-wrapper and comes with a few other programs. In order to compile these programs, you must run the following setup routine:
+ANGSD-wrapper comes with its own version of [ANGSD](https://github.com/ANGSD/ANGSD), to prevent compatibility-breaking changes in ANGSD from affecting ANGSD-wrapper, as well as a few other programs. In order to compile these programs, you must run the following setup routine:
 
 ```shell
 ./angsd-wrapper setup please
 source ~/.bash_profile
 ```
 
-This will download and install ANGSD, ngsAdmix, ngsTools, and ngsF. All of these programs are downloaded to the `dependencies` directory. In addition, it will also download and set up a directory with test data. These data are located in the `iplant` directory. Finally, ANGSD-wrapper will be installed system-wide so that it can be used from any working directory. To make sure ANGSD-wrapper installed correctly, run `angsd-wrapper`, without the `./` that we used before.
+This will download and install ANGSD, ngsAdmix, ngsTools, and ngsF. All of these programs are downloaded to the `dependencies` directory. In addition, it will also download and set up a directory with test data. These data are located in the ~~`iplant`~~ directory. Finally, ANGSD-wrapper will be installed system-wide so that it can be used from any working directory. To make sure ANGSD-wrapper installed correctly, run `angsd-wrapper`, without the `./` that we used before.
 
-In the `iplant` directory, there are 12 BAM and BAI files (`[0-11].sub.bam` and `[0-11].sub.bam.bai`), serving as samples and their indices, ancestral (`ancestral.merid_japonica_chr.fa`) and reference (`reference.Oryza_sativa.IRGSP-1.0.23.dna.genome_chr.fa`) sequences, a file with inbreeding coefficients (`InbreedingCoefficients.indF`), a list of regions (`regions.txt`) to be analyzed, and a file with sample names (`SampleNames.txt`).
+In the ~~`iplant`~~ directory, there are four directories: three for the three *Zea* samples that we will be running with and one for the reference and ancestral sequences.
+
+| Directory | Contents | File names |
+| --------- | -------- | ---------- |
+| `Maize` | BAM files for *Zea mays* subsp. *mays* <br /> Indecies for BAM files <br /> Inbreeding coefficients for *Zea mays* subsp. *mays* <br /> Sample list | All `.bam` files <br /> All `.bai` files <br /> `Maize.indF` <br /> `Maize_Samples.txt` |
+| `Mexicana` | BAM files for *Zea mexicana* <br /> Indecies for BAM files <br /> Inbreeding coefficients for *Zea mexicana* <br /> Sample list | All `.bam` files <br /> All `.bai` files <br /> `Mexicana.indF` <br /> `Mexicana_Samples.txt` |
+| `Sequences` | Ancestral *Tripsacum dactylodies* sequence <br /> Reference *Zea mays* sequence | `Tripsacum_TDD39103.fa` <br /> `Zea_mays.AGPv3.22.dna.chromosome.fa` |
+| `Teosinte` | BAM files for *Zea mays* subsp. *parviglumis* <br /> Indecies for BAM files <br /> Inbreeding coefficients for *Zea mays* subsp. *parviglumis* <br /> Sample list | All `.bam` files <br /> All `.bai` files <br />  `Teosinte.indF` <br /> `Teosinte_Samples.txt` |
 
 ANGSD-wrapper has many different routines, or wrappers, that it can perform on a given dataset; we will be working with the Site Frequency Spectrum (SFS), Thetas Estimator, Admixture Analysis, and Principal Component Analysis (PCA) routines for this tutorial. To see all available wrappers, run `angsd-wrapper` without any arguments.
 
