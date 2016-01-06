@@ -1,7 +1,5 @@
 This method calculates Abbababa statistics using [ANGSD](http://www.popgen.dk/angsd/index.php/Main_Page). Please see ANGSD's [tutorial page](http://popgen.dk/angsd/index.php/Abbababa) for full details on this method.
 
-# This method is **NOT** yet implemented
-
 ## Basic Usage
 
 To run this method, use the following command
@@ -16,41 +14,46 @@ where `Abbababa_Config` is the full path to the configuraiton file for the 2D si
 
 All inputs should be specified in `Abbababa_Config`.
 
-### Common Variables
+## Common Variables
+
 This method does make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config), those that are used are listed below:
 
 | Variable | Function |
 | -------- | -------- |
-| `ANC_SEQ` | Path to ancestral sequence |
-| `REF_SEQ` | Path to reference sequence |
+| `SAMPLE_LIST` | A list of samples to be used in calculations |
 | `PROJECT` | Name given to all outputs in ANGSD-wrapper |
-| `SCRATCH` | Place to store files, the full path is `SCRATCH/Project/2DSFS` |
+| `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/Abbababa` |
 | `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
 
-#### Necessary input files
-- `data/TAXON_samples.txt` bam list
-- `data/TAXON_F.txt` inbreeding coefficients
+## Method-Specific Variables
 
-## Output files
+These variables are specific to this method:
 
-- `results/TAXON.abbababa.txt`
-- `results/TAXON.D.abbababa`
-- `results/TAXON.D.arg`
+| Variable | Function |
+| -------- | -------- |
+| `OUTGROUP` | FASTA file to be used as the outgroup for Abbababa tests |
 
-## Mandatory `ABBA_BABA_TAXON.conf` Variables
+### Method Parameters
+The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:
 
-- `TAXON`
+| Parameter | Function |
+| --------- | -------- |
+| `DO_ABBABABA` | Run the Abbababa analysis |
+| `REMOVE_TRANS` | Remove transitions |
+| `UNIQUE_ONLY` | Use uniquely mapped reads only |
+| `MIN_BASEQUAL` | Minimum base quality score |
+| `MIN_IND` | Minimum number of individuals needed to use this site |
+| `MIN_MAPQ` | Minimum base mapping quality |
+| `N_CORES` | Number of cores to use, please do not set above the limits of your system |
+| `CHECK_BAM_HEADERS` | |
+| `BLOCKSIZE` | Number of sites in each chunk |
 
-## Optional `ABBA_BABA_TAXON.conf` Variables
 
-- `UNIQUE_ONLY` uniquely mapped reads (default=0)
-- `MIN_BASEQUAL` minimum base quality (default=20)
-- `BAQ` adjust qscores around indels (as SAMtools) (default=1)
-- `MIN_IND` minimum number of individuals needed to use site (default=1)
-- `MIN_MAPQ` minimum base mapping quality to use (default=30)
-- `N_CORES` number of cores to use (default=32)
-- `DO_FASTA` create fasta file (default=2)
-- `DO_COUNTS` count bases at each site after filtering (default=1)
-- `DO_ABBABABA` sample a random base at each position (default=1)
-- `CHECK_BAM_HEADERS` check bam headers (default=0)
-- `BLOCKSIZE` size of each block. **choose a number higher than LD in the populations** (default=1000)
+
+## Output Variables
+
+| Naming Scheme | Contents |
+| ------------- | -------- |
+| `PROJECT.abbababa.txt` | |
+| `PROJECT.D.abbababa` | |
+| `PROJECT.D.arg` | Details of arguments|

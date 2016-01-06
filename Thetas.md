@@ -31,7 +31,7 @@ This method does make use of [`Common_Config`](https://github.com/mojaveazure/an
 | `SAMPLE_INBREEDING` | A list of inbreeding coefficients, where each line here corresponds to a line in `SAMPLE_LIST` |
 | `ANC_SEQ` | Path to ancestral sequence |
 | `PROJECT` | Name given to all outputs in ANGSD-wrapper |
-| `SCRATCH` | Place to store files, the full path is `SCRATCH/Project/Thetas` |
+| `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/Thetas` |
 | `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
 
 ### Method-Specific Variables

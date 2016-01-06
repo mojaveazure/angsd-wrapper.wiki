@@ -2,7 +2,7 @@ These are the methods included with angsd-wrapper. Entries marked with * can be 
 
 [2D Site Frequency Spectrum and Fst*](https://github.com/mojaveazure/angsd-wrapper/wiki/2D-Site-Frequency-Spectrum-and-Fst)
 
-~~[Abbababa*](https://github.com/mojaveazure/angsd-wrapper/wiki/Abbababa)~~
+[Abbababa*](https://github.com/mojaveazure/angsd-wrapper/wiki/Abbababa)
 
 [Admixture*](https://github.com/mojaveazure/angsd-wrapper/wiki/NGS-Admix)
 

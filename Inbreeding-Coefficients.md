@@ -24,7 +24,7 @@ This method does make use of [`Common_Config`](https://github.com/mojaveazure/an
 | `ANC_SEQ` | Path to ancestral sequence |
 | `REF_SEQ` | Path to reference sequence |
 | `PROJECT` | Name given to all outputs in ANGSD-wrapper |
-| `SCRATCH` | Place to store files, the full path is `SCRATCH/Project/GenotypeLikelihoods` |
+| `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/Inbreeding_Coefficients` |
 | `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
 
 ### Method-Specific Variables

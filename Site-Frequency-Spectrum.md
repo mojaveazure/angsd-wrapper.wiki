@@ -23,7 +23,7 @@ This method does make use of [`Common_Config`](https://github.com/mojaveazure/an
 | `SAMPLE_INBREEDING` | A list of inbreeding coefficients, where each line here corresponds to a line in `SAMPLE_LIST` |
 | `ANC_SEQ` | Path to ancestral sequence |
 | `PROJECT` | Name given to all outputs in ANGSD-wrapper |
-| `SCRATCH` | Place to store files, the full path is `SCRATCH/Project/SFS` |
+| `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/SFS` |
 | `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
 
 ### Method-Specific Variables
@@ -38,7 +38,7 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | `UNIQUE_ONLY` | Use uniquely mapped reads only |
 | `MIN_BASEQUAL` | Minimum base quality score |
 | `BAQ` | Adjust Q scores around indels |
-| `MIN_IND1` | Minimum number of individuals needed to use this site |
+| `MIN_IND` | Minimum number of individuals needed to use this site |
 | `GT_LIKELIHOOD` | Estimates genotype likelihoods |
 | `DO_GLF` | Format of genotype likelihoods file |
 | `MIN_MAPQ` | Minimum base mapping quality |

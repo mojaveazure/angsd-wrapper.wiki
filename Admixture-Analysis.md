@@ -28,7 +28,7 @@ This method does make use of [`Common_Config`](https://github.com/mojaveazure/an
 | Variable | Function |
 | -------- | -------- |
 | `PROJECT` | Name given to all outputs in ANGSD-wrapper |
-| `SCRATCH` | Place to store files, the full path is `SCRATCH/Project/Admixture` |
+| `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/Admixture` |
 
 ### Method-Specific Variable
 This variable is specific to this method:

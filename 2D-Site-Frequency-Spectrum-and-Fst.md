@@ -21,7 +21,7 @@ This method does make use of [`Common_Config`](https://github.com/mojaveazure/an
 | -------- | -------- |
 | `ANC_SEQ` | Path to ancestral sequence |
 | `PROJECT` | Name given to all outputs in ANGSD-wrapper |
-| `SCRATCH` | Place to store files, the full path is `SCRATCH/Project/2DSFS` |
+| `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/2DSFS` |
 | `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
 
 ### Method-Specific Variables
@@ -53,7 +53,7 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | `DO_MAJORMINOR` | Estimate major/minor alleles |
 | `DO_MAF` | Calculate per-site frequencies |
 | `DO_POST` | Calculate the posterior probability using per-site frequencies |
-| `BLOCKSIZE` | Number of site in each chunk |
+| `BLOCKSIZE` | Number of sites in each chunk |
 | `RELATIVE` | Use of relative frequencies or absolute counts |
 | `MAX_LIKE` | Compute joint allele frequency |
 | `OVERRIDE` | If `true`, will recalculate files that already exist |

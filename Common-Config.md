@@ -7,5 +7,5 @@ The `Common_Config` file holds variables that are used by multiple methods in AN
 | `ANC_SEQ` | Path to ancestral sequence |
 | `REF_SEQ` | Path to reference sequence |
 | `PROJECT` | Name given to all outputs in ANGSD-wrapper |
-| `SCRATCH` | Place to store files, the full path is `SCRATCH/Project/<name of method>` |
+| `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/<name of method>` |
 | `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
