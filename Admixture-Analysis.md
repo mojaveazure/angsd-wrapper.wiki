@@ -22,7 +22,7 @@ where `Admixture_Config` is the full path to the configuraiton file for the 2D s
 
 All inputs should be specified in `Admixture_Config`.
 
-### Common Variables
+## Common Variables
 This method does make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config), those that are used are listed below:
 
 | Variable | Function |
@@ -30,7 +30,7 @@ This method does make use of [`Common_Config`](https://github.com/mojaveazure/an
 | `PROJECT` | Name given to all outputs in ANGSD-wrapper |
 | `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/Admixture` |
 
-### Method-Specific Variable
+## Method-Specific Variable
 This variable is specific to this method:
 
 | Variable | Function |

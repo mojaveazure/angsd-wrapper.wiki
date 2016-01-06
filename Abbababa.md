@@ -33,7 +33,7 @@ These variables are specific to this method:
 | -------- | -------- |
 | `OUTGROUP` | FASTA file to be used as the outgroup for Abbababa tests |
 
-### Method Parameters
+## Method Parameters
 The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:
 
 | Parameter | Function |

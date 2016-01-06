@@ -14,7 +14,7 @@ where `Principal_Component_Analysis_Config` is the full path to the configuraito
 
 All inputs should be specified in `Principal_Component_Analysis_Config`.
 
-### Common Variables
+## Common Variables
 This method does make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config), those that are used are listed below:
 
 | Variable | Function |
@@ -24,7 +24,7 @@ This method does make use of [`Common_Config`](https://github.com/mojaveazure/an
 | `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/PCA` |
 | `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
 
-### Method-Specific Variables
+## Method-Specific Variables
 This method has *no* method-specifc variables
 
 ## Method Parameters

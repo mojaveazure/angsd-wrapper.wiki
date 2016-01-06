@@ -14,7 +14,7 @@ where `2D_SFS_Fst_Config` is the full path to the configuraiton file for the 2D 
 
 All inputs should be specified in `2D_SFS_Fst_Config`.
 
-### Common Variables
+## Common Variables
 This method does make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config), those that are used are listed below:
 
 | Variable | Function |
@@ -27,7 +27,7 @@ This method does make use of [`Common_Config`](https://github.com/mojaveazure/an
 | `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/GenotypeLikelihoods` |
 | `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
 
-### Method-Specific Variables
+## Method-Specific Variables
 This method has *no* method-specifc variables
 
 ## Method Parameters

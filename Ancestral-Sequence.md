@@ -1,6 +1,6 @@
 Convert a BAM file to a fasta file using [ANGSD](http://www.popgen.dk/angsd/index.php/Main_Page). Please see ANGSD's [tutorial page](http://popgen.dk/angsd/index.php/Fasta) for full details on this method.
 
-# Basic Usage
+## Basic Usage
 
 To run this method, use the following command
 
@@ -14,10 +14,10 @@ where `Ancestral_Sequence_Config` is the full path to the configuraiton file for
 
 All inputs should be specified in `Ancestral_Sequence_Config`.
 
-### Common Variables
+## Common Variables
 This method does **not** make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config).
 
-### Method-Specific Variable
+## Method-Specific Variable
 This variable is specific to this method:
 
 | Variable | Function |
