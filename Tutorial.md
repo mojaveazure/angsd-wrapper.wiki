@@ -125,7 +125,7 @@ Now we need to set up our outdirectory structure. We use two variables to define
 
 If we used the same `SCRATCH` and `PROJECT` assignments and estimated Thetas, our outdirectory would be `${HOME}/scratch/Maize/Thetas`. The outdirectory structure is generated automatically, making any directory within the structure that doesn't already exist, so it is not necessary to make these directories before hand.
 
-Let's set `SCRATCH` to be "`${HOME}/scratch`" and `PROJECT` to be "Rice"; we define these two variables on lines 22, for `PROJECT`, and 27, for `SCRATCH`:
+Let's set `SCRATCH` to be "`${HOME}/scratch`" and `PROJECT` to be "Maize"; we define these two variables on lines 22, for `PROJECT`, and 27, for `SCRATCH`:
 
 ```shell
 PROJECT=Maize
