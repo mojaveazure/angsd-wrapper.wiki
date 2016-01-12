@@ -16,4 +16,4 @@ These are the methods included with angsd-wrapper. Entries marked with `*` can b
 
 [Site Frequency Spectrum*](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
 
-[Thetas Estimation*](https://github.com/arundurvasula/angsd-wrapper/wiki/Thetas)
+[Thetas Estimation*](https://github.com/mojaveazure/angsd-wrapper/wiki/Thetas)
