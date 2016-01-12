@@ -34,3 +34,9 @@ This will download the bigger dependencies of ANGSD-wrapper and install ANGSD-wr
 ```shell
 angsd-wrapper
 ```
+
+To download the example dataset, we use the following command:
+
+```shell
+./angsd-wrapper setup data
+```
