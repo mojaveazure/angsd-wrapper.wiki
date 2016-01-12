@@ -365,8 +365,11 @@ The files we need for graphing are:
 
 ### Starting Shiny
 
+Use `git clone` to clone ANGSD-wrapper in a terminal window on your local machine. Setup ANGSD-wrapper on your local machine the same way you set it up at the beginning of this tutorial. Once setup is complete, you can now start Shiny.
+
 To start the Shiny graphing interface run:
 
 ```shell
 angsd-wrapper shiny graphing
 ```
+
