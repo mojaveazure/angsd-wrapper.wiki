@@ -52,7 +52,7 @@ In the `Example_Data` directory, there are four directories: three for the three
 | --------- | -------- | ---------- |
 | `Maize` | <ul><li>BAM files for *Zea mays* subsp. *mays*</li><li>Indecies for BAM files</li><li>Inbreeding coefficients for *Zea mays* subsp. *mays*</li><li>A regions file</li><li>Sample list</li></ul> | <ul><li>All `.bam` files</li><li>All `.bai` files</li><li>`Maize_Inbreeding.indF`</li><li>`Maize_Regions.txt`</li><li>`Maize_Samples.txt`</li></ul> |
 | `Mexicana` | <ul><li>BAM files for *Zea mexicana*</li><li>Indecies for BAM files</li><li>Inbreeding coefficients for *Zea mexicana*</li><li>A regions file</li><li>Sample list</li></ul> | <ul><li>All `.bam` files</li><li>All `.bai` files</li><li>`Mexicana_Inbreeding.indF`</li><li>`Mexicana_Regions.txt`</li><li>`Mexicana_Samples.txt` </li></ul>|
-| `Sequences` | <ul><li>Ancestral *Tripsacum dactylodies* sequence</li><li>Reference *Zea mays* sequence</li><li>FASTA index files</li></ul> | <ul><li>`Tripsacum_TDD39103.fa`</li><li>`Zea_mays.AGPv3.22.dna.chromosome.fa`</li><li>All `.fai` files</li></ul> |
+| `Sequences` | <ul><li>Ancestral *Tripsacum dactylodies* sequence</li><li>Reference *Zea mays* sequence</li><li>FASTA index files</li></ul> | <ul><li>`Tripsacum_TDD39103.fa`</li><li>`Zea_mays.AGPv3.30.dna_sm.chromosome.10.fa`</li><li>All `.fai` files</li></ul> |
 | `Teosinte` | <ul><li>BAM files for *Zea mays* subsp. *parviglumis*</li><li>Indecies for BAM files</li><li>Inbreeding coefficients for *Zea mays* subsp. *parviglumis*</li><li>A regions file</li><li>Sample list</li></ul> | <ul><li>All `.bam` files</li><li>All `.bai` files</li><li> `Teosinte_Inbreeding.indF`</li><li>`Teosinte_Regions.txt`</li><li>`Teosinte_Samples.txt`</li></ul> |
 
 ---
@@ -122,11 +122,11 @@ Next, we need our list of inbreeding coefficients. This is called `Maize_Inbreed
 SAMPLE_INBREEDING=${HOME}/software/angsd-wrapper/iplant/Maize_Inbreeding.indF
 ```
 
-Lines 16 and 19 ask for our ancestral and reference sequences. These are `Tripsacum_TDD39103.fa` and `Zea_mays.AGPv3.22.dna.chromosome.fa`, respectively, found in the `Sequences` directory. In the `Common_Config` file, we'd enter the following on their respective lines:
+Lines 16 and 19 ask for our ancestral and reference sequences. These are `Tripsacum_TDD39103.fa` and `Zea_mays.AGPv3.30.dna_sm.chromosome.10.fa`, respectively, found in the `Sequences` directory. In the `Common_Config` file, we'd enter the following on their respective lines:
 
 ```shell
 ANC_SEQ=${HOME}/software/angsd-wrapper/Example_data/Sequences/Tripsacum_TDD39103.fa
-REF_SEQ=${HOME}/software/angsd-wrapper/Example_Data/Sequences/Zea_mays.AGPv3.22.dna.chromosome.fa
+REF_SEQ=${HOME}/software/angsd-wrapper/Example_Data/Sequences/Zea_mays.AGPv3.30.dna_sm.chromosome.10.fa
 ```
 
 Now we need to set up our outdirectory structure. We use two variables to define this: `PROJECT` and `SCRATCH`. All output files will be placed in `$SCRATCH/$PROJECT/<name_of_program>`; for example, if we set `SCRATCH` to be "`${HOME}/scratch`" and `PROJECT` to be "Maize" and calculated a site frequency spectrum, our outdirectory would be `${HOME}/scratch/Maize/SFS`.
