@@ -40,4 +40,3 @@ To download the example dataset, we use the following command:
 ```shell
 ./angsd-wrapper setup data
 ```
-**[Frequently asked questions](https://github.com/mojaveazure/angsd-wrapper/wiki/FAQ)**
