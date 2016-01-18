@@ -1,3 +1,15 @@
+
+**Question: Who do I cite ANGSD-wrapper?**
+
+Answer: Currently the appopriate citation is to a [preprint](https://peerj.com/preprints/1472/) (see below). The manuscript is being submitted for peer review. Depending on the methods used in ANGSD-wrapper, you should also cite the [ANGSD paper](http://www.biomedcentral.com/1471-2105/15/356) and the papers detailing methods. See our [References](https://github.com/mojaveazure/angsd-wrapper/wiki/References) for details.
+Durvasula A, Kent TV, Hoffman PJ, Liu C, Kono TJY, Morrell PL, Ross-Ibarra J (2015) [ANGSD-wrapper.](https://peerj.com/preprints/1472/) PeerJ PrePrints 3: e1837
+
+**Question: Is there an example dataset I can used with ANGSD-wrapper?**
+
+Answer: A small dataset consisting of BAM files for 11 maize and 11 teosinte inbred lines is available on [figshare](https://figshare.com/articles/Example_Data_tar_bz2/2063442). A sample of *Tripsacum dactyloides* that can be used as an outgroup is also provided. 
+
+https://figshare.com/articles/Example_Data_tar_bz2/2063442
+
 **Question: Will ANGSD-wrapper be updated on a regular basis?**
 
 Answer: Yes! ANGSD-wrapper is being updated to work with the latest version of ANGSD.
