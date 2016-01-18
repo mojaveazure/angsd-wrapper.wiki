@@ -8,8 +8,6 @@ Durvasula A, Kent TV, Hoffman PJ, Liu C, Kono TJY, Morrell PL, Ross-Ibarra J (20
 
 Answer: A small dataset consisting of BAM files for 11 maize and 11 teosinte inbred lines is available on [figshare](https://figshare.com/articles/Example_Data_tar_bz2/2063442). A sample of *Tripsacum dactyloides* that can be used as an outgroup is also provided. 
 
-https://figshare.com/articles/Example_Data_tar_bz2/2063442
-
 **Question: Will ANGSD-wrapper be updated on a regular basis?**
 
 Answer: Yes! ANGSD-wrapper is being updated to work with the latest version of ANGSD.
