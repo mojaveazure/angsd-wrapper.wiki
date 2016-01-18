@@ -52,7 +52,7 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | Naming Scheme | Contents |
 | ------------- | -------- |
 | `PROJECT.k.filter` | *stuff* |
-| `PROJECT.fopt.gz` | Compressed estimate of frequency at each site for population of size `*k*` |
+| `PROJECT.fopt.gz` | Compressed estimate of frequency at each site for population of size *`k`* |
 | `PROJECT.k.log` | Information about running of analysis for `*k*` populations |
 | `PROJECT.k.qopt` | Admixture proportions for all individuals from `*k*` populations |
 
