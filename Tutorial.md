@@ -32,7 +32,7 @@ cd angsd-wrapper
 ANGSD-wrapper comes with its own version of [ANGSD](https://github.com/ANGSD/ANGSD), to prevent compatibility-breaking changes in ANGSD from affecting ANGSD-wrapper, as well as a few other programs. In order to compile these programs, you must run the following setup routine:
 
 ```shell
-./angsd-wrapper setup please
+./angsd-wrapper setup dependencies
 source ~/.bash_profile
 ```
 
