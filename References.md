@@ -27,6 +27,10 @@ Han E, Sinsheimer JS, Novembre J (2014) [Characterizing bias in population genet
 
 ###ANGSD-related papers
 
-Vieira, FG, Lassalle F, Korneliussen TS, Fumagalli M (2015) [Improving the estimation of genetic distances from Next Generation Sequencing data.] (http://onlinelibrary.wiley.com/doi/10.1111/bij.12511/abstract) Biol J Linn Soc 
+Durvasula A, Kent TV, Hoffman PJ, Liu C, Kono TJY, Morrell PL, Ross-Ibarra J (2015) [ANGSD-wrapper.](https://peerj.com/preprints/1472/) PeerJ PrePrints 3: e1837.
+
+Korneliussen TS, Moltke I (2015) [NgsRelate: a software tool for estimating pairwise relatedness from next-generation sequencing data.](https://bioinformatics.oxfordjournals.org/content/31/24/4009.abstract) Bioinformatics 31: 4009-4011.
+
+Vieira FG, Lassalle F, Korneliussen TS, Fumagalli M (2015) [Improving the estimation of genetic distances from Next Generation Sequencing data.](http://onlinelibrary.wiley.com/doi/10.1111/bij.12511/abstract) Biol J Linn Soc 117: 139-149.
 
 

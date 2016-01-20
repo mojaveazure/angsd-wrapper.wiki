@@ -1,7 +1,7 @@
 # ANGSD-wrapper Tutorial
 ## Installation
 
-Welcome! This is a short guide to population genetics analysis using ANGSD-wrapper. For additional information on how each wrapper is run, please refer to the `Methods` sidebar. We will be using a test data set containing sequences from *Zea mays* subsp. *parviglumis*, *Zea mays* subsp. *mays*, *Zea mexicana*, and *Tripsacum dactylodies*. First, we need to clone the ANGSD-wrapper repository. You need to have `git` installed to do this. Alternatively, you can download a zip file from the [releases page](https://github.com/arundurvasula/angsd-wrapper/releases) or use the download zip button on the home page of the repository.
+Welcome! This is a short guide to population genetics analysis using ANGSD-wrapper. For additional information on how each wrapper is run, please refer to the `Methods` sidebar. We will be using a test data set containing sequences from *Zea mays* subsp. *parviglumis*, *Zea mays* subsp. *mays*, *Zea mays* subsp. *mexicana*, and *Tripsacum dactylodies*. First, we need to clone the ANGSD-wrapper repository. You need to have `git` installed to do this. Alternatively, you can download a zip file from the [releases page](https://github.com/arundurvasula/angsd-wrapper/releases) or use the download zip button on the home page of the repository.
 
 ### Dependencies
 
@@ -32,7 +32,7 @@ cd angsd-wrapper
 ANGSD-wrapper comes with its own version of [ANGSD](https://github.com/ANGSD/ANGSD), to prevent compatibility-breaking changes in ANGSD from affecting ANGSD-wrapper, as well as a few other programs. In order to compile these programs, you must run the following setup routine:
 
 ```shell
-./angsd-wrapper setup please
+./angsd-wrapper setup dependencies
 source ~/.bash_profile
 ```
 
@@ -51,8 +51,13 @@ In the `Example_Data` directory, there are four directories: three for the three
 | Directory | Contents | File names |
 | --------- | -------- | ---------- |
 | `Maize` | <ul><li>BAM files for *Zea mays* subsp. *mays*</li><li>Indecies for BAM files</li><li>Inbreeding coefficients for *Zea mays* subsp. *mays*</li><li>A regions file</li><li>Sample list</li></ul> | <ul><li>All `.bam` files</li><li>All `.bai` files</li><li>`Maize_Inbreeding.indF`</li><li>`Maize_Regions.txt`</li><li>`Maize_Samples.txt`</li></ul> |
+<<<<<<< HEAD
 | `Mexicana` | <ul><li>BAM files for *Zea mexicana*</li><li>Indecies for BAM files</li><li>Inbreeding coefficients for *Zea mexicana*</li><li>A regions file</li><li>Sample list</li></ul> | <ul><li>All `.bam` files</li><li>All `.bai` files</li><li>`Mexicana_Inbreeding.indF`</li><li>`Mexicana_Regions.txt`</li><li>`Mexicana_Samples.txt` </li></ul>|
 | `Sequences` | <ul><li>Ancestral *Tripsacum dactylodies* sequence</li><li>Reference *Zea mays* sequence</li><li>FASTA index files</li></ul> | <ul><li>`Tripsacum_TDD39103.fa`</li><li>`Zea_mays.AGPv3.30.dna_sm.chromosome.10.fa`</li><li>All `.fai` files</li></ul> |
+=======
+| `Mexicana` | <ul><li>BAM files for *Zea mays* subsp. *mexicana*</li><li>Indecies for BAM files</li><li>Inbreeding coefficients for *Zea mexicana*</li><li>A regions file</li><li>Sample list</li></ul> | <ul><li>All `.bam` files</li><li>All `.bai` files</li><li>`Mexicana_Inbreeding.indF`</li><li>`Mexicana_Regions.txt`</li><li>`Mexicana_Samples.txt` </li></ul>|
+| `Sequences` | <ul><li>Ancestral *Tripsacum dactylodies* sequence</li><li>Reference *Zea mays* sequence</li><li>FASTA index files</li></ul> | <ul><li>`Tripsacum_TDD39103.fa`</li><li>`Zea_mays.AGPv3.22.dna.chromosome.fa`</li><li>All `.fai` files</li></ul> |
+>>>>>>> e998f29271029a0b4e71364d11c930f17aaf5bee
 | `Teosinte` | <ul><li>BAM files for *Zea mays* subsp. *parviglumis*</li><li>Indecies for BAM files</li><li>Inbreeding coefficients for *Zea mays* subsp. *parviglumis*</li><li>A regions file</li><li>Sample list</li></ul> | <ul><li>All `.bam` files</li><li>All `.bai` files</li><li> `Teosinte_Inbreeding.indF`</li><li>`Teosinte_Regions.txt`</li><li>`Teosinte_Samples.txt`</li></ul> |
 
 ---
@@ -365,8 +370,11 @@ The files we need for graphing are:
 
 ### Starting Shiny
 
+Use `git clone` to clone ANGSD-wrapper in a terminal window on your local machine. Setup ANGSD-wrapper on your local machine the same way you set it up at the beginning of this tutorial. Once setup is complete, you can now start Shiny.
+
 To start the Shiny graphing interface run:
 
 ```shell
 angsd-wrapper shiny graphing
 ```
+

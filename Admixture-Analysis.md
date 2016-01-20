@@ -2,7 +2,7 @@ This method performs an admixture analysis using [ngsAdmix](http://www.popgen.dk
 
 ___
 > ## Note:
-> This method requires output from the [site frequency spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum) to run
+> This method requires output from [site frequency spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum) to run
 
 > Please calculate a site frequency spectrum before performing admixture analysis
 
@@ -16,11 +16,11 @@ To run this method, use the following command
 angsd-wrapper Admixture Admixture_Config
 ```
 
-where `Admixture_Config` is the full path to the configuraiton file for the 2D site frequency spectrum and Fst estimations.
+where `Admixture_Config` is the full path to the configuration file for the 2D site frequency spectrum and *F*<sub>ST</sub> estimations.
 
 ## Input files
 
-All inputs should be specified in `Admixture_Config`.
+All inputs should be specified in `Admixture_Config.`
 
 ## Common Variables
 This method does make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config), those that are used are listed below:
@@ -52,11 +52,11 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | Naming Scheme | Contents |
 | ------------- | -------- |
 | `PROJECT.k.filter` | *stuff* |
-| `PROJECT.fopt.gz` | Compressed estimate of frequency at each site for population of size `k` |
-| `PROJECT.k.log` | Information about running of analysis for `k` populations |
-| `PROJECT.k.qopt` | Admixture proportions for all individuals from `k` populations |
+| `PROJECT.fopt.gz` | Compressed estimate of frequency at each site for population of size *`k`* |
+| `PROJECT.k.log` | Information about running of analysis for *`k`* populations |
+| `PROJECT.k.qopt` | Admixture proportions for all individuals from *`k`* populations |
 
-Where `k` is the number of populations being tested.
+Where *`k`* is the number of populations being tested.
 
 ### Visualization
 
