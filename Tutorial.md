@@ -119,7 +119,7 @@ Adjust the `/software/angsd-wrapper/Example_Data` part to whatever you copied fr
 Next, we need our list of inbreeding coefficients. This is called `Maize_Inbreeding.indF`, to run this we tell ANGSD-wrapper where this file is on line 13 of our `Common_Config` file:
 
 ```shell
-SAMPLE_INBREEDING=${HOME}/software/angsd-wrapper/iplant/Maize_Inbreeding.indF
+SAMPLE_INBREEDING=${HOME}/software/angsd-wrapper/Example_Data/Maize/Maize_Inbreeding.indF
 ```
 
 Lines 16 and 19 ask for our ancestral and reference sequences. These are `Tripsacum_TDD39103.fa` and `Zea_mays.AGPv3.30.dna_sm.chromosome.10.fa`, respectively, found in the `Sequences` directory. In the `Common_Config` file, we'd enter the following on their respective lines:
