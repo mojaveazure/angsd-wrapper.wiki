@@ -25,7 +25,7 @@ Most of these are available by default or through native package managers on Lin
 The installation of ANGSD-wrapper is a two-command process. This must be done within the directory for ANGSD-wrapper:
 
 ```shell
-./angsd-wrapper setup
+./angsd-wrapper setup dependencies
 source ~/.bash_profile
 ```
 
