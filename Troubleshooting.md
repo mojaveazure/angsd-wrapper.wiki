@@ -1,5 +1,7 @@
 ## Troubleshoot errors
 
+![](http://imgur.com/BDe2LZa)
+
 While using ANGSD-wrapper, you may come across some errors. Please check below to see if your error can be fixed with one of the following solutions. If not, file an issue about the error.
 
 #### Some common errors you might run into and how to fix them:
