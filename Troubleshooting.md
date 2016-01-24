@@ -1,6 +1,6 @@
 ## Troubleshoot errors
 
-![](http://imgur.com/BDe2LZa)
+![](http://i.imgur.com/BDe2LZa.jpg)
 
 While using ANGSD-wrapper, you may come across some errors. Please check below to see if your error can be fixed with one of the following solutions. If not, file an issue about the error.
 
