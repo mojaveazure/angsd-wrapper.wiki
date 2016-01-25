@@ -265,6 +265,7 @@ Here we have output files we should see in the `Thetas` directory:
 - `Maize_Diversity.thetas.gz.bin`
 - `Maize_Diversity.thetas.gz.idx`
 - `Maize_Diversity.thetas.gz.pestPG`
+- `Maize_Diversity.thetas.graph.me`
 
 ## Admixture Analysis
 
