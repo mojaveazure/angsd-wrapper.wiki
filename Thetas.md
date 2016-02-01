@@ -27,8 +27,8 @@ This method does make use of [`Common_Config`](https://github.com/mojaveazure/an
 
 | Variable | Function |
 | -------- | -------- |
-| `SAMPLE_LIST` | A list of samples to be used in calculations |
-| `SAMPLE_INBREEDING` | A list of inbreeding coefficients, where each line here corresponds to a line in `SAMPLE_LIST` |
+| `GROUP_SAMPLES` | A list of samples to be used in calculations |
+| `GROUP_INBREEDING` | A list of inbreeding coefficients, where each line here corresponds to a line in `GROUP_SAMPLES` |
 | `ANC_SEQ` | Path to ancestral sequence |
 | `PROJECT` | Name given to all outputs in ANGSD-wrapper |
 | `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/Thetas` |
