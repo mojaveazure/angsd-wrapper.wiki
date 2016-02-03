@@ -19,8 +19,8 @@ This method does make use of [`Common_Config`](https://github.com/mojaveazure/an
 
 | Variable | Function |
 | -------- | -------- |
-| `SAMPLE_LIST` | A list of samples to be used in calculations |
-| `SAMPLE_INBREEDING` | A list of inbreeding coefficients, where each line here corresponds to a line in `SAMPLE_LIST` |
+| `SAMPLE_LIST` <br /> `GROUP_SAMPLES` on `dev` | A list of samples to be used in calculations |
+| `SAMPLE_INBREEDING` <br /> `GROUP_INBREEDING` on `dev` | A list of inbreeding coefficients, where each line here corresponds to a line in `SAMPLE_LIST` or `GROUP_SAMPLES` on `dev` |
 | `ANC_SEQ` | Path to ancestral sequence |
 | `PROJECT` | Name given to all outputs in ANGSD-wrapper |
 | `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/SFS` |

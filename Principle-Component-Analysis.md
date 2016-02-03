@@ -19,7 +19,7 @@ This method does make use of [`Common_Config`](https://github.com/mojaveazure/an
 
 | Variable | Function |
 | -------- | -------- |
-| `GROUP_SAMPLES` | A list of samples to be used in calculations |
+| `SAMPLE_LIST` <br /> `GROUP_SAMPLES` on `dev` | A list of samples to be used in calculations |
 | `PROJECT` | Name given to all outputs in ANGSD-wrapper |
 | `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/PCA` |
 | `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |

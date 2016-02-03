@@ -19,7 +19,7 @@ This method does make use of [`Common_Config`](https://github.com/mojaveazure/an
 
 | Variable | Function |
 | -------- | -------- |
-| `GROUP_SAMPLES` | A list of samples to be used in calculations |
+| `SAMPLE_LIST` <br /> `GROUP_SAMPLES` on `dev` | A list of samples to be used in calculations |
 | `ANC_SEQ` | Path to ancestral sequence |
 | `REF_SEQ` | Path to reference sequence |
 | `PROJECT` | Name given to all outputs in ANGSD-wrapper |

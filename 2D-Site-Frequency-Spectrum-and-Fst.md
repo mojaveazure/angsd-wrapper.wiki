@@ -30,10 +30,10 @@ These variables are specific to this method:
 | Variable | Function |
 | -------- | -------- |
 | `GROUP_1` | The name of the first population |
-| `G1_SAMPLES` | A list with the full file path to all BAM files in `GROUP_1`|
+| `G1_SAMPLE_LIST` <br /> `G1_SAMPLES` on `dev` | A list with the full file path to all BAM files in `GROUP_1`|
 | `G1_INBREEDING` | A list of inbreeding coefficients for `GROUP_1` |
 | `GROUP_2` | The name of the second population |
-| `G2_SAMPLES` | A list with the full file path to all BAM files in `GROUP_2`|
+| `G1_SAMPLE_LIST` <br /> `G2_SAMPLES` on `dev` | A list with the full file path to all BAM files in `GROUP_2`|
 | `G2_INBREEDING` | A list of inbreeding coefficients for `GROUP_2` |
 
 ## Method Parameters
