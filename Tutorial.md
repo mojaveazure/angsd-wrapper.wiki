@@ -104,6 +104,11 @@ First, we need to define a list of samples. On line 10 of `Common_Config`, there
 So, to tell ANGSD-wrapper where our sample list is, we will use our `Maize` example with the directory location being  `/home/user_group/user_name/software/angsd-wrapper/Example_Data/Maize`. We'll make sure line 10 looks like this:
 
 ```shell
+SAMPLE_LIST=${HOME}/software/angsd-wrapper/Example_Data/Maize/Maize_Samples.txt
+```
+
+If you're using the `dev` branch, it looks like this:
+```shell
 GROUP_SAMPLES=${HOME}/software/angsd-wrapper/Example_Data/Maize/Maize_Samples.txt
 ```
 
@@ -118,10 +123,15 @@ Adjust the `/software/angsd-wrapper/Example_Data` part to whatever you copied fr
 Next, we need our list of inbreeding coefficients. This is called `Maize_Inbreeding.indF`, to run this we tell ANGSD-wrapper where this file is on line 13 of our `Common_Config` file:
 
 ```shell
+SAMPLE_INBREEDING=${HOME}/software/angsd-wrapper/Example_Data/Maize/Maize_Inbreeding.indF
+```
+
+If you're using the `dev` branch, it looks like this:
+```shell
 GROUP_INBREEDING=${HOME}/software/angsd-wrapper/Example_Data/Maize/Maize_Inbreeding.indF
 ```
 
-Lines 16 and 19 ask for our ancestral and reference sequences. These are `Tripsacum_TDD39103.fa` and `Zea_mays.AGPv3.30.dna_sm.chromosome.10.fa`, respectively, found in the `Sequences` directory. In the `Common_Config` file, we'd enter the following on their respective lines:
+Lines 17 and 20 ask for our ancestral and reference sequences. These are `Tripsacum_TDD39103.fa` and `Zea_mays.AGPv3.30.dna_sm.chromosome.10.fa`, respectively, found in the `Sequences` directory. In the `Common_Config` file, we'd enter the following on their respective lines:
 
 ```shell
 ANC_SEQ=${HOME}/software/angsd-wrapper/Example_data/Sequences/Tripsacum_TDD39103.fa
@@ -132,7 +142,7 @@ Now we need to set up our outdirectory structure. We use two variables to define
 
 If we used the same `SCRATCH` and `PROJECT` assignments and estimated Thetas, our outdirectory would be `${HOME}/scratch/Maize/Thetas`. The outdirectory structure is generated automatically, making any directory within the structure that doesn't already exist, so it is not necessary to make these directories before hand.
 
-Let's set `SCRATCH` to be "`${HOME}/scratch`" and `PROJECT` to be "Maize"; we define these two variables on lines 22, for `PROJECT`, and 27, for `SCRATCH`:
+Let's set `SCRATCH` to be "`${HOME}/scratch`" and `PROJECT` to be "Maize"; we define these two variables on lines 23, for `PROJECT`, and 28, for `SCRATCH`:
 
 ```shell
 PROJECT=Maize
@@ -141,7 +151,7 @@ SCRATCH=${HOME}/scratch
 
 Finally, we need to specify a regions file for ANGSD-wrapper. While we can run ANGSD-wrapper without a regions file, it becomes very computationally expensive and takes much longer. If you would like to generate a regions file, taking a random sample of all possible regions, this [Gist](https://gist.github.com/mojaveazure/d115bb25eeff3b2df9f9) will create a valid regions file for you.
 
-We have a regions file in our `Example_Data` directory called `Maize_Regions.txt`, let's tell ANGSD-wrapper where this is on line 31 of `Common_Config`
+We have a regions file in our `Example_Data` directory called `Maize_Regions.txt`, let's tell ANGSD-wrapper where this is on line 32 of `Common_Config`
 
 ```shell
 REGIONS=${HOME}/software/angsd-wrapper/Example_Data/Maize/Maize_Regions.txt
