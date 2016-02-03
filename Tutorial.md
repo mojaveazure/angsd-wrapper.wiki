@@ -62,6 +62,8 @@ In the `Example_Data` directory, there are four directories: three for the three
 >```shell
 >samtools view -H <name of BAM file> | head -1
 >```
+>The `@HD` header line should be the first line that pops up; if you don't see it, this [Gist](https://gist.github.com/mojaveazure/d194c4705642eecf8437) will add one for you.
+
 
 ANGSD-wrapper has many different routines, or wrappers, that it can perform on a given dataset; we will be working with the Site Frequency Spectrum (SFS), Thetas Estimator, Admixture Analysis, and Principal Component Analysis (PCA) routines for this tutorial. To see all available wrappers, run `angsd-wrapper` without any arguments.
 
@@ -113,8 +115,6 @@ GROUP_SAMPLES=${HOME}/software/angsd-wrapper/Example_Data/Maize/Maize_Samples.tx
 ```
 
 We use `${HOME}` to help ANGSD-wrapper find your files, if we used `/home`, some systems will error out, saying that the directory does not exist.
-
->The `@HD` header line should be the first line that pops up; if you don't see it, this [Gist](https://gist.github.com/mojaveazure/d194c4705642eecf8437) will add one for you.
 
 ---
 
