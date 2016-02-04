@@ -383,3 +383,4 @@ To start the Shiny graphing interface run:
 angsd-wrapper shiny graphing
 ```
 
+Additional help text is available on the side panels within Shiny.
