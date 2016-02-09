@@ -5,14 +5,14 @@ Estimate genotype likelihood using [ANGSD](http://www.popgen.dk/angsd/index.php/
 To run this method, use the following command
 
 ```shell
-angsd-wrapper 2DSFS 2D_SFS_Fst_Config
+angsd-wrapper Genotypes Genotype_Config
 ```
 
-where `2D_SFS_Fst_Config` is the full path to the configuraiton file for the 2D site frequency spectrum and Fst estimations.
+where `Genotype_Config` is the full path to the configuraiton file for the 2D site frequency spectrum and Fst estimations.
 
 ## Input files
 
-All inputs should be specified in `2D_SFS_Fst_Config`.
+All inputs should be specified in `Genotype_Config`.
 
 ## Common Variables
 This method does make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config), those that are used are listed below:
