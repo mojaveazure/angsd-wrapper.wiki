@@ -48,3 +48,13 @@ Where 10 is the number of chromosomes. Then gzip your fasta and run
 
 to get your .fai file.
 
+**Question: I need to add an option that isn't supported by ANGSD-wrapper. How do I do this?**
+
+Answer: this is pretty straightforward to do. ANGSD-wrapper is essentially a bunch of bash scripts so you just need to modify the corresponding script. For example, if you want to add SNP calling to your ABBABABA analysis, open the `Wrappers/Abbababa.sh` file in your favorite text editor. Scroll down to the ANGSD call (`"${ANGSD_DIR}"/angsd \`) and add in the options as you would on a command line with a `\` separating new lines. For example:
+
+        -doMaf 2 \
+        -doMajorMinor 1 \
+        -GL 1 \
+        -SNP_pval 1e-6
+
+Now you can run the script as you normally would `./angsd-wrapper Abbababa Configuration_Files/Abbababa_Config` and it will incorporate the changes. Note that in many scripts, there are several calls to ANGSD. These correspond to whether or not you are using a regions file, defining regions, or have left the regions blank. You can choose to modify all ANGSD calls or just the one you are using.
