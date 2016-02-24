@@ -58,3 +58,7 @@ Answer: this is pretty straightforward to do. ANGSD-wrapper is essentially a bun
         -SNP_pval 1e-6
 
 Now you can run the script as you normally would `./angsd-wrapper Abbababa Configuration_Files/Abbababa_Config` and it will incorporate the changes. Note that in many scripts, there are several calls to ANGSD. These correspond to whether or not you are using a regions file, defining regions, or have left the regions blank. You can choose to modify all ANGSD calls or just the one you are using.
+
+**Question: ABBA-BABA is segfaulting. What's wrong?**
+
+Answer: it could be that your FASTA index (.fai) is in a different order than your regions file. Try looking at your .fai (`less`) and change your regions file to match it.
