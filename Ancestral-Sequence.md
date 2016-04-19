@@ -8,7 +8,7 @@ To run this method, use the following command
 angsd-wrapper Ancestral Ancestral_Sequence_Config
 ```
 
-where `Ancestral_Sequence_Config` is the full path to the configuraiton file for the 2D site frequency spectrum and Fst estimations.
+where `Ancestral_Sequence_Config` is the full path to the configuration file for the 2D site frequency spectrum and Fst estimations.
 
 ## Input files
 

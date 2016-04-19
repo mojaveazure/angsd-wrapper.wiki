@@ -11,10 +11,10 @@ Below is a list of all dependencies for ANGSD-wrapper
 | [Python](https://www.python.org/) | Performs dynamic pre-analysis data processing | **No**, please install on your own |
 | [R](https://www.r-project.org/) | Performs some data analyses and provides basis for visualization package | **No**, please install on your own |
 | [`shiny`](https://cran.r-project.org/web/packages/shiny/index.html) | R library used in visualization package | *Yes*, upon running `angsd-wrapper shiny graphing` |
-| [`lattice`](https://cran.r-project.org/web/packages/lattice/index.html) | R library used in visualization package | *Yes*, upoon running `angsd-wrapper shiny graphing`|
-| [`Hmisc`](https://cran.r-project.org/web/packages/Hmisc/index.html) | R library used in visualization package | *Yes*, upoon running `angsd-wrapper shiny graphing`|
-| [`ape`](https://cran.r-project.org/web/packages/ape/index.html) | R library used in visualization package | *Yes*, upoon running `angsd-wrapper shiny graphing`|
-| [`data.table`](https://cran.r-project.org/web/packages/data.table/index.html) | R library used in visualization package | *Yes*, upoon running `angsd-wrapper shiny graphing`|
-| [`DT`](https://cran.r-project.org/web/packages/DT/index.html) | R library used in visualization package | *Yes*, upoon running `angsd-wrapper shiny graphing`|
-| [`shinythemes`](https://cran.r-project.org/web/packages/shinythemes/index.html) | R library used in visualization package | *Yes*, upoon running `angsd-wrapper shiny graphing`|
+| [`lattice`](https://cran.r-project.org/web/packages/lattice/index.html) | R library used in visualization package | *Yes*, upon running `angsd-wrapper shiny graphing`|
+| [`Hmisc`](https://cran.r-project.org/web/packages/Hmisc/index.html) | R library used in visualization package | *Yes*, upon running `angsd-wrapper shiny graphing`|
+| [`ape`](https://cran.r-project.org/web/packages/ape/index.html) | R library used in visualization package | *Yes*, upon running `angsd-wrapper shiny graphing`|
+| [`data.table`](https://cran.r-project.org/web/packages/data.table/index.html) | R library used in visualization package | *Yes*, upon running `angsd-wrapper shiny graphing`|
+| [`DT`](https://cran.r-project.org/web/packages/DT/index.html) | R library used in visualization package | *Yes*, upon running `angsd-wrapper shiny graphing`|
+| [`shinythemes`](https://cran.r-project.org/web/packages/shinythemes/index.html) | R library used in visualization package | *Yes*, upon running `angsd-wrapper shiny graphing`|
 | [`genomeIntervals`](http://bioconductor.org/packages/release/bioc/html/genomeIntervals.html) | [Bioconductor](http://bioconductor.org/) library used in visualization package | *Yes*, upon running `angsd-wrapper shiny graphing` |

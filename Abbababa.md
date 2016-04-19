@@ -8,7 +8,7 @@ To run this method, use the following command
 angsd-wrapper Abbababa Abbababa_Config
 ```
 
-where `Abbababa_Config` is the full path to the configuraiton file for the 2D site frequency spectrum and Fst estimations.
+where `Abbababa_Config` is the full path to the configuration file for the 2D site frequency spectrum and Fst estimations.
 
 ## Input files
 
