@@ -1,10 +1,10 @@
 
-**Question: Who do I cite ANGSD-wrapper?**
+**Question: How do I cite ANGSD-wrapper?**
 
 Answer: Currently the appopriate citation is to a [preprint](https://peerj.com/preprints/1472/) (see below). The manuscript is being submitted for peer review. Depending on the methods used in ANGSD-wrapper, you should also cite the [ANGSD paper](http://www.biomedcentral.com/1471-2105/15/356) and the papers detailing methods. See our [References](https://github.com/mojaveazure/angsd-wrapper/wiki/References) for details.
 Durvasula A, Kent TV, Hoffman PJ, Liu C, Kono TJY, Morrell PL, Ross-Ibarra J (2015) [ANGSD-wrapper.](https://peerj.com/preprints/1472/) PeerJ PrePrints 3: e1837
 
-**Question: Is there an example dataset I can used with ANGSD-wrapper?**
+**Question: Is there an example dataset I can use with ANGSD-wrapper?**
 
 Answer: A small dataset consisting of BAM files for 11 maize and 11 teosinte inbred lines is available on [figshare](https://figshare.com/articles/Example_Data_tar_bz2/2063442). A sample of *Tripsacum dactyloides* that can be used as an outgroup is also provided. 
 
@@ -18,7 +18,7 @@ Answer: No, you should use the version of ANGSD included with ANGSD-wrapper.
 
 **Question: When I try to compile ANGSD, the following error is reported: `/usr/bin/ld cannot find -lz`**
 
-Answer: Generally this error appears when your system doesn't have the required version of zlib. If you are working on computing cluster, contact your system administrator. 
+Answer: Generally this error appears when your system doesn't have the required version of zlib. If you are working on a computing cluster, contact your system administrator. 
 
 **Question: How do I call SNPs using ANGSD and ANGSD-wrapper?**
 
@@ -30,7 +30,7 @@ Answer: This set of [tutorials](https://github.com/mojaveazure/angsd-wrapper/wik
 
 **Question: Do I need an outgroup sequence to use ANGSD and ANGSD-wrapper?**
 
-Answer: It is necessary to have an outgroup sequence to infer the ancestral state of the mutations and to estimate the derived site frequency spectrum. However, many of the descriptive statistics calculated by ANGSD are not dependent on the ancestral state of mutations. If not outgroup sequence is available, include the path to the reference sequence when asked for the outgroup.
+Answer: It is necessary to have an outgroup sequence to infer the ancestral state of the mutations and to estimate the derived site frequency spectrum. However, many of the descriptive statistics calculated by ANGSD are not dependent on the ancestral state of mutations. If no outgroup sequence is available, include the path to the reference sequence when asked for the outgroup.
 
 **Question: Do I need to include inbreeding coefficients in my analyses?**
 
@@ -50,7 +50,7 @@ to get your .fai file.
 
 **Question: I need to add an option that isn't supported by ANGSD-wrapper. How do I do this?**
 
-Answer: this is pretty straightforward to do. ANGSD-wrapper is essentially a bunch of bash scripts so you just need to modify the corresponding script. For example, if you want to add SNP calling to your ABBABABA analysis, open the `Wrappers/Abbababa.sh` file in your favorite text editor. Scroll down to the ANGSD call (`"${ANGSD_DIR}"/angsd \`) and add in the options as you would on a command line with a `\` separating new lines. For example:
+Answer: This is pretty straightforward to do. ANGSD-wrapper is essentially a bunch of bash scripts so you just need to modify the corresponding script. For example, if you want to add SNP calling to your ABBABABA analysis, open the `Wrappers/Abbababa.sh` file in your favorite text editor. Scroll down to the ANGSD call (`"${ANGSD_DIR}"/angsd \`) and add in the options as you would on a command line with a `\` separating new lines. For example:
 
         -doMaf 2 \
         -doMajorMinor 1 \
@@ -61,4 +61,4 @@ Now you can run the script as you normally would `./angsd-wrapper Abbababa Confi
 
 **Question: ABBA-BABA is segfaulting. What's wrong?**
 
-Answer: it could be that your FASTA index (.fai) is in a different order than your regions file. Try looking at your .fai (`less`) and change your regions file to match it.
+Answer: It could be that your FASTA index (.fai) is in a different order than your regions file. Try looking at your .fai (`less`) and change your regions file to match it.

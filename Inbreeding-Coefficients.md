@@ -8,7 +8,7 @@ To run this method, use the following command
 angsd-wrapper Inbreeding Inbreeding_Coefficients_Config
 ```
 
-where `Inbreeding_Coefficients_Config` is the full path to the configuraiton file for the 2D site frequency spectrum and Fst estimations.
+where `Inbreeding_Coefficients_Config` is the full path to the configuration file for the 2D site frequency spectrum and Fst estimations.
 
 ## Input files
 
