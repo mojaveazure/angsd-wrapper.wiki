@@ -1,4 +1,4 @@
-This method esitmates Thetas values and other neutrality statistics. Please see [ANGSD](http://popgen.dk/angsd/index.php/Thetas) for full details on this method.
+This method estimates Thetas values and other neutrality statistics. Please see [ANGSD](http://popgen.dk/angsd/index.php/Tajima) for full details on this method.
 
 ___
 > ## Note:
@@ -16,7 +16,7 @@ To run this method, use the following command
 angsd-wrapper Thetas Thetas_Config
 ```
 
-where `Thetas_Config` is the full path to the configuraiton file for the site frequency spectrum.
+where `Thetas_Config` is the full path to the configuration file for the site frequency spectrum.
 
 ## Input files
 
@@ -75,4 +75,4 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 ### Visualization
 
-`PROJECT_Diversity.thetas.gz.pestPG` can be visualized with the Shiny graphing interface. A web browser with a graphical user interface is required.
+`PROJECT.thetas.graph.me` can be visualized with the Shiny graphing interface. A web browser with a graphical user interface is required.

@@ -49,10 +49,10 @@ In the `Example_Data` directory, there are four directories: three for the three
 
 | Directory | Contents | File names |
 | --------- | -------- | ---------- |
-| `Maize` | <ul><li>BAM files for *Zea mays* subsp. *mays*</li><li>Indecies for BAM files</li><li>Inbreeding coefficients for *Zea mays* subsp. *mays*</li><li>A regions file</li><li>Sample list</li></ul> | <ul><li>All `.bam` files</li><li>All `.bai` files</li><li>`Maize_Inbreeding.indF`</li><li>`Maize_Regions.txt`</li><li>`Maize_Samples.txt`</li></ul> |
-| `Mexicana` | <ul><li>BAM files for *Zea mexicana*</li><li>Indecies for BAM files</li><li>Inbreeding coefficients for *Zea mexicana*</li><li>A regions file</li><li>Sample list</li></ul> | <ul><li>All `.bam` files</li><li>All `.bai` files</li><li>`Mexicana_Inbreeding.indF`</li><li>`Mexicana_Regions.txt`</li><li>`Mexicana_Samples.txt` </li></ul>|
-| `Sequences` | <ul><li>Ancestral *Tripsacum dactylodies* sequence</li><li>Reference *Zea mays* sequence</li><li>FASTA index files</li></ul> | <ul><li>`Tripsacum_TDD39103.fa`</li><li>`Zea_mays.AGPv3.30.dna_sm.chromosome.10.fa`</li><li>All `.fai` files</li></ul> |
-| `Teosinte` | <ul><li>BAM files for *Zea mays* subsp. *parviglumis*</li><li>Indecies for BAM files</li><li>Inbreeding coefficients for *Zea mays* subsp. *parviglumis*</li><li>A regions file</li><li>Sample list</li></ul> | <ul><li>All `.bam` files</li><li>All `.bai` files</li><li> `Teosinte_Inbreeding.indF`</li><li>`Teosinte_Regions.txt`</li><li>`Teosinte_Samples.txt`</li></ul> |
+| `Maize` | <ul><li>BAM files for *Zea mays* subsp. *mays*</li><li>Indexed BAM files</li><li>Inbreeding coefficients for *Zea mays* subsp. *mays*</li><li>A regions file</li><li>Sample list</li></ul> | <ul><li>All `.bam` files</li><li>All `.bai` files</li><li>`Maize_Inbreeding.indF`</li><li>`Maize_Regions.txt`</li><li>`Maize_Samples.txt`</li></ul> |
+| `Mexicana` | <ul><li>BAM files for *Zea mexicana*</li><li>Indexed BAM files</li><li>Inbreeding coefficients for *Zea mexicana*</li><li>A regions file</li><li>Sample list</li></ul> | <ul><li>All `.bam` files</li><li>All `.bai` files</li><li>`Mexicana_Inbreeding.indF`</li><li>`Mexicana_Regions.txt`</li><li>`Mexicana_Samples.txt` </li></ul>|
+| `Sequences` | <ul><li>Ancestral *Tripsacum dactylodies* sequence</li><li>Reference *Zea mays* sequence</li><li>Indexed FASTA files</li></ul> | <ul><li>`Tripsacum_TDD39103.fa`</li><li>`Zea_mays.AGPv3.30.dna_sm.chromosome.10.fa`</li><li>All `.fai` files</li></ul> |
+| `Teosinte` | <ul><li>BAM files for *Zea mays* subsp. *parviglumis*</li><li>Indexed BAM files</li><li>Inbreeding coefficients for *Zea mays* subsp. *parviglumis*</li><li>A regions file</li><li>Sample list</li></ul> | <ul><li>All `.bam` files</li><li>All `.bai` files</li><li> `Teosinte_Inbreeding.indF`</li><li>`Teosinte_Regions.txt`</li><li>`Teosinte_Samples.txt`</li></ul> |
 
 ---
 >### Note: BAM Files **MUST** Have an `@HD` Header Line
@@ -293,7 +293,7 @@ COMMON=${HOME}/software/angsd-wrapper/Example_Data/Maize/Configuration_Files/Com
 The only other variable we need to specify is our likelihood file. This comes from the site frequency spectrum and is called `*.beagle.gz`; remember, this is located in `${HOME}/scratch/Maize/SFS`. On line 26 of `Admixture_Config`, we need to tell ANGSD-wrapper where this likelihood file is:
 
 ```shell
-LIKELIHOOD=${HOME}/scratch/Maize/SFS/.beagle.gz
+LIKELIHOOD=${HOME}/scratch/Maize/SFS/Maize_SFSOut.beagle.gz
 ```
 
 Now, let's run the admixture analysis. This is done with the following command:
@@ -341,7 +341,7 @@ cd ${HOME}/software/angsd-wrapper/Example_Data/Maize/Configuration_Files/
 We only need to tell ANGSD-wrapper where our `Common_Config` file is, everything else for the PCA is taken care of. We do this on line 10 of `Principal_Component_Analysis_Config`:
 
 ```shell
-COMMON=${HOME}/software/angsd-wrapper/Example_Data/Configuration_Files/Common_Config
+COMMON=${HOME}/software/angsd-wrapper/Example_Data/Maize/Configuration_Files/Common_Config
 ```
 
 Now, let's run the PCA. We use the following command to do this:
@@ -368,7 +368,7 @@ Here are the output files we should see in the `PCA` directory:
 ANGSD-wrapper comes with a visualization package, based off of Rstudio's Shiny platform. To use this, we need to be on a machine that has a graphical user interface (GUI) and a web browser. If you used ANGSD-wrapper on a high performance computing system, please transfer your files to another machine with a GUI so we can utilize the visualization package. You may need to setup ANGSD-wrapper again.
 
 The files we need for graphing are:
- - `Maize_Derived_SFS`
+ - `Maize_DerivedSFS`
  - `Maize.pestPG`
  - All `.qopt` files
  - `Maize_PCA.covar`

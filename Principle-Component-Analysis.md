@@ -8,7 +8,7 @@ To run this method, use the following command
 angsd-wrapper PCA Principal_Component_Analysis_Config
 ```
 
-where `Principal_Component_Analysis_Config` is the full path to the configuraiton file for the PCA.
+where `Principal_Component_Analysis_Config` is the full path to the configuration file for the PCA.
 
 ## Input files
 

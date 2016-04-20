@@ -19,7 +19,7 @@ There are some dependencies for ANGSD-wrapper that are **not** automatically ins
  - SAMTools
  - GNU Scientific Library
 
-Most of these are available by default or through native package managers on Linux distributions. Mac OS X and BSD users will need to download all of these individually; Mac OS X users alternatively can use the [Homebrew](http://brew.sh) or another [package manager](http://www.slant.co/topics/511/~mac-package-managers).
+Most of these are available by default or through native package managers on Linux distributions. Mac OS X and BSD users will need to download all of these individually; Mac OS X users alternatively can use [Homebrew](http://brew.sh) or another [package manager](http://www.slant.co/topics/511/~mac-package-managers).
 
 ## Installation
 The installation of ANGSD-wrapper is a two-command process. This must be done within the directory for ANGSD-wrapper:

@@ -8,7 +8,7 @@ To run this method, use the following command
 angsd-wrapper SFS Site_Frequency_Spectrum_Config
 ```
 
-where `Site_Frequency_Spectrum_Config` is the full path to the configuraiton file for the site frequency spectrum.
+where `Site_Frequency_Spectrum_Config` is the full path to the configuration file for the site frequency spectrum.
 
 ## Input files
 
@@ -56,7 +56,7 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | ------------- | -------- |
 | `PROJECT_DerivedSFS`* | Final site frequency spectrum |
 | `PROJECT_SFSOut.arg` |  Details of arguments |
-| `PROJECT_SFSOut.beagle.gz` | Genotype likelikhoods |
+| `PROJECT_SFSOut.beagle.gz` | Genotype likelihoods |
 | `PROJECT_SFSOut.geno.gz` | Genotype calls |
 | `PROJECT_SFSOut.mafs.gz` | Minor allele frequencies |
 | `PROJECT_SFSOut.saf.gz` | Intermediate site frequency spectrum |

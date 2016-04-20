@@ -15,10 +15,10 @@
 
 ---
 
-angsd-wrapper contains a shiny application for graphing thetas and neutrality test statistics. This allows interactive plotting of data generated from angsd in the web browser:
+ANGSD-wrapper contains a shiny application for graphing thetas and neutrality test statistics. This allows interactive plotting of data generated from angsd in the web browser:
 ![Interactive Plot of Theta Estimators](http://i.imgur.com/6oFzVap.png)
 
-To use this, you first need a copy of your theta results. If you are using a windowed analysis, you need the *.thetas.gz.pestPG file. If you used a cluster or other remote computer for the analysis, you will need to transfer the file from that computer to your local one. `scp` works well for this. Once you have the file, you can start the shiny application doing the following:
+To use this, you first need a copy of your theta results. If you are using a windowed analysis, you need the *.thetas.gz.pestPG file. If you used a cluster or other remote computer for the analysis, you will need to transfer the file from that computer to your local one. `scp` works well for this. Once you have the file, you can start the Shiny application doing the following:
 
     $ cd scripts/
     $ R
