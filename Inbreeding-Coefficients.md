@@ -44,7 +44,7 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | `SNP_PVAL` | P-value cutoff for calling SNPs |
 | `OVERRIDE` | If `true`, will recalculate files that already exist |
 | `MIN_EPSILON` | Epsilon value for EM converging |
-| `SEED` | Set the seed value, used the random number generator by default |
+| `SEED` | Set the seed value, uses the random number generator by default |
 
 ## Output files
 

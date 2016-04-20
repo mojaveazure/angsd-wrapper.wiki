@@ -1,6 +1,6 @@
 ## Installation
 
-Welcome! This is a short guide to population genetics analysis using ANGSD-wrapper. For additional information on how each wrapper is run, please refer to the `Methods` sidebar. We will be using a test data set containing sequences from *Zea mays* subsp. *parviglumis*, *Zea mays* subsp. *mays*, *Zea mays* subsp. *mexicana*, and *Tripsacum dactylodies*. First, we need to clone the ANGSD-wrapper repository. You need to have `git` installed to do this. Alternatively, you can download a zip file from the [releases page](https://github.com/arundurvasula/angsd-wrapper/releases) or use the download zip button on the home page of the repository.
+Welcome! This is a short guide to population genetics analysis using ANGSD-wrapper. For additional information on how each wrapper is run, please refer to the `Methods` sidebar. We will be using a test data set containing sequences from *Zea mays* subsp. *parviglumis*, *Zea mays* subsp. *mays*, *Zea mays* subsp. *mexicana*, and *Tripsacum dactylodies*. First, we need to clone the ANGSD-wrapper repository. You need to have `git` installed to do this. Alternatively, you can download a zip file from the [releases page](https://github.com/mojaveazure/angsd-wrapper/releases) or use the download zip button on the home page of the repository.
 
 ### Dependencies
 
@@ -67,11 +67,11 @@ In the `Example_Data` directory, there are four directories: three for the three
 
 ANGSD-wrapper has many different routines, or wrappers, that it can perform on a given dataset; we will be working with the Site Frequency Spectrum (SFS), Thetas Estimator, Admixture Analysis, and Principal Component Analysis (PCA) routines for this tutorial. To see all available wrappers, run `angsd-wrapper` without any arguments.
 
-We will also be graphing our results using a Shiny web app. All analysis should be done using a supercomputer-like device, at least 32 GB of RAM, and all graphing should be done using a computer with a graphical user interaface. If you have access to a supercomputer cluster, we recommend setting up ANGSD-wrapper on both the cluster for analysis and local machine for graphing.
+We will also be graphing our results using a Shiny web app. All analyses should be done using a supercomputer-like device, at least 32 GB of RAM, and all graphing should be done using a computer with a graphical user interaface. If you have access to a supercomputer cluster, we recommend setting up ANGSD-wrapper on both the cluster for analysis and local machine for graphing.
 
 ## Configuring ANGSD-wrapper with the `Common_Config` file
 
-ANGSD-wrapper uses configuration files to figure out where the data is and what options should be passed to ANGSD and other dependencies. There is one configuration file per wrapper included with `angsd-wrapper`, as well as a common configuration file (`Common_Config`) that can be used by multiple wrappers. FOr this example, we will confgiure ANGSD-wrapper to analyse the *Zea mays* subsp. *mays* samples. All of these are located in the `Configuration_Files` directory; we recommend copying this directory to another directory so that there is always a clean copy of the configuration files available. In this case, starting in the `angsd-wrapper` directory, we will copy the `Configuration_Files` directory into the `Maize` directory inside the `Example_Data` directory using the following command:
+ANGSD-wrapper uses configuration files to figure out where the data is and what options should be passed to ANGSD and other dependencies. There is one configuration file per wrapper included with `angsd-wrapper`, as well as a common configuration file (`Common_Config`) that can be used by multiple wrappers. For this example, we will configure ANGSD-wrapper to analyze the *Zea mays* subsp. *mays* samples. All of these are located in the `Configuration_Files` directory; we recommend copying this directory to another directory so that there is always a clean copy of the configuration files available. In this case, starting in the `angsd-wrapper` directory, we will copy the `Configuration_Files` directory into the `Maize` directory inside the `Example_Data` directory using the following command:
 
 ```shell
 cp -r Configuration_Files/ Example_Data/Maize/
@@ -80,7 +80,7 @@ cp -r Configuration_Files/ Example_Data/Maize/
 ---
 >### Note: A Word About Configuration Files
 
->Each wrapper-specific configuration file is split into three parts: the `COMMON` definition, the 'not-using-common' section, and the wrapper-specific variables section. If a wrapper utilizes the `Common` definition, it will always be on line 10. The 'not-using-common' section is blocked off by 94 hash marks (`#`). If you are not using the `Common_Config` file, please fill out the variable definitions in this section. Since we're using `Common_Config`, we can skip these lines. finally, the wrapper-specific section includes any other variable definitions as well as parameters for the specific wrapper.
+>Each wrapper-specific configuration file is split into three parts: the `COMMON` definition, the 'not-using-common' section, and the wrapper-specific variables section. If a wrapper utilizes the `Common` definition, it will always be on line 10. The 'not-using-common' section is blocked off by 94 hash marks (`#`). If you are not using the `Common_Config` file, please fill out the variable definitions in this section. Since we're using `Common_Config`, we can skip these lines. Finally, the wrapper-specific section includes any other variable definitions as well as parameters for the specific wrapper.
 
 ---
 
@@ -134,7 +134,7 @@ GROUP_INBREEDING=${HOME}/software/angsd-wrapper/Example_Data/Maize/Maize_Inbreed
 Lines 17 and 20 ask for our ancestral and reference sequences. These are `Tripsacum_TDD39103.fa` and `Zea_mays.AGPv3.30.dna_sm.chromosome.10.fa`, respectively, found in the `Sequences` directory. In the `Common_Config` file, we'd enter the following on their respective lines:
 
 ```shell
-ANC_SEQ=${HOME}/software/angsd-wrapper/Example_data/Sequences/Tripsacum_TDD39103.fa
+ANC_SEQ=${HOME}/software/angsd-wrapper/Example_Data/Sequences/Tripsacum_TDD39103.fa
 REF_SEQ=${HOME}/software/angsd-wrapper/Example_Data/Sequences/Zea_mays.AGPv3.30.dna_sm.chromosome.10.fa
 ```
 
@@ -229,7 +229,7 @@ We'll need the `Maize_DerivedSFS` file for our Thetas estimation and graphing la
 
 ## Thetas Estimation
 
-Now, we need to go back to our `Configuration_Files` directory so we can set up ANGSD-wrapper to estimates Thetas values for us. We use the `cd` command to do this:
+Now, we need to go back to our `Configuration_Files` directory so we can set up ANGSD-wrapper to estimate Thetas values for us. We use the `cd` command to do this:
 
 ```shell
 cd ${HOME}/software/angsd-wrapper/Example_Data/Maize/Configuration_Files/
@@ -278,7 +278,7 @@ Here we have output files we should see in the `Thetas` directory:
 
 ## Admixture Analysis
 
-Let's go back to out `Configuration_Files` directory to set up our admixture analysis:
+Let's go back out to `Configuration_Files` directory to set up our admixture analysis:
 
 ```shell
 cd ${HOME}/software/angsd-wrapper/Example_Data/Maize/Configuration_Files/
