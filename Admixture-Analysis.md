@@ -35,7 +35,7 @@ This variable is specific to this method:
 
 | Variable | Function |
 | -------- | -------- |
-| `LIKELIHOOD` | The likelihood file calculated from the [site frequency spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum), this should be the `beagle.gz` file |
+| `LIKELIHOOD` | The likelihood file calculated from the [site frequency spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum), this should be the `<PROJECT>_SFSOut.beagle.gz` file |
 
 ## Method Parameters
 The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:
