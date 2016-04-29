@@ -290,7 +290,7 @@ We need to edit variables in `Admixture_Config` to tell ANGSD-wrapper where ever
 COMMON=${HOME}/software/angsd-wrapper/Example_Data/Maize/Configuration_Files/Common_Config
 ```
 
-The only other variable we need to specify is our likelihood file. This comes from the site frequency spectrum and is called `*.beagle.gz`; remember, this is located in `${HOME}/scratch/Maize/SFS`. On line 26 of `Admixture_Config`, we need to tell ANGSD-wrapper where this likelihood file is:
+The only other variable we need to specify is our likelihood file. This comes from the site frequency spectrum and is called `Maize_SFSOut.beagle.gz`; remember, this is located in `${HOME}/scratch/Maize/SFS`. On line 26 of `Admixture_Config`, we need to tell ANGSD-wrapper where this likelihood file is:
 
 ```shell
 LIKELIHOOD=${HOME}/scratch/Maize/SFS/Maize_SFSOut.beagle.gz
