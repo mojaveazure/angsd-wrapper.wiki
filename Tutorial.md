@@ -301,6 +301,13 @@ Now, let's run the admixture analysis. This is done with the following command:
 ```shell
 angsd-wrapper Admixture ./Admixture_Config
 ```
+---
+>### Note: A Word About Convergence
+
+>There are several commands that run optimizations methods that may end up converging upon a local maxima. In order to make sure the optimization finds the global maximum, we recommend running the program several times from different starting points.
+
+---
+
 
 Our output files will be in `${HOME}/scratch/Maize/Admixture`, let's go there an look at our files.
 
