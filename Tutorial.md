@@ -304,7 +304,7 @@ angsd-wrapper Admixture ./Admixture_Config
 ---
 >### Note: A Word About Convergence
 
->There are several commands that run optimizations methods that may end up converging upon a local maxima. In order to make sure the optimization finds the global maximum, we recommend running the program several times from different starting points. For Admixture, this just means running the program several times because the starting point is chosen randomly.
+>There are several commands that run optimization methods that may end up converging upon a local maxima. In order to make sure the optimization finds the global maximum, we recommend running the program several times from different starting points. For Admixture, this just means running the program several times because the starting point is chosen randomly.
 
 ---
 
