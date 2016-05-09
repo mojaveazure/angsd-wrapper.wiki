@@ -7,7 +7,7 @@
  - [Troubleshooting](https://github.com/mojaveazure/angsd-wrapper/wiki/Troubleshooting)
 
 ## [Methods](https://github.com/mojaveazure/angsd-wrapper/wiki/Methods)
- - [Fst Estimations](https://github.com/mojaveazure/angsd-wrapper/wiki/2D-Site-Frequency-Spectrum-and-Fst)
+ - [Fst Estimations](https://github.com/mojaveazure/angsd-wrapper/wiki/FST)
  - [Abbababa](https://github.com/mojaveazure/angsd-wrapper/wiki/Abbababa)
  - [Admixture Analysis](https://github.com/mojaveazure/angsd-wrapper/wiki/Admixture-Analysis)
  - [Ancestral Sequence](https://github.com/mojaveazure/angsd-wrapper/wiki/Ancestral-Sequence)
