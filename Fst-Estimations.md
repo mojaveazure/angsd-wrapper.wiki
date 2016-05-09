@@ -1,18 +1,18 @@
-This method calculates a 2D site frequency spectrum and estimates *F*<sub>ST</sub> using [ANGSD](http://www.popgen.dk/angsd/index.php/Main_Page) and [ngsPopGen](https://github.com/mfumagalli/ngsPopGen). Please see ANGSD's [tutorial page](http://popgen.dk/angsd/index.php/2d_SFS_Estimation) and the [tutorial page](https://github.com/mfumagalli/ngsTools/blob/master/TUTORIAL.md) at ngsTools for full details.
+This method estimates *F*<sub>ST</sub> using [ANGSD](http://www.popgen.dk/angsd/index.php/Main_Page) <!--and [ngsPopGen](https://github.com/mfumagalli/ngsPopGen)-->. Please see ANGSD's [tutorial page](http://popgen.dk/angsd/index.php/Fst) <!--(http://popgen.dk/angsd/index.php/2d_SFS_Estimation) and the [tutorial page](https://github.com/mfumagalli/ngsTools/blob/master/TUTORIAL.md) at ngsTools--> for full details.
 
 ## Basic Usage
 
 To run this method, use the following command
 
 ```shell
-angsd-wrapper 2DSFS 2D_SFS_Fst_Config
+angsd-wrapper Fst FST_Config
 ```
 
-where `2D_SFS_Fst_Config` is the full path to the configuration file for the 2D site frequency spectrum and *F*<sub>ST</sub> estimations.
+where `FST_Config` is the full path to the configuration file for the <!--2D site frequency spectrum and--> *F*<sub>ST</sub> estimations.
 
 ## Input files
 
-All inputs should be specified in `2D_SFS_Fst_Config.`
+All inputs should be specified in `FST_Config`.
 
 ## Common Variables
 This method uses [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config). Variables and their functions are listed below:
@@ -21,7 +21,7 @@ This method uses [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/
 | -------- | -------- |
 | `ANC_SEQ` | Path to ancestral sequence |
 | `PROJECT` | Name given to all outputs in ANGSD-wrapper |
-| `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/2DSFS` |
+| `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/Fst` |
 | `REGIONS` | Limit the scope of ANGSD-wrapper to certain genomic regions |
 
 ## Method-Specific Variables
