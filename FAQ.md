@@ -66,3 +66,7 @@ Now you can run the script as you normally would `./angsd-wrapper Abbababa Confi
 **Question: ABBA-BABA is segfaulting. What's wrong?**
 
 Answer: It could be that your FASTA index (.fai) is in a different order than your regions file. Try looking at your .fai (`less`) and change your regions file to match it.
+
+**Question: What value should I use for `MIN_MAPQ`?**
+
+Answer: Our testing in maize suggests that 30 provides a good value for minimizing false positives, but you may lower the value to 20 depending on the organism you are working with. 
