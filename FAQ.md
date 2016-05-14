@@ -20,6 +20,10 @@ Answer: No, you should use the version of ANGSD included with ANGSD-wrapper.
 
 Answer: Generally this error appears when your system doesn't have the required version of zlib. If you are working on a computing cluster, contact your system administrator. 
 
+**Question: What kind of runtimes can I expect with ANGSD-wrapper?**
+
+Answer: Run time will depend on several factors including (but not limited to): RAM, CPU, sample size, read depth, genome size. In general, genome scale analyses will take substantial computing power and time (on the order of days) and are generally best performed on computer clusters. Because the example dataset is a subset of a larger sample, it should run on the order of a few hours. 
+
 **Question: How do I call SNPs using ANGSD and ANGSD-wrapper?**
 
 Answer: ANGSD was designed to perform most population genetic analyses without the need to make SNP calls. That is, variants are dealt with probabilistically and many common descriptors of polymorphism in a population can be calculated without SNP calls. SNP calling is possible in ANGSD and with the help of ANGSD-wrapper. See the tutorial for details.
