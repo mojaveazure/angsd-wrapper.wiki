@@ -241,7 +241,7 @@ Open up `Thetas_Config` in your favorite text editor. We have three variables we
 COMMON=${HOME}/software/angsd-wrapper/Example_Data/Maize/Configuration_Files/Common_Config
 ```
 
-Next, we need to specify our pest file. This file comes from our site frequency spectrum; in this case, our file is `Maize_DerivedSFS`. We need to specify this on line 41 of `Thetas_Config`:
+Next, we need to specify our pest (posterior estimation) file. This file comes from our site frequency spectrum; in this case, our file is `Maize_DerivedSFS`. We need to specify this on line 41 of `Thetas_Config`:
 
 ```shell
 PEST=${HOME}/scratch/Maize/SFS/Maize_DerivedSFS
