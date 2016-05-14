@@ -1,4 +1,4 @@
-ANGSD-wrapper streamlines population genetic analyses in [ANGSD](http://popgen.dk/wiki/index.php/ANGSD). ANGSD-wrapper implements the following methods and calculations in ANGSD: Tajima's D, Theta Estimates, Genotype Likelihoods, Admixture, Principle Components Analysis (PCA), *F*<sub>ST</sub>, Site Frequency Spectra (SFS), 2D Site Frequency Spectra, Inbreeding Coefficients, ABBA BABA, and inference of ancestral sequences.
+ANGSD-wrapper streamlines population genetic analyses in [ANGSD](http://popgen.dk/wiki/index.php/ANGSD). ANGSD-wrapper implements the following methods and calculations in ANGSD: Tajima's D, Theta Calculation, Genotype Likelihoods, Admixture, Principle Components Analysis (PCA), *F*<sub>ST</sub>, Site Frequency Spectra (SFS), 2D Site Frequency Spectra, Inbreeding Coefficients, ABBA BABA, and inference of ancestral sequences.
 
 ANGSD-wrapper also has a user friendly graphing utility. Users can 
 use [Shiny Graphing](https://github.com/mojaveazure/angsd-wrapper/wiki/Shiny-Graphing) for an interactive version of the plots.
