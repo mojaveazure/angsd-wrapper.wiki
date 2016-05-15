@@ -6,7 +6,7 @@ Durvasula A, Kent TV, Hoffman PJ, Liu C, Kono TJY, Morrell PL, Ross-Ibarra J (20
 
 **Question: Is there an example dataset I can use with ANGSD-wrapper?**
 
-Answer: A small dataset consisting of BAM files for 11 maize and 11 teosinte inbred lines is available on [figshare](https://figshare.com/articles/Example_Data_tar_bz2/2063442). A sample of *Tripsacum dactyloides* that can be used as an outgroup is also provided. 
+Answer: A small dataset consisting of BAM files for 11 maize and 11 teosinte inbred lines is available on [figshare](https://figshare.com/articles/Example_Data_tar_bz2/2063442). A sample of *Tripsacum dactyloides* that can be used as an outgroup is also provided. We highly recommend going through the [tutorial](https://github.com/mojaveazure/angsd-wrapper/wiki/Tutorial), which walks you through analyzing this data.
 
 **Question: Will ANGSD-wrapper be updated on a regular basis?**
 
