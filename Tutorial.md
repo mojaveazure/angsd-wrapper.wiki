@@ -280,6 +280,19 @@ Here we have output files we should see in the `Thetas` directory:
 
 Let's go back out to `Configuration_Files` directory to set up our admixture analysis:
 
+First we need to get genotype likelihoods from the `Genotypes` command. Open the `Genotype_Config` file and add in the path to the `Common_Config` file:
+
+```shell
+COMMON=${HOME}/software/angsd-wrapper/Example_Data/Maize/Configuration_Files/Common_Config
+```
+Then run the `Genotypes` command to get out the genotype likelihoods (in beagle format). 
+
+```shell
+angsd-wrapper Genotypes ./Genotype_Config
+```
+
+Now that this is done, we can set up the admixture configuration file:
+
 ```shell
 cd ${HOME}/software/angsd-wrapper/Example_Data/Maize/Configuration_Files/
 ```
@@ -290,10 +303,10 @@ We need to edit variables in `Admixture_Config` to tell ANGSD-wrapper where ever
 COMMON=${HOME}/software/angsd-wrapper/Example_Data/Maize/Configuration_Files/Common_Config
 ```
 
-The only other variable we need to specify is our likelihood file. This comes from the site frequency spectrum and is called `Maize_SFSOut.beagle.gz`; remember, this is located in `${HOME}/scratch/Maize/SFS`. On line 26 of `Admixture_Config`, we need to tell ANGSD-wrapper where this likelihood file is:
+The only other variable we need to specify is our likelihood file. On line 26 of `Admixture_Config`, we need to tell ANGSD-wrapper where this likelihood file is:
 
 ```shell
-LIKELIHOOD=${HOME}/scratch/Maize/SFS/Maize_SFSOut.beagle.gz
+LIKELIHOOD=${HOME}/scratch/Maize/GenotypeLikelihoods/Maize_SFSOut.beagle.gz
 ```
 
 Now, let's run the admixture analysis. This is done with the following command:
