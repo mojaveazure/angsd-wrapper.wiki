@@ -49,6 +49,6 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | `N_CORES` | Number of cores to use, please do not set above the limits of your system |
 
 ## Output files
-> *To be fixed*
-
-- `results/TAXON_DerivedSFS`
+| Naming Scheme | Contents |
+| ------------- | -------- |
+| `PROJECT_SFSOut.beagle.gz` | Genotype likelihoods |
