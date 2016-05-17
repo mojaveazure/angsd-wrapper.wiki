@@ -13,4 +13,4 @@ use [Shiny Graphing](https://github.com/mojaveazure/angsd-wrapper/wiki/Shiny-Gra
 
 **[List of methods implemented in ANGSD-wrapper](https://github.com/mojaveazure/angsd-wrapper/wiki/Methods)**
 
-Have any suggestions? Please contact us! You can add an [issue](https://github.com/mojaveazure/angsd-wrapper/issues), [email](mailto:hoff0792@umn.edu) [one](mailto:arun.durvasula@gmail.com) of the developers, or email the Google Group.
+Have any suggestions? Please contact us! You can add an [issue](https://github.com/mojaveazure/angsd-wrapper/issues), [email](mailto:hoff0792@umn.edu) [one](mailto:arun.durvasula@gmail.com) of the developers, or email the [Google Group](https://groups.google.com/forum/#!forum/angsd-wrapper).
