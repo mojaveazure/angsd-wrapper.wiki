@@ -1,6 +1,8 @@
 These are the methods included with angsd-wrapper. Entries marked with `*` can be visualized with the Shiny graphing application.
 
-[2D Site Frequency Spectrum and Fst Estimations*](https://github.com/mojaveazure/angsd-wrapper/wiki/2D-Site-Frequency-Spectrum-and-Fst)
+<!--[2D Site Frequency Spectrum and Fst Estimations*](https://github.com/mojaveazure/angsd-wrapper/wiki/2D-Site-Frequency-Spectrum-and-Fst)-->
+
+[Fst Estimations](https://github.com/mojaveazure/angsd-wrapper/wiki/FST)
 
 [Abbababa*](https://github.com/mojaveazure/angsd-wrapper/wiki/Abbababa)
 
