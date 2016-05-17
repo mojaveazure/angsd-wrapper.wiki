@@ -253,6 +253,7 @@ Any positive integer
  - [Genotype Likelihoods](https://github.com/mojaveazure/angsd-wrapper/wiki/Genotype-Likelihoods)
  - [Site Frequency Spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
  - [Thetas Estimation](https://github.com/mojaveazure/angsd-wrapper/wiki/Thetas)
+
 *__Note:__ [Fst Estimations](https://github.com/mojaveazure/angsd-wrapper/wiki/FST) have two `MIN_IND` fields, one for each population*
 
 
