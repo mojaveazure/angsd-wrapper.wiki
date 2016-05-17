@@ -1,0 +1,11 @@
+# Ignore the '.vscode/' directory #
+###################################
+.vscode/
+
+# Ignore ZIP files #
+####################
+*.zip
+
+# Ignore .DS_Store #
+####################
+*.DS_Store
