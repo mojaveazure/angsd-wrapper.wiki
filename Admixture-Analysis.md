@@ -42,9 +42,9 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 | Parameter | Function |
 | --------- | -------- |
-| `K` | Maximum number of ancestral populations to be inferred |
-| `N_CORES` | Number of cores to use, please do not set above the limits of your system |
-| `MIN_MAF` | Minimum minor allele frequency filter |
+| [`K`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#k) | Maximum number of ancestral populations to be inferred |
+| [`N_CORES`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#n_cores) | Number of cores to use, please do not set above the limits of your system |
+| [`MIN_MAF`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_maf) | Minimum minor allele frequency filter |
 
 ## Output files
 > *To be fixed*
