@@ -38,15 +38,14 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 | Parameter | Function |
 | --------- | -------- |
-| `DO_ABBABABA` | Run the Abbababa analysis |
-| `REMOVE_TRANS` | Remove transitions |
-| `UNIQUE_ONLY` | Use uniquely mapped reads only |
-| `MIN_BASEQUAL` | Minimum base quality score |
-| `MIN_IND` | Minimum number of individuals needed to use this site |
-| `MIN_MAPQ` | Minimum base mapping quality |
-| `N_CORES` | Number of cores to use, please do not set above the limits of your system |
-| `CHECK_BAM_HEADERS` | |
-| `BLOCKSIZE` | Number of sites in each chunk |
+| [`DO_ABBABABA`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_abbababa) | Run the Abbababa analysis |
+| [`REMOVE_TRANS`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#remove_trans) | Remove transitions |
+| [`UNIQUE_ONLY`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#unique_only) | Use uniquely mapped reads only |
+| [`MIN_BASEQUAL`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_basequal) | Minimum base quality score |
+| [`MIN_IND`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_ind) | Minimum number of individuals needed to use this site |
+| [`MIN_MAPQ`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_mapq) | Minimum base mapping quality |
+| [`N_CORES`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#n_cores) | Number of cores to use, please do not set above the limits of your system |
+| [`BLOCKSIZE`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#blocksize) | Number of sites in each chunk |
 
 
 
