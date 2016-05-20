@@ -34,17 +34,17 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 | Parameter | Function |
 | --------- | -------- |
-| `MIN_BASEQUAL` | Minimum base quality score |
-| `GT_LIKELIHOOD` | Estimates genotype likelihoods |
-| `DO_GLF` | Specify the output filetype |
-| `MIN_MAPQ` | Minimum base mapping quality |
-| `N_CORES` | Number of cores to use, please do not set above the limits of your system |
-| `DO_MAJORMINOR` | Estimate major/minor alleles |
-| `DO_MAF` | Calculate per-site frequencies |
-| `SNP_PVAL` | P-value cutoff for calling SNPs |
-| `OVERRIDE` | If `true`, will recalculate files that already exist |
-| `MIN_EPSILON` | Epsilon value for EM converging |
-| `SEED` | Set the seed value, uses the random number generator by default |
+| [`MIN_BASEQUAL`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_basequal) | Minimum base quality score |
+| [`GT_LIKELIHOOD`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#gt_likelihood) | Estimates genotype likelihoods |
+| [`DO_GLF`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_glf) | Specify the output filetype |
+| [`MIN_MAPQ`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_mapq) | Minimum base mapping quality |
+| [`N_CORES`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#n_cores) | Number of cores to use, please do not set above the limits of your system |
+| [`DO_MAJORMINOR`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_majorminor) | Estimate major/minor alleles |
+| [`DO_MAF`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_maf) | Calculate per-site frequencies |
+| [`SNP_PVAL`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#snp_pval) | P-value cutoff for calling SNPs |
+| [`OVERRIDE`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#override) | If `true`, will recalculate files that already exist |
+| [`MIN_EPSILON`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_epsilon) | Epsilon value for EM converging |
+| [`SEED`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#seed) | Set the seed value, uses the random number generator by default |
 
 ## Output files
 
