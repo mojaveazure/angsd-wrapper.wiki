@@ -4,7 +4,7 @@ Below is a list of all dependencies for ANGSD-wrapper
 | ---------- | ------- | --- |------------------------- |
 | [ANGSD](http://www.popgen.dk/wiki/index.php/ANGSD) |  | Performs most analyses and serves as the backbone for ANGSD-wrapper | *Yes*, upon running `./angsd-wrapper setup dependencies` |
 | [ngsF](https://github.com/fgvieira/ngsF) |  | Estimate inbreeding coefficients | *Yes*, upon running `./angsd-wrapper setup dependencies` |
-| [ngsPopGen](https://github.com/mfumagalli/ngsPopGen) | | Peforms principal component analyses and estimates F<sub>ST</sub> values | *Yes*, upon running `./angsd-wrapper setup dependencies` |
+| [ngsPopGen](https://github.com/mfumagalli/ngsPopGen) | | Performs principal component analyses and estimates F<sub>ST</sub> values | *Yes*, upon running `./angsd-wrapper setup dependencies` |
 | [ngsAdmix](http://popgen.dk/software/index.php/NgsAdmix) | | Performs admixture analyses | *Yes*, upon running `./angsd-wrapper setup dependencies` |
 | [SAMTools](http://samtools.github.io/) | 1.3 | Works with ANGSD for analyses | *Yes*, upon running `./angsd-wrapper setup dependencies` |
 | [HTSLib](http://www.htslib.org/) |  | Lets ANGSD work with BAM and CRAM files | *Yes*, upon running `./angsd-wrapper setup dependencies` |

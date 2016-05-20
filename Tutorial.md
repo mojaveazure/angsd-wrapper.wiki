@@ -67,7 +67,7 @@ In the `Example_Data` directory, there are four directories: three for the three
 
 ANGSD-wrapper has many different routines, or wrappers, that it can perform on a given dataset; we will be working with the Site Frequency Spectrum (SFS), Thetas Estimator, Admixture Analysis, and Principal Component Analysis (PCA) routines for this tutorial. To see all available wrappers, run `angsd-wrapper` without any arguments.
 
-We will also be graphing our results using a Shiny web app. All analyses should be done using a supercomputer-like device, at least 32 GB of RAM, and all graphing should be done using a computer with a graphical user interaface. If you have access to a supercomputer cluster, we recommend setting up ANGSD-wrapper on both the cluster for analysis and local machine for graphing.
+We will also be graphing our results using a Shiny web app. All analyses should be done using a supercomputer-like device, at least 32 GB of RAM, and all graphing should be done using a computer with a graphical user interface. If you have access to a supercomputer cluster, we recommend setting up ANGSD-wrapper on both the cluster for analysis and local machine for graphing.
 
 ## Configuring ANGSD-wrapper with the `Common_Config` file
 
@@ -370,7 +370,7 @@ Now, let's run the PCA. We use the following command to do this:
 angsd-wrapper PCA ./Principal_Component_Analysis_Config
 ```
 
-Our output files will be in `${HOME}/scratch/Maize/PCA`, let's go there an look at our files.
+Our output files will be in `${HOME}/scratch/Maize/PCA`, let's go there and look at our files.
 
 ```shell
 cd ${HOME}/scratch/Maize/PCA/

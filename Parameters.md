@@ -118,7 +118,7 @@ Calculate allele frequencies
 | -------------- | ------- |
 | 0 | Calculate per-site frequencies |
 | 1 | Frequency with fixed major and minor alleles |
-| 2 | Frequency, with fixed major alleles and unkown minor alleles |
+| 2 | Frequency, with fixed major alleles and unknown minor alleles |
 | 4 | Frequency from genotype probabilities |
 | 8 | AlleleCounts-based methods using known major and minor alleles |
 | NB | Suppress file dumping if frequency is negative |
@@ -171,10 +171,10 @@ Generate site allele frequencies
 ### Legal Values
 | Possible value | Meaning |
 | -------------- | ------- |
-| 1 | Calculate site allele frequences assuming Hardy–Weinberg Equilibrium |
+| 1 | Calculate site allele frequencies assuming Hardy–Weinberg Equilibrium |
 | 2 | Take inbreeding coefficients into account |
 | 3 | Use site frequency spectrum as prior distribution |
-| 4 | Use genotype probabilites as prior informaiton |
+| 4 | Use genotype probabilities as prior information |
 ### Methods that use this parameter
  - [Fst Estimations](https://github.com/mojaveazure/angsd-wrapper/wiki/FST)
  - [Site Frequency Spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
