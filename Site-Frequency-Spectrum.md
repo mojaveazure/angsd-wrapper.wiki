@@ -34,20 +34,20 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 | Parameter | Function |
 | --------- | -------- |
-| `DO_SAF` | Creates a site frequency spectrum |
-| `UNIQUE_ONLY` | Use uniquely mapped reads only |
-| `MIN_BASEQUAL` | Minimum base quality score |
-| `BAQ` | Adjust Q scores around indels |
-| `MIN_IND` | Minimum number of individuals needed to use this site |
-| `GT_LIKELIHOOD` | Estimates genotype likelihoods |
-| `DO_GLF` | Format of genotype likelihoods file |
-| `MIN_MAPQ` | Minimum base mapping quality |
-| `N_CORES` | Number of cores to use, please do not set above the limits of your system |
-| `DO_MAJORMINOR` | Estimate major/minor alleles |
-| `DO_GENO` | Peform genotype calling |
-| `DO_MAF` | Calculate per-site frequencies |
-| `DO_POST` | Calculate the posterior probability using per-site frequencies |
-| `OVERRIDE` | If `true`, will recalculate files that already exist |
+| [`DO_SAF`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_saf) | Creates a site frequency spectrum |
+| [`UNIQUE_ONLY`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#unique_only) | Use uniquely mapped reads only |
+| [`MIN_BASEQUAL`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_basequal) | Minimum base quality score |
+| [`BAQ`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#baq) | Adjust Q scores around indels |
+| [`MIN_IND`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_ind) | Minimum number of individuals needed to use this site |
+| [`GT_LIKELIHOOD`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#gt_likelihood) | Estimates genotype likelihoods |
+| [`DO_GLF`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_glf) | Format of genotype likelihoods file |
+| [`MIN_MAPQ`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_mapq) | Minimum base mapping quality |
+| [`N_CORES`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#n_cores) | Number of cores to use, please do not set above the limits of your system |
+| [`DO_MAJORMINOR`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_majorminor) | Estimate major/minor alleles |
+| [`DO_GENO`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_geno) | Peform genotype calling |
+| [`DO_MAF`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_maf) | Calculate per-site frequencies |
+| [`DO_POST`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_post) | Calculate the posterior probability using per-site frequencies |
+| [`OVERRIDE`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#override) | If `true`, will recalculate files that already exist |
 
 
 ## Output files
