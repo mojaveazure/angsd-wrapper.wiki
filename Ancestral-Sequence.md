@@ -30,8 +30,8 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 | Parameter | Function |
 | --------- | -------- |
-| `DO_FASTA` | Convert BAM format to fasta format |
-| `DO_COUNTS` | Calculate various counts statistics |
+| [`DO_FASTA`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_fasta) | Convert BAM format to fasta format |
+| [`DO_COUNTS`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_counts) | Calculate various counts statistics |
 
 ## Output files
 > *To be fixed*
