@@ -35,18 +35,18 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 | Parameter | Function |
 | --------- | -------- |
-| `DO_MAJORMINOR` | Estimate major/minor alleles |
-| `UNIQUE_ONLY` | Use uniquely mapped reads only |
-| `MIN_MAPQ` | Minimum base mapping quality |
-| `MIN_BASEQUAL` | Minimum base quality score |
-| `GT_LIKELIHOOD` | Estimate genotype likelihoods |
-| `DO_GENO` | Call genotypes and setup the output |
-| `DO_POST` | Estimate the posterior genotype probability |
-| `POST_CUTOFF` | Floor limit for the posterior probability |
-| `DO_MAF` | Calculate per-site frequencies |
-| `SNP_PVAL` | P-value cutoff for calling SNPs |
-| `MIN_IND` | Minimum number of individuals needed to use this site |
-| `N_CORES` | Number of cores to use, please do not set above the limits of your system |
+| [`DO_MAJORMINOR`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_majorminor) | Estimate major/minor alleles |
+| [`UNIQUE_ONLY`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#unique_only) | Use uniquely mapped reads only |
+| [`MIN_MAPQ`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_mapq) | Minimum base mapping quality |
+| [`MIN_BASEQUAL`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_basequal)` | Minimum base quality score |
+| [`GT_LIKELIHOOD`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#gt_likelihood) | Estimate genotype likelihoods |
+| [`DO_GENO`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_geno) | Call genotypes and setup the output |
+| [`DO_POST`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_post) | Estimate the posterior genotype probability |
+| [`POST_CUTOFF`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#post_cutoff) | Floor limit for the posterior probability |
+| [`DO_MAF`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_maf) | Calculate per-site frequencies |
+| [`SNP_PVAL`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#snp_pval) | P-value cutoff for calling SNPs |
+| [`MIN_IND`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_ind) | Minimum number of individuals needed to use this site |
+| [`N_CORES`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#n_cores) | Number of cores to use, please do not set above the limits of your system |
 
 ## Output files
 | Naming Scheme | Contents |
