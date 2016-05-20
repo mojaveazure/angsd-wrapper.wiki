@@ -38,7 +38,7 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | [`DO_MAJORMINOR`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_majorminor) | Estimate major/minor alleles |
 | [`UNIQUE_ONLY`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#unique_only) | Use uniquely mapped reads only |
 | [`MIN_MAPQ`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_mapq) | Minimum base mapping quality |
-| [`MIN_BASEQUAL`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_basequal)` | Minimum base quality score |
+| [`MIN_BASEQUAL`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_basequal) | Minimum base quality score |
 | [`GT_LIKELIHOOD`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#gt_likelihood) | Estimate genotype likelihoods |
 | [`DO_GENO`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_geno) | Call genotypes and setup the output |
 | [`DO_POST`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_post) | Estimate the posterior genotype probability |
