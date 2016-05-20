@@ -32,14 +32,14 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 | Parameter | Function |
 | --------- | -------- |
-| `DO_MAF` | Calculate per-site frequencies |
-| `DO_MAJORMINOR` | Estimate major/minor alleles |
-| `DO_GENO` | Call genotypes and setup the output |
-| `DO_POST` | Calculate the posterior probability using per-site frequencies |
-| `N_CORES` | Number of cores to use, please do not set above the limits of your system |
-| `CALL` | Call genotype from maximum probability |
-| `GT_LIKELIHOOD` | Estimates genotype likelihoods |
-| `N_SITES` | *another something* |
+| [`DO_MAF`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_maf) | Calculate per-site frequencies |
+| [`DO_MAJORMINOR`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_majorminor) | Estimate major/minor alleles |
+| [`DO_GENO`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_geno) | Call genotypes and setup the output |
+| [`DO_POST`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_post) | Calculate the posterior probability using per-site frequencies |
+| [`N_CORES`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#n_cores) | Number of cores to use, please do not set above the limits of your system |
+| [`CALL`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#call) | Call genotype from maximum probability |
+| [`GT_LIKELIHOOD`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#gt_likelihood) | Estimates genotype likelihoods |
+| [`N_SITES`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#n_sites) | Set the maximum number of sites to use |
 
 ## Output files
 
