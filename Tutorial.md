@@ -4,7 +4,7 @@ Welcome! This is a short guide to population genetics analysis using ANGSD-wrapp
 
 ### Dependencies
 
-The basic dependencies for ANGSD-wrapper are `SAMTools`, `Wget`, and `Git`. Most Linux distributions have `Wget` and `Git` installed by default, however some will not; users will need to download `SAMTools`, and it's dependency [`HTSlib`](https://github.com/samtools/htslib) from its [GitHub page](https://github.com/samtools/samtools) or your package manager.
+The basic dependencies for ANGSD-wrapper are `SAMTools`, `Wget`, and `Git`. Most Linux distributions have `Wget` and `Git` installed by default, however some will not; users will need to download `SAMTools`, and its dependency [`HTSlib`](https://github.com/samtools/htslib), from its [GitHub page](https://github.com/samtools/samtools) or your package manager.
 
 ---
 >### Note: Mac Users Have Special Installation Requirements
@@ -37,18 +37,19 @@ source ~/.bash_profile
 
 This will download and install ANGSD, ngsAdmix, ngsTools, and ngsF. All of these programs are downloaded to the `dependencies` directory.
 
-To download and set up a directory with test data, we run the following command:
+To download and set up a directory with test data and example configuration files, we run the following command:
 
 ```shell
 ./angsd-wrapper setup data
 ```
 
-These data are located in the `Example_Data` directory. Finally, ANGSD-wrapper will be installed system-wide so that it can be used from any working directory. To make sure ANGSD-wrapper installed correctly, run `angsd-wrapper`, without the `./` that we used before.
+These data and configuration files are located in the `Example_Data` directory. Finally, ANGSD-wrapper will be installed system-wide so that it can be used from any working directory. To make sure ANGSD-wrapper installed correctly, run `angsd-wrapper`, without the `./` that we used before.
 
 In the `Example_Data` directory, there are four directories: three for the three *Zea* samples that we will be running with and one for the reference and ancestral sequences.
 
 | Directory | Contents | File names |
 | --------- | -------- | ---------- |
+| `Configuration_Files` | Example configuration files pre-filled for all three *Zea* samples for the following methods: <ul><li>Site Frequency Spectrum</li><li>Thetas Estimations</li><li>Admixture Analysis</li><li>Principal Component Analysis</li></ul>In addition, there is an example `Common_Config` for each *Zea* sample | <ul><li>`Maize_Example_Admixture_Config`</li><li>`Maize_Example_Common_Config`</li><li>`Maize_Example_Principal_Component_Analysis_Config`</li><li>`Maize_Example_Site_Frequency_Spectrum_Config`</li><li>`Maize_Example_Thetas_Config`</li><li>`Mexicana_Example_Admixture_Config`</li><li>`Mexicana_Example_Common_Config`</li><li>`Mexicana_Example_Principal_Component_Analysis_Config`</li><li>`Mexicana_Example_Site_Frequency_Spectrum_Config`</li><li>`Mexicana_Example_Thetas_Config`</li><li>`Teosinte_Example_Admixture_Config`</li><li>`Teosinte_Example_Common_Config`</li><li>`Teosinte_Example_Principal_Component_Analysis_Config`</li><li>`Teosinte_Example_Site_Frequency_Spectrum_Config`</li><li>`Teosinte_Example_Thetas_Config`</li></ul>
 | `Maize` | <ul><li>BAM files for *Zea mays* subsp. *mays*</li><li>Indexed BAM files</li><li>Inbreeding coefficients for *Zea mays* subsp. *mays*</li><li>A regions file</li><li>Sample list</li></ul> | <ul><li>All `.bam` files</li><li>All `.bai` files</li><li>`Maize_Inbreeding.indF`</li><li>`Maize_Regions.txt`</li><li>`Maize_Samples.txt`</li></ul> |
 | `Mexicana` | <ul><li>BAM files for *Zea mexicana*</li><li>Indexed BAM files</li><li>Inbreeding coefficients for *Zea mexicana*</li><li>A regions file</li><li>Sample list</li></ul> | <ul><li>All `.bam` files</li><li>All `.bai` files</li><li>`Mexicana_Inbreeding.indF`</li><li>`Mexicana_Regions.txt`</li><li>`Mexicana_Samples.txt` </li></ul>|
 | `Sequences` | <ul><li>Ancestral *Tripsacum dactylodies* sequence</li><li>Reference *Zea mays* sequence</li><li>Indexed FASTA files</li></ul> | <ul><li>`Tripsacum_TDD39103.fa`</li><li>`Zea_mays.AGPv3.30.dna_sm.chromosome.10.fa`</li><li>All `.fai` files</li></ul> |
