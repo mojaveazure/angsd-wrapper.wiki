@@ -7,7 +7,7 @@ use [Shiny Graphing](https://github.com/mojaveazure/angsd-wrapper/wiki/Shiny-Gra
 
 **[Dependencies](https://github.com/mojaveazure/angsd-wrapper/wiki/Dependencies)**
 
-**[Installation and Tutorial](https://github.com/mojaveazure/angsd-wrapper/wiki/Tutorial)**
+**[Tutorial](https://github.com/mojaveazure/angsd-wrapper/wiki/Tutorial)**
 
 **[Frequently asked questions](https://github.com/mojaveazure/angsd-wrapper/wiki/FAQ)**
 
