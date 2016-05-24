@@ -3,40 +3,39 @@ Installation of ANGSD-wrapper is simple. The ANGSD-wrapper package has a built-i
 ## System Requirements
 ANGSD-wrapper needs to be run on a UNIX-type operating system. This includes versions of Linux, BSD, and Mac OS X. It is **strongly** recommended that systems have at least a quad-core processor and 32 gigabytes of RAM.
 
-## Downloading
-The easiest way to download ANGSD-wrapper is using `Git.` ANGSD-wrapper is hosted on GitHub. To download from GitHub using `Git,` use the following command:
+### Dependencies
+
+The basic dependencies for ANGSD-wrapper are `SAMTools`, `Wget`, and `Git`. Most Linux distributions have `Wget` and `Git` installed by default, however some will not; users will need to download `SAMTools`, and it's dependency [`HTSlib`](https://github.com/samtools/htslib) from its [GitHub page](https://github.com/samtools/samtools) or your package manager.
+
+---
+>### Note: Mac Users Have Special Installation Requirements
+
+>You will need to install all three of the basic dependencies to run, as well as the GNU Scientific Library. We recommend using [Homebrew](http://brew.sh/) to manage the installation process. If you use Homebrew, you can install all of the required dependencies from anywhere in your terminal with the following commands:
+
+>```shell
+brew install git
+brew install samtools
+brew install wget
+brew install gsl
+```
+---
+
+### Downloading and Installing ANGSD-wrapper
+
+We'll use `Git` to download ANGSD-wrapper. To do this, type the following commands:
 
 ```shell
 git clone https://github.com/mojaveazure/angsd-wrapper.git
+cd angsd-wrapper
 ```
 
-Alternatively, you may download a zipped archive of ANGSD-wrapper from the GitHub page.
-
-## Dependencies
-There are some dependencies for ANGSD-wrapper that are **not** automatically installed during the setup routine. These dependencies are listed below:
- - Git
- - Wget
- - SAMTools
- - GNU Scientific Library
-
-Most of these are available by default or through native package managers on Linux distributions. Mac OS X and BSD users will need to download all of these individually; Mac OS X users alternatively can use [Homebrew](http://brew.sh) or another [package manager](http://www.slant.co/topics/511/~mac-package-managers).
-
-## Installation
-The installation of ANGSD-wrapper is a two-command process. This must be done within the directory for ANGSD-wrapper:
+ANGSD-wrapper comes with its own version of [ANGSD](https://github.com/ANGSD/ANGSD), to prevent compatibility-breaking changes in ANGSD from affecting ANGSD-wrapper, as well as a few other programs. In order to compile these programs, you must run the following setup routine:
 
 ```shell
 ./angsd-wrapper setup dependencies
 source ~/.bash_profile
 ```
 
-This will download the primary dependencies for ANGSD-wrapper and install ANGSD-wrapper system-wide. This allows the user to be in any directory and call ANGSD-wrapper with the following command:
+This will download and install ANGSD, ngsAdmix, ngsTools, and ngsF. All of these programs are downloaded to the `dependencies` directory.
 
-```shell
-angsd-wrapper
-```
-
-To download the example dataset, we use the following command:
-
-```shell
-./angsd-wrapper setup data
-```
+If you would like to run through a tutorial with an example dataset, please go to [Tutorial](https://github.com/mojaveazure/angsd-wrapper/wiki/Tutorial).
