@@ -7,7 +7,7 @@ Below is a list of all dependencies for ANGSD-wrapper
 | [ngsPopGen](https://github.com/mfumagalli/ngsPopGen) | Commit [`d785567`](https://github.com/mfumagalli/ngsPopGen/tree/d78556721e686be17ea0c5e647bee84051a61ffb) | Performs principal component analyses and estimates F<sub>ST</sub> values | *Yes*, upon running `./angsd-wrapper setup dependencies` |
 | [ngsAdmix](http://popgen.dk/software/index.php/NgsAdmix) | 32 | Performs admixture analyses | *Yes*, upon running `./angsd-wrapper setup dependencies` |
 | [SAMTools](http://samtools.github.io/) | 1.3 | Works with ANGSD for analyses | *Yes*, upon running `./angsd-wrapper setup dependencies` |
-| [HTSLib](http://www.htslib.org/) | ]1.3.1-30-gbb03b02](https://github.com/samtools/htslib/tree/bb03b0287bc587c3cbdc399f49f0498eef86b44a) | Lets ANGSD work with BAM and CRAM files | *Yes*, upon running `./angsd-wrapper setup dependencies` |
+| [HTSLib](http://www.htslib.org/) | [1.3.1-30-gbb03b02](https://github.com/samtools/htslib/tree/bb03b0287bc587c3cbdc399f49f0498eef86b44a) | Lets ANGSD work with BAM and CRAM files | *Yes*, upon running `./angsd-wrapper setup dependencies` |
 | [Python](https://www.python.org/) | 3.X | Performs dynamic pre-analysis data processing | **No**, please install on your own |
 | [R](https://www.r-project.org/) | 3.2.4 | Performs some data analyses and provides basis for visualization package | **No**, please install on your own |
 | [`ape`](https://cran.r-project.org/web/packages/ape/index.html) | 3.3 | R library used in visualization package | *Yes*, upon running `angsd-wrapper shiny graphing`|
