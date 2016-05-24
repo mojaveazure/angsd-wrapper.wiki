@@ -1,5 +1,6 @@
 ## Main information
  - [Home](https://github.com/mojaveazure/angsd-wrapper/wiki)
+ - [Installation](https://github.com/mojaveazure/angsd-wrapper/wiki/Installation)
  - [Dependencies](https://github.com/mojaveazure/angsd-wrapper/wiki/Dependencies)
  - [Tutorial](https://github.com/mojaveazure/angsd-wrapper/wiki/Tutorial)
  - [FAQ](https://github.com/mojaveazure/angsd-wrapper/wiki/FAQ)
