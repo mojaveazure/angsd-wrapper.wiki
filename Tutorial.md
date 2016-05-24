@@ -35,6 +35,14 @@ ANGSD-wrapper has many different routines, or wrappers, that it can perform on a
 
 We will also be graphing our results using a Shiny web app. All analyses should be done using a supercomputer-like device, at least 32 GB of RAM, and all graphing should be done using a computer with a graphical user interface. If you have access to a supercomputer cluster, we recommend setting up ANGSD-wrapper on both the cluster for analysis and local machine for graphing.
 
+## Example Configuration Files
+
+After setting up a directory with test data and example configuration files, cd into `Example_Data/Configuration_Files`. You should find configuration files with file paths filled in for Maize, Mexicana and Teosinte.
+
+If you choose to use these pre-filled example configuration files, you can simply run `angsd-wrapper <wrapper> <config>` with the wrapper and filepath to the configuration file. For information on how to run ANGSD-wrapper's Shiny graphing, please scroll down to the bottom of this tutorial.
+
+**Note:** If you would like to proceed with the tutorial and manually enter in all filepaths, continue reading on.  
+
 ## Configuring ANGSD-wrapper with the `Common_Config` file
 
 ANGSD-wrapper uses configuration files to figure out where the data is and what options should be passed to ANGSD and other dependencies. There is one configuration file per wrapper included with `angsd-wrapper`, as well as a common configuration file (`Common_Config`) that can be used by multiple wrappers. For this example, we will configure ANGSD-wrapper to analyze the *Zea mays* subsp. *mays* samples. All of these are located in the `Configuration_Files` directory; we recommend copying this directory to another directory so that there is always a clean copy of the configuration files available. In this case, starting in the `angsd-wrapper` directory, we will copy the `Configuration_Files` directory into the `Maize` directory inside the `Example_Data` directory using the following command:
