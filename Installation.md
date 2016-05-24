@@ -1,4 +1,4 @@
-Installation of ANGSD-wrapper is simple. The ANGSD-wrapper package has a built-in setup routine that downloads most dependencies, as well as a test dataset.
+Welcome! Installation of ANGSD-wrapper is simple. The ANGSD-wrapper package has a built-in setup routine that downloads most dependencies, as well as a test dataset.
 
 ## System Requirements
 ANGSD-wrapper needs to be run on a UNIX-type operating system. This includes versions of Linux, BSD, and Mac OS X. It is **strongly** recommended that systems have at least a quad-core processor and 32 gigabytes of RAM.
@@ -21,6 +21,8 @@ brew install gsl
 ---
 
 ### Downloading and Installing ANGSD-wrapper
+
+First, we need to clone the ANGSD-wrapper repository. You need to have `git` installed to do this. Alternatively, you can download a zip file from the [releases page](https://github.com/mojaveazure/angsd-wrapper/releases) or use the download zip button on the home page of the repository.
 
 We'll use `Git` to download ANGSD-wrapper. To do this, type the following commands:
 
