@@ -40,4 +40,4 @@ source ~/.bash_profile
 
 This will download and install ANGSD, ngsAdmix, ngsTools, and ngsF. All of these programs are downloaded to the `dependencies` directory.
 
-If you would like to run through a tutorial with an example dataset, please go to [Tutorial](https://github.com/mojaveazure/angsd-wrapper/wiki/Tutorial).
+If you would like to run through a tutorial with an example dataset, please go to the [Tutorial](https://github.com/mojaveazure/angsd-wrapper/wiki/Tutorial) page.
