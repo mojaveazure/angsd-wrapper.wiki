@@ -10,7 +10,7 @@ To download and set up a directory with test data and example configuration file
 
 These data and configuration files are located in the `Example_Data` directory. Finally, ANGSD-wrapper will be installed system-wide so that it can be used from any working directory. To make sure ANGSD-wrapper installed correctly, run `angsd-wrapper`, without the `./` that we used before.
 
-In the `Example_Data` directory, there are five directories: three for the three *Zea* samples that we will be running with and one for the reference and ancestral sequences. The fifth directory contains example configuration files that have been pre-filled. These will for the tutorial, but we recommend following along to get practice creating your own configuration files.
+In the `Example_Data` directory, there are five directories: three for the three *Zea* samples that we will be running with and one for the reference and ancestral sequences. The fifth directory contains example configuration files that have been pre-filled. These will work for the tutorial, but we recommend following along to get practice creating your own configuration files.
 
 | Directory | Contents | File names |
 | --------- | -------- | ---------- |
