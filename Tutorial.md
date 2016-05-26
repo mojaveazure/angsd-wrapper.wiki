@@ -187,7 +187,6 @@ The following are the output files we should see in the `SFS` directory:
 
 - `Maize_DerivedSFS`
 - `Maize_SFSOut.arg`
-- `Maize_SFSOut.beagle.gz`
 - `Maize_SFSOut.geno.gz`
 - `Maize_SFSOut.mafs.gz`
 - `Maize_SFSOut.saf.gz`
@@ -245,7 +244,7 @@ Here we have output files we should see in the `Thetas` directory:
 - `Maize_Diversity.thetas.gz.pestPG`
 - `Maize_Diversity.thetas.graph.me`
 
-## Admixture Analysis
+## Genotype Likelihoods
 
 Let's go back out to `Configuration_Files` directory to set up our admixture analysis:
 
@@ -259,6 +258,8 @@ Then run the `Genotypes` command to get out the genotype likelihoods (in beagle 
 ```shell
 angsd-wrapper Genotypes ./Genotype_Config
 ```
+
+## Admixture Analysis
 
 Now that this is done, we can set up the admixture configuration file:
 
