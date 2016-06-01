@@ -228,7 +228,7 @@ Any positive integer
 ### Methods that use this parameter
  - [Abbababa](https://github.com/mojaveazure/angsd-wrapper/wiki/Abbababa)
  - [Genotype Likelihoods](https://github.com/mojaveazure/angsd-wrapper/wiki/Genotype-Likelihoods)
- - Inbreeding Coefficients
+ - [Inbreeding Coefficients](https://github.com/mojaveazure/angsd-wrapper/wiki/Inbreeding-Coefficients)
  - [Site Frequency Spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
  - [Thetas Estimation](https://github.com/mojaveazure/angsd-wrapper/wiki/Thetas)
 
