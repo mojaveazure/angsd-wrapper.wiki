@@ -108,7 +108,7 @@ The .fst outfile will contain results in a tab-delimited file with columns "A, A
 
 ## Visualization
 
-`GROUP_1.GROUP_2.fst` can be visualized with the Shiny graphing interface. A web browser with a graphical user interface is required.
+ANGSD *F*<sub>ST</sub> does not have visualization. 
 
 ***
 
