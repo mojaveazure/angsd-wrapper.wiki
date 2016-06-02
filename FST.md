@@ -1,3 +1,5 @@
+# ANGSD Fst
+
 This method estimates *F*<sub>ST</sub> using [ANGSD](http://www.popgen.dk/angsd/index.php/Main_Page). Please see ANGSD's [tutorial page](http://popgen.dk/angsd/index.php/Fst) for full details.
 
 ## Basic Usage
@@ -80,6 +82,45 @@ The `2DSFS_Intergenic.GROUP_1.GROUP_2.sfs` file will contain the 2DSFS results i
 
 The .fst outfile will contain results in a tab-delimited file with columns "A, AB, f, FST, Pvar; where A is the expectation of genetic variance between populations, AB is the expectation of the total genetic variance, f is the correcting factor for the ratio of expectations, *F*<sub>ST</sub> is the per-site *F*<sub>ST</sub> value, Pvar is the probability for the site of being variable" ([mfumagalli](https://github.com/mfumagalli/ngsPopGen)). There are no headers in the `.fst` outfile.
 
-### Visualization
+## Visualization
+
+`GROUP_1.GROUP_2.fst` can be visualized with the Shiny graphing interface. A web browser with a graphical user interface is required.
+
+***
+
+# ngsFST 
+
+This method estimates *F*<sub>ST</sub> with [ngsPopGen](https://github.com/mfumagalli/ngsPopGen). This method includes a Shiny graphing interface. To use this method, please run the following command:
+
+```
+git checkout ngsPopGen_Fst
+```
+
+You will have to run *F*<sub>ST</sub> from this branch to generate files that can be visualized with the Shiny graphing interface.
+
+## Output files
+
+| Naming Scheme | Contents |
+| ------------- | -------- |
+| `GROUP_1_Intergenic.arg` | Details of arguments for `GROUP_1` |
+| `GROUP_1_Intergenic.saf[.gz]` | Site frequency data for `GROUP_1` in old (`.saf`) and new (`saf.gz`) formats |
+| `GROUP_1_Intergenic.saf.idx` | Index of site frequency data for `GROUP_1` |
+| `GROUP_1_Intergenic.mafs.gz` | Minor allele frequencies for `GROUP_1` |
+| `GROUP_1_Intergenic.saf.pos.gz` | Position data of the saf file `GROUP_1` |
+| `GROUP_2_Intergenic.arg` | Details of arguments for `GROUP_2` |
+| `GROUP_2_Intergenic.saf[.gz]` | Site frequency data for `GROUP_2` in old (`.saf`) and new (`saf.gz`) formats |
+| `GROUP_2_Intergenic.saf.idx` | Index of site frequency data for `GROUP_2` |
+| `GROUP_2_Intergenic.mafs.gz` | Minor allele frequencies for `GROUP_2` |
+| `GROUP_2_Intergenic.saf.pos.gz` | Position data of the saf file for `GROUP_2` |
+| `shared.pos` | Overlapping sites of both groups |
+| `2DSFS_Intergenic.GROUP_1.GROUP_2.sfs` | 2DSFS results |
+| `GROUP_1.GROUP_2.spectrum.txt` | The prior spectrum data for *F*<sub>ST</sub> estimations |
+| `GROUP_1.GROUP_2.fst` | Fst results in a tab-delimited table|
+
+The `2DSFS_Intergenic.GROUP_1.GROUP_2.sfs` file will contain the 2DSFS results in matrix form. More recent versions of ANGSD automatically calculate 2DSFS on intersecting regions.
+
+The .fst outfile will contain results in a tab-delimited file with columns "A, AB, f, FST, Pvar; where A is the expectation of genetic variance between populations, AB is the expectation of the total genetic variance, f is the correcting factor for the ratio of expectations, *F*<sub>ST</sub> is the per-site *F*<sub>ST</sub> value, Pvar is the probability for the site of being variable" ([mfumagalli](https://github.com/mfumagalli/ngsPopGen)). There are no headers in the `.fst` outfile.
+
+## Visualization
 
 `GROUP_1.GROUP_2.fst` can be visualized with the Shiny graphing interface. A web browser with a graphical user interface is required.
