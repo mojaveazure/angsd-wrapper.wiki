@@ -5,6 +5,11 @@ Publications reporting the ANGSD program, detailing the methods used in ANGSD, o
 
 Korneliussen T, Albrechtsen A, Nielsen R (2014) [ANGSD: Analysis of Next Generation Sequencing Data.](http://www.biomedcentral.com/1471-2105/15/356) BMC Bioinformatics 15: 356.
 
+###The paper reporting the ANGSD-wrapper program:
+
+Durvasula A, Hoffman PJ, Kent TV, Liu C, Kono TJY, Morrell PL, Ross-Ibarra J (2016) [ANGSD-wrapper: utilities for analyzing next generation sequencing data.](http://onlinelibrary.wiley.com/wol1/doi/10.1111/1755-0998.12578/abstract)
+Mol Ecol Resour.
+
 
 ###Methods used in ANGSD are explained in:
 

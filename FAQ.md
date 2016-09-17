@@ -1,8 +1,7 @@
 
 **Question: How do I cite ANGSD-wrapper?**
 
-Answer: Currently the appopriate citation is to a [preprint](https://peerj.com/preprints/1472/) (see below). The manuscript is being submitted for peer review. Depending on the methods used in ANGSD-wrapper, you should also cite the [ANGSD paper](http://www.biomedcentral.com/1471-2105/15/356) and the papers detailing methods. See our [References](https://github.com/mojaveazure/angsd-wrapper/wiki/References) for details.
-Durvasula A, Kent TV, Hoffman PJ, Liu C, Kono TJY, Morrell PL, Ross-Ibarra J (2015) [ANGSD-wrapper.](https://peerj.com/preprints/1472/) PeerJ PrePrints 3: e1837
+Answer: Cite the recently published [ANGSD-wrapper paper]((http://onlinelibrary.wiley.com/wol1/doi/10.1111/1755-0998.12578/abstract). If you can't access the full paper, a preprint version is [here](https://peerj.com/preprints/1472/).  Depending on the methods used in ANGSD-wrapper, you should also cite the [ANGSD paper](http://www.biomedcentral.com/1471-2105/15/356) and the papers detailing methods. See our [References](https://github.com/mojaveazure/angsd-wrapper/wiki/References) for details.
 
 **Question: Is there an example dataset I can use with ANGSD-wrapper?**
 
