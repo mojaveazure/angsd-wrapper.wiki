@@ -71,4 +71,5 @@ Answer: It could be that your FASTA index (.fai) is in a different order than yo
 Answer: Our testing in maize suggests that 30 provides a good value for minimizing false positives, but you may lower the value to 20 depending on the organism you are working with. 
 
 **Question: I have issues running `angsd-wrapper shiny graphing`**
-Please check this issue: https://github.com/mojaveazure/angsd-wrapper/issues/47 where there was an issue with Jupyter notebooks and the Conda-R-essentials program.
+
+Answer: Please check this [issue](https://github.com/mojaveazure/angsd-wrapper/issues/47) where there was an issue with Jupyter notebooks and the Conda-R-essentials program.
