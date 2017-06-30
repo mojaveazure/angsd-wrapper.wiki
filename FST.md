@@ -28,7 +28,7 @@ where `FST_Config` is the full path to the configuration file for the *F*<sub>ST
 When using ngsPopGen for Fst estimations, use the following command
 
 ```shell
-angsd-wrapper Fst 2DSFS_Fst_Config
+angsd-wrapper 2DSFS 2DSFS_Fst_Config
 ```
 
 where `2DSFS_Fst_Config` is the full path to the configuration file for the *F*<sub>ST</sub> estimations.
